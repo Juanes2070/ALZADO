@@ -4,7 +4,7 @@ import os
 import xml_to_cej
 
 def create_vol_files(df, output_dir, xml_path):
-    xsect_file = "XSECT.xlsx"
+    xsect_file = "istram_templates/XSECT.xlsx"
     cej_dataframe = xml_to_cej.get_cej_dataframe(xml_path)
 
     # Assuming the second column is at index 1
@@ -18,7 +18,7 @@ def create_vol_files(df, output_dir, xml_path):
         leg_name = group_df.iloc[0, 0]
         
         # Read the content of "MUESTRA.vol"
-        with open("MUESTRA.vol", "r") as infile:
+        with open("istram_templates/GENERAL_VOL_TEMPLATE.vol", "r") as infile:
             vol_lines = infile.readlines()
 
         rasantes_index = vol_tools.find_line_index("# RASANTES", vol_lines)
@@ -37,15 +37,12 @@ def create_vol_files(df, output_dir, xml_path):
         vol_lines.insert(mediana_index+5,pk_rows)
         #TODO separate xsect process in other function and call it here
         unique_values = group_df.iloc[:, 6].unique()
-        
-        with open("XSECT_TEMPLATE.vol", "r") as infile:
-            xsect_lines = infile.readlines()
-    
+
         # Collect all xsect_texts in a dict for later lookup by xsect_type
         xsect_texts_dict = {}
         xsect_name_map = {}  # Map from xsect_type (int) to xsect_name (str)
         for xsect_counter, xsect_name in enumerate(unique_values, start=1):
-            with open("XSECT_TEMPLATE.vol", "r") as infile:
+            with open("istram_templates/XSECT_TEMPLATE.vol", "r") as infile:
                 xsect_lines = infile.readlines()
 
             xsect_lines = vol_tools.replace_value_in_row(xsect_lines, 0, str(999), f"{group_value}")
@@ -109,7 +106,7 @@ def create_vol_files(df, output_dir, xml_path):
         # Example: print sections and show corresponding xsect_text
         zones_texts = []
         for section in homogeneous_sections:
-            with open("CALC_ZONES_TEMPLATE.vol", "r") as infile:
+            with open("istram_templates/CALC_ZONES_TEMPLATE.vol", "r") as infile:
                 zones_lines = infile.readlines()
             xsect_type, start, end = section
             zones_lines = vol_tools.replace_value_in_row(zones_lines, 0, "I", xsect_type)
