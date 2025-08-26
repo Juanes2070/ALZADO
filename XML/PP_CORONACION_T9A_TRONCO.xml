@@ -1,0 +1,3271 @@
+<?xml version="1.0"?>
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.landxml.org/schema/LandXML-1.2 http://www.landxml.org/schema/LandXML-1.2/LandXML-1.2.xsd" date="2025-08-26" time="09:18:15" version="1.2" language="English" readOnly="false">
+	<Units>
+		<Metric areaUnit="squareMeter" linearUnit="meter" volumeUnit="cubicMeter" temperatureUnit="celsius" pressureUnit="milliBars" diameterUnit="millimeter" angularUnit="decimal degrees" directionUnit="decimal degrees"></Metric>
+	</Units>
+	<CoordinateSystem desc="UTM-WGS 1984 datum, Zone 18 South, Meter; Cent. Meridian 75d W" epsgCode="32718" ogcWktCode="PROJCS[&quot;UTM84-18S&quot;,GEOGCS[&quot;LL84&quot;,DATUM[&quot;WGS84&quot;,SPHEROID[&quot;WGS84&quot;,6378137.000,298.25722356]],PRIMEM[&quot;Greenwich&quot;,0],UNIT[&quot;Degree&quot;,0.017453292519943295]],PROJECTION[&quot;Transverse_Mercator&quot;],PARAMETER[&quot;false_easting&quot;,500000.000],PARAMETER[&quot;false_northing&quot;,10000000.000],PARAMETER[&quot;central_meridian&quot;,-75.00000000000000],PARAMETER[&quot;scale_factor&quot;,0.9996],PARAMETER[&quot;latitude_of_origin&quot;,0.000],UNIT[&quot;Meter&quot;,1.00000000000000]]" horizontalDatum="WGS84" horizontalCoordinateSystemName="UTM84-18S" fileLocation="AutoCAD Map Zone Name"></CoordinateSystem>
+	<Project name="C:\OneDrive\OneDrive - IDOM Consulting, Engineering, Architecture S.A.U\07 PERU\P103827 NCC PERU - 50.01-HID\12-WIP\PLN\TRAMO 9A\CIVIL\BIM\CORONACION\PP_CORONACION_T9A_TRONCO.dwg"></Project>
+	<Application name="Autodesk Civil 3D" desc="Civil 3D" manufacturer="Autodesk, Inc." version="2025" manufacturerURL="www.autodesk.com/civil" timeStamp="2025-08-26T09:18:15"></Application>
+	<Alignments name="">
+		<Alignment name="CC-T9A-001" length="218.588156156396" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="346.832305324713" length="21.081390197818">
+					<Start>8702786.47098063305 373477.159161879739</Start>
+					<End>8702781.668599961326 373497.686269629165</End>
+				</Line>
+				<Line dir="355.637495162552" length="22.052484079436">
+					<Start>8702781.668599961326 373497.686269629165</Start>
+					<End>8702779.991144098341 373519.674862032989</End>
+				</Line>
+				<Line dir="353.085959498844" length="7.846590087614">
+					<Start>8702779.991144098341 373519.674862032989</Start>
+					<End>8702779.046570694074 373527.464390714944</End>
+				</Line>
+				<Line dir="350.746468422619" length="11.185605864237">
+					<Start>8702779.046570694074 373527.464390714944</Start>
+					<End>8702777.247887223959 373538.504432215064</End>
+				</Line>
+				<Line dir="352.890855221924" length="10.179893618078">
+					<Start>8702777.247887223959 373538.504432215064</Start>
+					<End>8702775.988025037572 373548.606064823049</End>
+				</Line>
+				<Line dir="351.065216365733" length="18.258367535203">
+					<Start>8702775.988025037572 373548.606064823049</Start>
+					<End>8702773.152315469459 373566.642880958272</End>
+				</Line>
+				<Line dir="353.674799129094" length="36.352237841204">
+					<Start>8702773.152315469459 373566.642880958272</Start>
+					<End>8702769.147335536778 373602.773827967758</End>
+				</Line>
+				<Line dir="353.144707828886" length="11.738840190809">
+					<Start>8702769.147335536778 373602.773827967758</Start>
+					<End>8702767.746162274852 373614.428744634788</End>
+				</Line>
+				<Line dir="350.623459124847" length="26.012883874051">
+					<Start>8702767.746162274852 373614.428744634788</Start>
+					<End>8702763.508091013879 373640.094069090788</End>
+				</Line>
+				<Line dir="355.686967678068" length="27.720012654029">
+					<Start>8702763.508091013879 373640.094069090788</Start>
+					<End>8702761.423392450437 373667.735580146429</End>
+				</Line>
+				<Line dir="350.167168767092" length="23.850079469861">
+					<Start>8702761.423392450437 373667.735580146429</Start>
+					<End>8702757.350416049361 373691.235306824732</End>
+				</Line>
+				<Line dir="344.911087421206" length="2.309770744057">
+					<Start>8702757.350416049361 373691.235306824732</Start>
+					<End>8702756.749141903594 373693.465443657245</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-001">
+				<ProfAlign name="CC-T9A-001">
+					<PVI>0. 4506.106269288808</PVI>
+					<PVI>57.323583045101 4501.216152962297</PVI>
+					<PVI>107.315224206424 4494.034994956106</PVI>
+					<PVI>142.416390186117 4487.725132212043</PVI>
+					<PVI>179.357784526481 4484.838420091197</PVI>
+					<PVI>218.588156156417 4480.944370597601</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-002" length="23.859917178681" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="168.846380263361" length="1.668139716021">
+					<Start>8702750.649544702843 373716.528747725999</Start>
+					<End>8702750.972230009735 373714.892115725554</End>
+				</Line>
+				<Line dir="164.911087367354" length="22.19177746266">
+					<Start>8702750.972230009735 373714.892115725554</Start>
+					<End>8702756.749141903594 373693.465443657245</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-002">
+				<ProfAlign name="CC-T9A-002">
+					<PVI>0. 4483.023398768157</PVI>
+					<PVI>12.865955508489 4481.277673473582</PVI>
+					<PVI>23.859917178692 4480.944370597601</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-003" length="27.781315827027" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="348.846380198881" length="27.781315827027">
+					<Start>8702750.649544702843 373716.528747724486</Start>
+					<End>8702745.27552093938 373743.785331840452</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-003">
+				<ProfAlign name="CC-T9A-003">
+					<PVI>0. 4483.023398768157</PVI>
+					<PVI>27.781315827044 4478.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-004" length="19.775575340013" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="164.553580109974" length="19.775575340013">
+					<Start>8702740.008551137522 373762.846612204972</Start>
+					<End>8702745.27552093938 373743.785331840452</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-004">
+				<ProfAlign name="CC-T9A-004">
+					<PVI>-0.000000000233 4480.418373355642</PVI>
+					<PVI>9.529517948395 4478.18179641664</PVI>
+					<PVI>19.775575340027 4478.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-005" length="14.206564414617" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="344.553580117777" length="14.206564414617">
+					<Start>8702740.008551137522 373762.846612204972</Start>
+					<End>8702736.224815674126 373776.54003465554</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-005">
+				<ProfAlign name="CC-T9A-005">
+					<PVI>0. 4480.418373355642</PVI>
+					<PVI>14.206564414606 4477.178412865847</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-006" length="64.726071579823" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="155.255991680059" length="40.56644788172">
+					<Start>8702711.80605392158 373836.366789216176</Start>
+					<End>8702728.785739710554 373799.524870641704</End>
+				</Line>
+				<Line dir="161.964299566387" length="23.212744718801">
+					<Start>8702728.785739710554 373799.524870641704</Start>
+					<End>8702735.972626652569 373777.452712309023</End>
+				</Line>
+				<Line dir="164.553580091748" length="0.946878979301">
+					<Start>8702735.972626652569 373777.452712309023</Start>
+					<End>8702736.224815674126 373776.540034655714</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-006">
+				<ProfAlign name="CC-T9A-006">
+					<PVI>-0.000000000407 4490.626672023907</PVI>
+					<PVI>26.504947675334 4482.174910383299</PVI>
+					<PVI>42.209989990632 4478.395538888872</PVI>
+					<PVI>64.726071579847 4477.178412865847</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-007" length="5.206758352015" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="359.444710231236" length="5.206758352015">
+					<Start>8702711.80605392158 373836.366789216176</Start>
+					<End>8702711.75559271127 373841.573303040466</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-007">
+				<ProfAlign name="CC-T9A-007">
+					<PVI>0.000000000524 4490.626672023907</PVI>
+					<PVI>5.206758351997 4487.114445790648</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-008" length="5.41290637603" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="153.389886791823" length="4.829736034506">
+					<Start>8702709.52787826024 373846.471054424997</Start>
+					<End>8702711.691198686138 373842.15290726471</End>
+				</Line>
+				<Line dir="173.66043751928" length="0.583170341525">
+					<Start>8702711.691198686138 373842.15290726471</Start>
+					<End>8702711.75559271127 373841.573303040466</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-008">
+				<ProfAlign name="CC-T9A-008">
+					<PVI>0. 4489.677059043199</PVI>
+					<PVI>5.412906376005 4487.114445790648</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-009" length="60.415990977196" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="346.393603892728" length="20.343054672965">
+					<Start>8702709.52787826024 373846.471054424997</Start>
+					<End>8702704.742162143812 373866.243176078482</End>
+				</Line>
+				<Line dir="344.227709468725" length="40.072936304232">
+					<Start>8702704.742162143812 373866.243176078482</Start>
+					<End>8702693.849742334336 373904.807348761649</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-009">
+				<ProfAlign name="CC-T9A-009">
+					<PVI>0. 4489.677059043199</PVI>
+					<PVI>28.287407623196 4485.486108027399</PVI>
+					<PVI>60.415990977199 4484.277188701555</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-010" length="46.632636711113" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="165.036724127336" length="26.185079737767">
+					<Start>8702678.679540248588 373948.742870221206</Start>
+					<End>8702685.440524566919 373923.445686743187</End>
+				</Line>
+				<Line dir="155.716126199731" length="20.447556973346">
+					<Start>8702685.440524566919 373923.445686743187</Start>
+					<End>8702693.849742334336 373904.807348761533</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-010">
+				<ProfAlign name="CC-T9A-010">
+					<PVI>0. 4489.540535092354</PVI>
+					<PVI>30.581450804078 4488.506394250318</PVI>
+					<PVI>46.632636711118 4484.277188701555</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-011" length="53.389210927428" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="345.036724116934" length="5.522301421406">
+					<Start>8702678.679540248588 373948.74287022074</Start>
+					<End>8702677.25368271023 373954.077918793075</End>
+				</Line>
+				<Line dir="354.58815227879" length="31.438085127026">
+					<Start>8702677.25368271023 373954.077918793075</Start>
+					<End>8702674.288625637069 373985.375868134957</End>
+				</Line>
+				<Line dir="356.348868207006" length="14.788243049573">
+					<Start>8702674.288625637069 373985.375868134957</Start>
+					<End>8702673.346893290058 374000.134095422807</End>
+				</Line>
+				<Line dir="346.408944398921" length="1.640581329423">
+					<Start>8702673.346893290058 374000.134095422807</Start>
+					<End>8702672.961372463033 374001.728736696066</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-011">
+				<ProfAlign name="CC-T9A-011">
+					<PVI>0. 4489.540535092354</PVI>
+					<PVI>24.066231623292 4483.191824249923</PVI>
+					<PVI>53.389210927417 4464.583502188325</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-012" length="34.361537780452" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="166.408944328367" length="34.361537780452">
+					<Start>8702664.886741664261 374035.128072259889</Start>
+					<End>8702672.961372463033 374001.728736696125</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-012">
+				<ProfAlign name="CC-T9A-012">
+					<PVI>-0.000000000233 4473.185067240149</PVI>
+					<PVI>14.210193652951 4471.222492074594</PVI>
+					<PVI>34.35687611904 4464.583502188325</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-013" length="200.871504194185" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="346.408944317701" length="8.829413333651">
+					<Start>8702664.886741664261 374035.128072259424</Start>
+					<End>8702662.811914473772 374043.710241678986</End>
+				</Line>
+				<Line dir="350.048659342783" length="30.974710812325">
+					<Start>8702662.811914473772 374043.710241678986</Start>
+					<End>8702657.459120441228 374074.218933980563</End>
+				</Line>
+				<Line dir="347.349532714173" length="97.366380952032">
+					<Start>8702657.459120441228 374074.218933980563</Start>
+					<End>8702636.135613895953 374169.221671879583</End>
+				</Line>
+				<Line dir="343.397913063367" length="49.73742550796">
+					<Start>8702636.135613895953 374169.221671879583</Start>
+					<End>8702621.924473885447 374216.885651945893</End>
+				</Line>
+				<Line dir="345.991336490105" length="13.963573588218">
+					<Start>8702621.924473885447 374216.885651945893</Start>
+					<End>8702618.544331062585 374230.433936776477</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-013">
+				<ProfAlign name="CC-T9A-013">
+					<PVI>0. 4473.185067240149</PVI>
+					<PVI>74.823670042446 4461.90414224565</PVI>
+					<PVI>153.653859043668 4456.25694623217</PVI>
+					<PVI>186.11533425987 4454.79318793118</PVI>
+					<PVI>200.871504194161 4447.417773678899</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-014" length="41.95959048977" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="161.799203944572" length="17.119514174478">
+					<Start>8702603.318337321281 374269.48814391694</Start>
+					<End>8702608.665585340932 374253.225158207468</End>
+				</Line>
+				<Line dir="156.565910807653" length="24.840076315292">
+					<Start>8702608.665585340932 374253.225158207468</Start>
+					<End>8702618.544331062585 374230.433936776477</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-014">
+				<ProfAlign name="CC-T9A-014">
+					<PVI>0.004291451944 4458.437599256635</PVI>
+					<PVI>18.287491890253 4457.401208749041</PVI>
+					<PVI>41.959590489743 4447.417773678899</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-015" length="15.136584982122" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="333.267600752963" length="15.136584982122">
+					<Start>8702603.318337321281 374269.48814391694</Start>
+					<End>8702596.509536534548 374283.006887821888</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-015">
+				<ProfAlign name="CC-T9A-015">
+					<PVI>0.000000000466 4458.437599256635</PVI>
+					<PVI>15.136584982101 4454.960313865915</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-016" length="13.826183334242" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="162.895400060485" length="0.61385756552">
+					<Start>8702590.77363377437 374295.581236209022</Start>
+					<End>8702590.954179756343 374294.994529928896</End>
+				</Line>
+				<Line dir="155.135878504827" length="13.212325768722">
+					<Start>8702590.954179756343 374294.994529928896</Start>
+					<End>8702596.509536534548 374283.006887821888</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-016">
+				<ProfAlign name="CC-T9A-016">
+					<PVI>0. 4457.774436019361</PVI>
+					<PVI>13.826183334226 4454.960313865915</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-017" length="78.011290163798" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="342.895399901558" length="29.363492546012">
+					<Start>8702590.773633776233 374295.581236200756</Start>
+					<End>8702582.13732962124 374323.645963974996</End>
+				</Line>
+				<Line dir="344.458695820398" length="46.638703107167">
+					<Start>8702582.13732962124 374323.645963974996</Start>
+					<End>8702569.641282824799 374368.579441939422</End>
+				</Line>
+				<Line dir="344.012694370451" length="2.009094510619">
+					<Start>8702569.641282824799 374368.579441939422</Start>
+					<End>8702569.087929228321 374370.51083018363</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-017">
+				<ProfAlign name="CC-T9A-017">
+					<PVI>0. 4457.770205436274</PVI>
+					<PVI>62.911662147264 4454.445709472522</PVI>
+					<PVI>78.011290163791 4451.977645816281</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-018" length="27.259121217637" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="164.012694332454" length="27.259121217637">
+					<Start>8702561.580102832988 374396.715643336473</Start>
+					<End>8702569.087929228321 374370.51083018363</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-018">
+				<ProfAlign name="CC-T9A-018">
+					<PVI>0.000297683699 4453.04440689832</PVI>
+					<PVI>27.259121217648 4451.977645816281</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-019" length="34.375639446336" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="344.012694327473" length="11.381893712582">
+					<Start>8702561.580102832988 374396.71564333624</Start>
+					<End>8702558.445251882076 374407.657316608645</End>
+				</Line>
+				<Line dir="346.528901476202" length="22.993745733754">
+					<Start>8702558.445251882076 374407.657316608645</Start>
+					<End>8702553.088747395203 374430.018448121846</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-019">
+				<ProfAlign name="CC-T9A-019">
+					<PVI>0.000000000116 4453.04440689832</PVI>
+					<PVI>34.375639446313 4450.363326696679</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-020" length="40.902737529776" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="346.528901480936" length="16.744514733571">
+					<Start>8702553.088747395203 374430.018448121496</Start>
+					<End>8702549.188031552359 374446.302280274162</End>
+				</Line>
+				<Line dir="348.901304615103" length="24.158222796205">
+					<Start>8702549.188031552359 374446.302280274162</Start>
+					<End>8702544.537582781166 374470.008672975237</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-020">
+				<ProfAlign name="CC-T9A-020">
+					<PVI>0. 4450.363326696679</PVI>
+					<PVI>40.902737529774 4447.402112254873</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-021" length="274.478737090976" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="348.901304623745" length="7.033041308472">
+					<Start>8702544.537582781166 374470.008672975237</Start>
+					<End>8702543.183724984527 374476.910175645899</End>
+				</Line>
+				<Line dir="349.064524132259" length="50.239615736397">
+					<Start>8702543.183724984527 374476.910175645899</Start>
+					<End>8702533.653098724782 374526.237512412015</End>
+				</Line>
+				<Line dir="351.903528142442" length="39.030920247133">
+					<Start>8702533.653098724782 374526.237512412015</Start>
+					<End>8702528.155973445624 374564.879385412729</End>
+				</Line>
+				<Line dir="347.341634830095" length="32.56464213395">
+					<Start>8702528.155973445624 374564.879385412729</Start>
+					<End>8702521.019847005606 374596.652512686327</End>
+				</Line>
+				<Line dir="345.496688245742" length="40.495526410482">
+					<Start>8702521.019847005606 374596.652512686327</Start>
+					<End>8702510.878310829401 374635.857574900903</End>
+				</Line>
+				<Line dir="347.093733772682" length="65.151172465828">
+					<Start>8702510.878310829401 374635.857574900903</Start>
+					<End>8702496.326358597726 374699.362818463298</End>
+				</Line>
+				<Line dir="347.712771556305" length="34.870546711609">
+					<Start>8702496.326358597726 374699.362818463298</Start>
+					<End>8702488.905467169359 374733.43458681152</End>
+				</Line>
+				<Line dir="345.639900718485" length="5.093272077106">
+					<Start>8702488.905467169359 374733.43458681152</Start>
+					<End>8702487.642257733271 374738.368725274515</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-021">
+				<ProfAlign name="CC-T9A-021">
+					<PVI>-0.000000000466 4447.402112254873</PVI>
+					<PVI>91.869620434649 4433.85361010395</PVI>
+					<PVI>274.478737091005 4425.602519456297</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-022" length="33.372315432725" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="161.55053929735" length="33.372315432725">
+					<Start>8702477.080986529589 374770.025809598621</Start>
+					<End>8702487.642257733271 374738.368725274515</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-022">
+				<ProfAlign name="CC-T9A-022">
+					<PVI>0. 4427.212633475661</PVI>
+					<PVI>33.371957985684 4425.602519456297</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-023" length="8.662443807814" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="1.585972371176" length="8.662443807814">
+					<Start>8702477.080986529589 374770.025809598621</Start>
+					<End>8702477.320736164227 374778.684935006895</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-023">
+				<ProfAlign name="CC-T9A-023">
+					<PVI>0. 4427.212633475661</PVI>
+					<PVI>8.662443807814 4424.813382819295</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-024" length="10.695589308821" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="152.326369114443" length="10.054231045255">
+					<Start>8702472.492137592286 374788.210356815602</Start>
+					<End>8702477.161669498309 374779.306254744646</End>
+				</Line>
+				<Line dir="165.639900764348" length="0.641358263566">
+					<Start>8702477.161669498309 374779.306254744646</Start>
+					<End>8702477.320736164227 374778.684935005673</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-024">
+				<ProfAlign name="CC-T9A-024">
+					<PVI>-0.000000000116 4427.84115453437</PVI>
+					<PVI>10.695589308802 4424.813382819295</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-025" length="70.101251547069" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="341.703284679985" length="24.777564799491">
+					<Start>8702472.492137592286 374788.210356815602</Start>
+					<End>8702464.713517801836 374811.735254085273</End>
+				</Line>
+				<Line dir="341.034428550153" length="25.168731793262">
+					<Start>8702464.713517801836 374811.735254085273</Start>
+					<End>8702456.533681439236 374835.537677011569</End>
+				</Line>
+				<Line dir="341.287463156" length="20.154954954316">
+					<Start>8702456.533681439236 374835.537677011569</Start>
+					<End>8702450.067563928664 374854.627243102761</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-025">
+				<ProfAlign name="CC-T9A-025">
+					<PVI>-0.000000000116 4427.84115453437</PVI>
+					<PVI>70.10125154705 4423.061184769496</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-026" length="169.982861791844" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="158.85301456803" length="8.84794039394">
+					<Start>8702390.253539521247 375013.602704132616</Start>
+					<End>8702393.445538034663 375005.350601691112</End>
+				</Line>
+				<Line dir="157.622012384276" length="14.359056167224">
+					<Start>8702393.445538034663 375005.350601691112</Start>
+					<End>8702398.912248231471 374992.072892037802</End>
+				</Line>
+				<Line dir="162.160305526599" length="14.438887434006">
+					<Start>8702398.912248231471 374992.072892037802</Start>
+					<End>8702403.335671657696 374978.328264159092</End>
+				</Line>
+				<Line dir="163.262744268854" length="32.056517984441">
+					<Start>8702403.335671657696 374978.328264159092</Start>
+					<End>8702412.567412497476 374947.629806439625</End>
+				</Line>
+				<Line dir="158.421275801347" length="49.394591585017">
+					<Start>8702412.567412497476 374947.629806439625</Start>
+					<End>8702430.733719373122 374901.697127741878</End>
+				</Line>
+				<Line dir="157.669707873786" length="50.885868227216">
+					<Start>8702430.733719373122 374901.697127741878</Start>
+					<End>8702450.067563928664 374854.627243102761</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-026">
+				<ProfAlign name="CC-T9A-026">
+					<PVI>0. 4427.779980616644</PVI>
+					<PVI>47.527396816644 4424.633080016822</PVI>
+					<PVI>169.982861791854 4423.061184769496</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-027" length="40.808069438155" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="351.341302551258" length="32.808069437925">
+					<Start>8702390.253539521247 375013.602704132616</Start>
+					<End>8702385.314343398437 375046.036849132972</End>
+				</Line>
+				<Line dir="340.730939930913" length="8.00000000023">
+					<Start>8702385.314343398437 375046.036849132972</Start>
+					<End>8702382.674305889755 375053.588683476788</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-027">
+				<ProfAlign name="CC-T9A-027">
+					<PVI>0. 4427.779980616644</PVI>
+					<PVI>40.80806943815 4426.395602785051</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-028" length="107.656447271787" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="359.950569841558" length="49.974380099318">
+					<Start>8702447.674925617874 374965.625398966833</Start>
+					<End>8702447.631811775267 375015.599760468584</End>
+				</Line>
+				<Line dir="5.395647780792" length="41.796363605993">
+					<Start>8702447.631811775267 375015.599760468584</Start>
+					<End>8702451.562036260962 375057.210928995511</End>
+				</Line>
+				<Line dir="7.731209272984" length="9.855480261565">
+					<Start>8702451.562036260962 375057.210928995511</Start>
+					<End>8702452.887854190543 375066.976823629579</End>
+				</Line>
+				<Line dir="22.904853931618" length="6.030223304912">
+					<Start>8702452.887854190543 375066.976823629579</Start>
+					<End>8702455.234829094261 375072.531578521419</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-028">
+				<ProfAlign name="CC-T9A-028">
+					<PVI>0. 4414.221138751134</PVI>
+					<PVI>62.275027776021 4411.991058154032</PVI>
+					<PVI>107.656447271816 4407.883634982631</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-029" length="80.327742327383" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="195.909071783151" length="3.01340551481">
+					<Start>8702667.056297954172 375451.480409574171</Start>
+					<End>8702666.230288878083 375448.582423755899</End>
+				</Line>
+				<Line dir="201.701776398598" length="12.650883401254">
+					<Start>8702666.230288878083 375448.582423755899</Start>
+					<End>8702661.552301334217 375436.828220959811</End>
+				</Line>
+				<Line dir="200.849072219203" length="17.921536043683">
+					<Start>8702661.552301334217 375436.828220959811</Start>
+					<End>8702655.173892533407 375420.080165689578</End>
+				</Line>
+				<Line dir="206.253298972193" length="9.991532043297">
+					<Start>8702655.173892533407 375420.080165689578</Start>
+					<End>8702650.754234956577 375411.119287413661</End>
+				</Line>
+				<Line dir="210.253753205151" length="29.470195526781">
+					<Start>8702650.754234956577 375411.119287413661</Start>
+					<End>8702635.906249776483 375385.662858746655</End>
+				</Line>
+				<Line dir="226.961804949091" length="7.280189797558">
+					<Start>8702635.906249776483 375385.662858746655</Start>
+					<End>8702630.585167068988 375380.694232949871</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-029">
+				<ProfAlign name="CC-T9A-029">
+					<PVI>0. 4417.99504718557</PVI>
+					<PVI>38.185174177168 4416.026353219524</PVI>
+					<PVI>80.327742327354 4406.408331852406</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-030" length="9.099331969506" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="15.909071808788" length="9.099331969506">
+					<Start>8702667.056297954172 375451.480409573123</Start>
+					<End>8702669.550529403612 375460.23121820821</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-030">
+				<ProfAlign name="CC-T9A-030">
+					<PVI>0.000000000116 4417.99504718557</PVI>
+					<PVI>9.099331969512 4415.382116304711</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-031" length="148.41079533992" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="201.021857757747" length="2.144571573198">
+					<Start>8702714.478212831542 375601.421902033908</Start>
+					<End>8702713.708903377876 375599.420065328013</End>
+				</Line>
+				<Line dir="205.352525365085" length="13.403027802728">
+					<Start>8702713.708903377876 375599.420065328013</Start>
+					<End>8702707.969907909632 375587.307877858519</End>
+				</Line>
+				<Line dir="200.12650890413" length="17.80002077522">
+					<Start>8702707.969907909632 375587.307877858519</Start>
+					<End>8702701.84502495639 375570.594812657684</End>
+				</Line>
+				<Line dir="198.540404910872" length="40.012115270344">
+					<Start>8702701.84502495639 375570.594812657684</Start>
+					<End>8702689.122239260003 375532.659339910781</End>
+				</Line>
+				<Line dir="193.919244123301" length="20.551093123576">
+					<Start>8702689.122239260003 375532.659339910781</Start>
+					<End>8702684.178590234369 375512.711714415869</End>
+				</Line>
+				<Line dir="196.700509977029" length="29.692131512038">
+					<Start>8702684.178590234369 375512.711714415869</Start>
+					<End>8702675.645990751684 375484.271998879383</End>
+				</Line>
+				<Line dir="193.228348606497" length="15.562451104668">
+					<Start>8702675.645990751684 375484.271998879383</Start>
+					<End>8702672.084795441478 375469.122484948311</End>
+				</Line>
+				<Line dir="195.909071792057" length="2.449632989506">
+					<Start>8702672.084795441478 375469.122484948311</Start>
+					<End>8702671.41332289204 375466.766677995562</End>
+				</Line>
+				<Line dir="195.909071813177" length="6.795751188644">
+					<Start>8702671.41332289204 375466.766677995562</Start>
+					<End>8702669.550529403612 375460.231218207802</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-031">
+				<ProfAlign name="CC-T9A-031">
+					<PVI>-0.000000000116 4438.316430510953</PVI>
+					<PVI>30.045678113296 4431.062752487138</PVI>
+					<PVI>55. 4427.</PVI>
+					<PVI>80.190071176621 4419.260288201272</PVI>
+					<PVI>125.711197954253 4415.795063184574</PVI>
+					<PVI>148.410795339907 4415.382116304711</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-032" length="27.104180250065" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="351.914110974214" length="8.920107483284">
+					<Start>8702714.478212831542 375601.421902033908</Start>
+					<End>8702713.223533689976 375610.253328745661</End>
+				</Line>
+				<Line dir="355.859938288345" length="18.184072766781">
+					<Start>8702713.223533689976 375610.253328745661</Start>
+					<End>8702711.910737354308 375628.389951037825</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-032">
+				<ProfAlign name="CC-T9A-032">
+					<PVI>-0.000000000349 4438.316430510953</PVI>
+					<PVI>27.104180250084 4430.984340062365</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-033" length="6.807933769015" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="217.745999518674" length="6.807933769015">
+					<Start>8702716.07829619199 375633.77320428635</Start>
+					<End>8702711.910737354308 375628.389951037825</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-033">
+				<ProfAlign name="CC-T9A-033">
+					<PVI>0.000000000698 4435.299757022411</PVI>
+					<PVI>6.807933769014 4430.984340062365</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-034" length="22.648003626282" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="2.633722909691" length="12.040189694132">
+					<Start>8702716.07829619199 375633.77320428635</Start>
+					<End>8702716.631554348394 375645.800675894425</End>
+				</Line>
+				<Line dir="16.468616959564" length="10.607813932151">
+					<Start>8702716.631554348394 375645.800675894425</Start>
+					<End>8702719.638764800504 375655.973305923864</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-034">
+				<ProfAlign name="CC-T9A-034">
+					<PVI>0.000000000116 4435.299757022411</PVI>
+					<PVI>22.648003626266 4429.824923969805</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-035" length="74.840320026617" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="199.836237534626" length="40.581325001717">
+					<Start>8702741.941932223737 375727.326209059684</Start>
+					<End>8702728.171352472156 375689.152722551371</End>
+				</Line>
+				<Line dir="194.421967977798" length="34.2589950249">
+					<Start>8702728.171352472156 375689.152722551371</Start>
+					<End>8702719.638764800504 375655.973305923864</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-035">
+				<ProfAlign name="CC-T9A-035">
+					<PVI>0. 4446.571852797642</PVI>
+					<PVI>22.146527169156 4440.635849867016</PVI>
+					<PVI>65.869406908459 4436.32772138156</PVI>
+					<PVI>74.839776179986 4429.824923969805</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-036" length="25.249697622768" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="355.234332553298" length="7.823374114358">
+					<Start>8702741.941932221875 375727.326209056482</Start>
+					<End>8702741.291960716248 375735.122536369716</End>
+				</Line>
+				<Line dir="328.261025363902" length="17.426323508411">
+					<Start>8702741.291960716248 375735.122536369716</Start>
+					<End>8702732.124838327989 375749.942813632253</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-036">
+				<ProfAlign name="CC-T9A-036">
+					<PVI>0. 4446.571852797642</PVI>
+					<PVI>5.265839290805 4444.38145330362</PVI>
+					<PVI>13.812543856213 4434.041307592764</PVI>
+					<PVI>19.813170481997 4427.52889005281</PVI>
+					<PVI>25.249697622785 4424.644053302705</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-037" length="73.259967386228" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="185.023439767283" length="0.017375237379">
+					<Start>8702767.768389357254 375804.198542050377</Start>
+					<End>8702767.766867924482 375804.181233551994</End>
+				</Line>
+				<Line dir="193.83043549904" length="47.563766058512">
+					<Start>8702767.766867924482 375804.181233551994</Start>
+					<End>8702756.396783413365 375757.996463119751</End>
+				</Line>
+				<Line dir="245.759638548194" length="11.261240704563">
+					<Start>8702756.396783413365 375757.996463119751</Start>
+					<End>8702746.128433648497 375753.372986580129</End>
+				</Line>
+				<Line dir="256.23643173254" length="14.417585385774">
+					<Start>8702746.128433648497 375753.372986580129</Start>
+					<End>8702732.124838327989 375749.942813631787</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-037">
+				<ProfAlign name="CC-T9A-037">
+					<PVI>-0.000000000058 4460.006922058761</PVI>
+					<PVI>46.910316645284 4456.956684267148</PVI>
+					<PVI>55.663061823812 4444.514411674812</PVI>
+					<PVI>67.732631023624 4429.594427967444</PVI>
+					<PVI>73.259967386257 4424.644053302705</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-038" length="177.385999540706" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="5.023441165124" length="22.116601854622">
+					<Start>8702767.76892920211 375804.204683555465</Start>
+					<End>8702769.705531936139 375826.236334593152</End>
+				</Line>
+				<Line dir="356.968995909896" length="30.860929455363">
+					<Start>8702769.705531936139 375826.236334593152</Start>
+					<End>8702768.073719233274 375857.054091717117</End>
+				</Line>
+				<Line dir="343.851313063276" length="10.849716027729">
+					<Start>8702768.073719233274 375857.054091717117</Start>
+					<End>8702765.056077161804 375867.47571223462</End>
+				</Line>
+				<Line dir="1.840333531421" length="20.266271516434">
+					<Start>8702765.056077161804 375867.47571223462</Start>
+					<End>8702765.706915436313 375887.731530428864</End>
+				</Line>
+				<Line dir="8.487246640616" length="37.565752084536">
+					<Start>8702765.706915436313 375887.731530428864</Start>
+					<End>8702771.251217149198 375924.885890175647</End>
+				</Line>
+				<Line dir="14.592094323237" length="15.88621940032">
+					<Start>8702771.251217149198 375924.885890175647</Start>
+					<End>8702775.253525039181 375940.259682758769</End>
+				</Line>
+				<Line dir="10.786036415104" length="39.840509201701">
+					<Start>8702775.253525039181 375940.259682758769</Start>
+					<End>8702782.709354236722 375979.396325236477</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-038">
+				<ProfAlign name="CC-T9A-038">
+					<PVI>0.000000000407 4460.006922058761</PVI>
+					<PVI>46.650992767885 4446.397965380922</PVI>
+					<PVI>86.416929023806 4435.920675631613</PVI>
+					<PVI>121.520225449582 4430.85982940346</PVI>
+					<PVI>177.385999540682 4428.474163834006</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-039" length="280.379459445301" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="225.946965544178" length="82.256715722553">
+					<Start>8702936.333617955446 376209.84631726821</Start>
+					<End>8702877.216004386544 376152.651255878445</End>
+				</Line>
+				<Line dir="214.762441882977" length="42.673713101533">
+					<Start>8702877.216004386544 376152.651255878445</Start>
+					<End>8702852.884512709454 376117.593812979118</End>
+				</Line>
+				<Line dir="212.122707165531" length="17.102453614987">
+					<Start>8702852.884512709454 376117.593812979118</Start>
+					<End>8702843.790552111343 376103.109552546055</End>
+				</Line>
+				<Line dir="210.848548191636" length="62.659896781651">
+					<Start>8702843.790552111343 376103.109552546055</Start>
+					<End>8702811.660405518487 376049.314419451985</End>
+				</Line>
+				<Line dir="201.370464786376" length="33.75890844323">
+					<Start>8702811.660405518487 376049.314419451985</Start>
+					<End>8702799.358767682686 376017.876645901124</End>
+				</Line>
+				<Line dir="203.3968542659" length="41.927771781347">
+					<Start>8702799.358767682686 376017.876645901124</Start>
+					<End>8702782.709354236722 375979.396325236477</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-039">
+				<ProfAlign name="CC-T9A-039">
+					<PVI>0. 4444.325500302017</PVI>
+					<PVI>102.622045646247 4437.386600622907</PVI>
+					<PVI>245. 4434.</PVI>
+					<PVI>280.379459445307 4428.474163834006</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-040" length="67.712993271151" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="45.946965547433" length="7.656727772784">
+					<Start>8702936.333617955446 376209.84631726821</Start>
+					<End>8702941.836481396109 376215.170223178342</End>
+				</Line>
+				<Line dir="46.104401442084" length="33.332991181609">
+					<Start>8702941.836481396109 376215.170223178342</Start>
+					<End>8702965.856380721554 376238.281535073358</End>
+				</Line>
+				<Line dir="45.527571110486" length="26.723274316758">
+					<Start>8702965.856380721554 376238.281535073358</Start>
+					<End>8702984.925779208541 376257.002951460832</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-040">
+				<ProfAlign name="CC-T9A-040">
+					<PVI>0.000000000116 4444.325500302017</PVI>
+					<PVI>28.86262797442 4440.969205306843</PVI>
+					<PVI>67.712993271125 4427.124555716291</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-041" length="31.455686983671" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="246.562712068407" length="31.455686983671">
+					<Start>8703013.786245206371 376269.514296152862</Start>
+					<End>8702984.925779208541 376257.002951460832</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-041">
+				<ProfAlign name="CC-T9A-041">
+					<PVI>0. 4437.160853387788</PVI>
+					<PVI>31.455686983652 4427.124555716291</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-042" length="152.124002910117" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="69.43306535521" length="0.008835521277">
+					<Start>8703013.792543409392 376269.516659344663</Start>
+					<End>8703013.80081577599 376269.519763275573</End>
+				</Line>
+				<Line dir="60.929795027415" length="84.050703065012">
+					<Start>8703013.80081577599 376269.519763275573</Start>
+					<End>8703087.263232333586 376310.358397425618</End>
+				</Line>
+				<Line dir="70.694766688464" length="67.6492323457">
+					<Start>8703087.263232333586 376310.358397425618</Start>
+					<End>8703151.108599686995 376332.723274006334</End>
+				</Line>
+				<Line dir="77.228577252001" length="0.415231978128">
+					<Start>8703151.108599686995 376332.723274006334</Start>
+					<End>8703151.513558715582 376332.815066058422</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-042">
+				<ProfAlign name="CC-T9A-042">
+					<PVI>0. 4437.160853387788</PVI>
+					<PVI>59.495079403918 4430.484831986949</PVI>
+					<PVI>107.490229942137 4427.06048415415</PVI>
+					<PVI>152.124002910103 4424.539627209306</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-043" length="49.747960214331" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="250.695256046204" length="4.529441890576">
+					<Start>8703199.888126473874 376344.308566249325</Start>
+					<End>8703195.613358873874 376342.811166567844</End>
+				</Line>
+				<Line dir="257.22857725579" length="45.218518323755">
+					<Start>8703195.613358873874 376342.811166567844</Start>
+					<End>8703151.513558715582 376332.815066058422</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-043">
+				<ProfAlign name="CC-T9A-043">
+					<PVI>0. 4429.503169812262</PVI>
+					<PVI>49.747960214328 4424.539627209306</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-044" length="375.16934925326" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="70.695256043238" length="47.606856890806">
+					<Start>8703199.888126473874 376344.308566249325</Start>
+					<End>8703244.818220354617 376360.047037804383</End>
+				</Line>
+				<Line dir="66.809158065388" length="38.879735216207">
+					<Start>8703244.818220354617 376360.047037804383</Start>
+					<End>8703280.556406658143 376375.357682801143</End>
+				</Line>
+				<Line dir="61.033566232956" length="46.000322553618">
+					<Start>8703280.556406658143 376375.357682801143</Start>
+					<End>8703320.80225347355 376397.63550785539</End>
+				</Line>
+				<Line dir="60.296747512328" length="52.7367277366">
+					<Start>8703320.80225347355 376397.63550785539</Start>
+					<End>8703366.609553832561 376423.766977124906</End>
+				</Line>
+				<Line dir="61.549335180567" length="18.850426151072">
+					<Start>8703366.609553832561 376423.766977124906</Start>
+					<End>8703383.183369714767 376432.747355356347</End>
+				</Line>
+				<Line dir="55.373489652183" length="32.035520904573">
+					<Start>8703383.183369714767 376432.747355356347</Start>
+					<End>8703409.544552309439 376450.950724600465</End>
+				</Line>
+				<Line dir="51.894359207194" length="106.363496358841">
+					<Start>8703409.544552309439 376450.950724600465</Start>
+					<End>8703493.239250937477 376516.589057754492</End>
+				</Line>
+				<Line dir="57.311881534384" length="32.696263441543">
+					<Start>8703493.239250937477 376516.589057754492</Start>
+					<End>8703520.757171545178 376534.247191530943</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-044">
+				<ProfAlign name="CC-T9A-044">
+					<PVI>0. 4429.503169812262</PVI>
+					<PVI>169.906010461098 4414.50246248953</PVI>
+					<PVI>270.745824099344 4410.741708768532</PVI>
+					<PVI>325. 4404.</PVI>
+					<PVI>375.169349253236 4401.078851249069</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-045" length="91.231725764344" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="240.009830673689" length="8.528475057996">
+					<Start>8703607.298248082399 376559.517933613562</Start>
+					<End>8703599.911640487611 376555.254963398387</End>
+				</Line>
+				<Line dir="255.803676583756" length="18.223927520353">
+					<Start>8703599.911640487611 376555.254963398387</Start>
+					<End>8703582.244251869619 376550.785633058404</End>
+				</Line>
+				<Line dir="260.429806211811" length="18.421807875133">
+					<Start>8703582.244251869619 376550.785633058404</Start>
+					<End>8703564.078826567158 376547.722900786554</End>
+				</Line>
+				<Line dir="267.466959125585" length="13.74710852614">
+					<Start>8703564.078826567158 376547.722900786554</Start>
+					<End>8703550.345150321722 376547.115340406832</End>
+				</Line>
+				<Line dir="247.495918057743" length="29.123425799683">
+					<Start>8703550.345150321722 376547.115340406832</Start>
+					<End>8703523.439407387748 376535.968370976509</End>
+				</Line>
+				<Line dir="237.311881530774" length="3.18698098504">
+					<Start>8703523.439407387748 376535.968370976509</Start>
+					<End>8703520.757171545178 376534.247191530943</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-045">
+				<ProfAlign name="CC-T9A-045">
+					<PVI>0. 4421.270821163431</PVI>
+					<PVI>20.220607464376 4417.82311469689</PVI>
+					<PVI>36.252415288705 4415.914015825838</PVI>
+					<PVI>59.150915966078 4404.38340578042</PVI>
+					<PVI>91.231725764344 4401.078851249069</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-046" length="53.92782226873" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="60.009830677833" length="14.774817169606">
+					<Start>8703607.298248082399 376559.517933613562</Start>
+					<End>8703620.094882413745 376566.903146690049</End>
+				</Line>
+				<Line dir="79.636901954912" length="23.875138230861">
+					<Start>8703620.094882413745 376566.903146690049</Start>
+					<End>8703643.580558218062 376571.197940929269</End>
+				</Line>
+				<Line dir="93.041461230029" length="15.277866868263">
+					<Start>8703643.580558218062 376571.197940929269</Start>
+					<End>8703658.836904700845 376570.387318920169</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-046">
+				<ProfAlign name="CC-T9A-046">
+					<PVI>0.000000000407 4421.270821163431</PVI>
+					<PVI>14.081981463998 4415.868028212339</PVI>
+					<PVI>53.927822268743 4415.501185316592</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-047" length="133.158808577761" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="272.240766785234" length="29.067649292663">
+					<Start>8703791.654298288748 376569.711845492071</Start>
+					<End>8703762.608875574544 376570.848355392809</End>
+				</Line>
+				<Line dir="271.810723440069" length="18.206427562969">
+					<Start>8703762.608875574544 376570.848355392809</Start>
+					<End>8703744.411539135501 376571.42363891413</End>
+				</Line>
+				<Line dir="272.31789410141" length="46.429986209203">
+					<Start>8703744.411539135501 376571.42363891413</Start>
+					<End>8703698.019541347399 376573.301446309895</End>
+				</Line>
+				<Line dir="262.006526512236" length="26.064800352131">
+					<Start>8703698.019541347399 376573.301446309895</Start>
+					<End>8703672.207988800481 376569.676867366885</End>
+				</Line>
+				<Line dir="273.041461229877" length="13.389945160795">
+					<Start>8703672.207988800481 376569.676867366885</Start>
+					<End>8703658.836904700845 376570.387318920169</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-047">
+				<ProfAlign name="CC-T9A-047">
+					<PVI>0.000000000058 4430.693599697202</PVI>
+					<PVI>14.964940662263 4428.33273996599</PVI>
+					<PVI>60.854820882378 4426.616428364068</PVI>
+					<PVI>112.885204534803 4421.467194307595</PVI>
+					<PVI>133.158808577748 4415.501185316592</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-048" length="31.049741538075" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="92.240766785264" length="1.141402020072">
+					<Start>8703791.654298288748 376569.711845492071</Start>
+					<End>8703792.794827535748 376569.667218054761</End>
+				</Line>
+				<Line dir="82.340321610996" length="16.952420409682">
+					<Start>8703792.794827535748 376569.667218054761</Start>
+					<End>8703809.595985675231 376571.926785030693</End>
+				</Line>
+				<Line dir="50.713190563565" length="6.149698100699">
+					<Start>8703809.595985675231 376571.926785030693</Start>
+					<End>8703814.355765942484 376575.82079049258</End>
+				</Line>
+				<Line dir="88.704707468586" length="6.806221007621">
+					<Start>8703814.355765942484 376575.82079049258</Start>
+					<End>8703821.160247756168 376575.974646437622</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-048">
+				<ProfAlign name="CC-T9A-048">
+					<PVI>0. 4430.693599697202</PVI>
+					<PVI>31.049741538067 4422.284254265949</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-049" length="56.621065151056" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="258.036646519501" length="19.240914880062">
+					<Start>8703875.160287575796 376569.620576804678</Start>
+					<End>8703856.337278027087 376565.632204085006</End>
+				</Line>
+				<Line dir="281.338304966476" length="30.880100007336">
+					<Start>8703856.337278027087 376565.632204085006</Start>
+					<End>8703826.059851342812 376571.703283877054</End>
+				</Line>
+				<Line dir="311.081174945442" length="6.500050263658">
+					<Start>8703826.059851342812 376571.703283877054</Start>
+					<End>8703821.160247756168 376575.974646437622</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-049">
+				<ProfAlign name="CC-T9A-049">
+					<PVI>0.000000000116 4426.877791360021</PVI>
+					<PVI>56.621065151063 4422.284254265949</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-050" length="109.980023440587" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="92.428875263749" length="1.829347378449">
+					<Start>8703875.160287575796 376569.620576804678</Start>
+					<End>8703876.987991467118 376569.543050572451</End>
+				</Line>
+				<Line dir="86.349764865032" length="24.404863656422">
+					<Start>8703876.987991467118 376569.543050572451</Start>
+					<End>8703901.34334478341 376571.09679924167</End>
+				</Line>
+				<Line dir="82.060596600215" length="19.559572911475">
+					<Start>8703901.34334478341 376571.09679924167</Start>
+					<End>8703920.715433433652 376573.798479053658</End>
+				</Line>
+				<Line dir="67.174047330482" length="29.924834967361">
+					<Start>8703920.715433433652 376573.798479053658</Start>
+					<End>8703948.296780604869 376585.407313450123</End>
+				</Line>
+				<Line dir="41.108349008863" length="18.463883624139">
+					<Start>8703948.296780604869 376585.407313450123</Start>
+					<End>8703960.436507984996 376599.31925140362</End>
+				</Line>
+				<Line dir="74.27283019835" length="15.797520902742">
+					<Start>8703960.436507984996 376599.31925140362</Start>
+					<End>8703975.642622133717 376603.601278863673</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-050">
+				<ProfAlign name="CC-T9A-050">
+					<PVI>0. 4426.877791360021</PVI>
+					<PVI>41.134655289236 4422.359585026279</PVI>
+					<PVI>79.291469030431 4410.287109665573</PVI>
+					<PVI>95. 4394.</PVI>
+					<PVI>109.980023440614 4390.942849498242</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-051" length="30.694603115964" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="241.085180702478" length="16.314626148281">
+					<Start>8704004.302280602977 376611.671811766864</Start>
+					<End>8703990.021443925798 376603.78354642156</End>
+				</Line>
+				<Line dir="269.273751169254" length="14.379976967683">
+					<Start>8703990.021443925798 376603.78354642156</Start>
+					<End>8703975.642622133717 376603.601278863673</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-051">
+				<ProfAlign name="CC-T9A-051">
+					<PVI>0.000000000058 4394.571355892345</PVI>
+					<PVI>14.513339064026 4392.227901987731</PVI>
+					<PVI>30.69460311596 4390.942849498242</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-052" length="289.46258814349" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="74.27283018438" length="1.008348055161">
+					<Start>8704004.302280602977 376611.671811766864</Start>
+					<End>8704005.272879453376 376611.945131491637</End>
+				</Line>
+				<Line dir="72.608026542628" length="31.245004943894">
+					<Start>8704005.272879453376 376611.945131491637</Start>
+					<End>8704035.089431874454 376621.284485626966</End>
+				</Line>
+				<Line dir="69.89411356421" length="48.687194986672">
+					<Start>8704035.089431874454 376621.284485626966</Start>
+					<End>8704080.809577606618 376638.021009456599</End>
+				</Line>
+				<Line dir="62.329766121387" length="59.505692455533">
+					<Start>8704080.809577606618 376638.021009456599</Start>
+					<End>8704133.50990151614 376665.654382295324</End>
+				</Line>
+				<Line dir="56.922023751477" length="68.614777401855">
+					<Start>8704133.50990151614 376665.654382295324</Start>
+					<End>8704191.004183771089 376703.10294950282</End>
+				</Line>
+				<Line dir="51.774048643687" length="41.218607862759">
+					<Start>8704191.004183771089 376703.10294950282</Start>
+					<End>8704223.384562240914 376728.607551524707</End>
+				</Line>
+				<Line dir="49.040843921746" length="39.182962437616">
+					<Start>8704223.384562240914 376728.607551524707</Start>
+					<End>8704252.97463690117 376754.292800734867</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-052">
+				<ProfAlign name="CC-T9A-052">
+					<PVI>0.000000000058 4394.571355892345</PVI>
+					<PVI>45. 4390.</PVI>
+					<PVI>95. 4388.</PVI>
+					<PVI>180.252487193618 4378.323579575866</PVI>
+					<PVI>289.462588143477 4374.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-053" length="85.874867420505" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="230.352132655748" length="11.096591953541">
+					<Start>8704318.967291170731 376808.449928872345</Start>
+					<End>8704310.423132386059 376801.369554331002</End>
+				</Line>
+				<Line dir="227.025010477828" length="36.869484524332">
+					<Start>8704310.423132386059 376801.369554331002</Start>
+					<End>8704283.447524828836 376776.236399216519</End>
+				</Line>
+				<Line dir="246.142916338533" length="11.576341184961">
+					<Start>8704283.447524828836 376776.236399216519</Start>
+					<End>8704272.860299082473 376771.55427083018</End>
+				</Line>
+				<Line dir="229.040843920066" length="26.332449757671">
+					<Start>8704272.860299082473 376771.55427083018</Start>
+					<End>8704252.97463690117 376754.292800734867</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-053">
+				<ProfAlign name="CC-T9A-053">
+					<PVI>0. 4381.493721349165</PVI>
+					<PVI>85.874867420527 4374.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-054" length="311.775657413523" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="30.156228616738" length="14.883944125793">
+					<Start>8704318.967291170731 376808.449928872345</Start>
+					<End>8704326.44438239187 376821.319462648302</End>
+				</Line>
+				<Line dir="28.294796276373" length="10.980988768076">
+					<Start>8704326.44438239187 376821.319462648302</Start>
+					<End>8704331.649461554363 376830.988447353884</End>
+				</Line>
+				<Line dir="22.204233362506" length="17.209401926737">
+					<Start>8704331.649461554363 376830.988447353884</Start>
+					<End>8704338.153052778915 376846.92164589843</End>
+				</Line>
+				<Line dir="20.350995498908" length="48.850714313268">
+					<Start>8704338.153052778915 376846.92164589843</Start>
+					<End>8704355.141878988594 376892.723087719991</End>
+				</Line>
+				<Line dir="27.202993230551" length="33.687631145014">
+					<Start>8704355.141878988594 376892.723087719991</Start>
+					<End>8704370.541990615427 376922.684613950201</End>
+				</Line>
+				<Line dir="27.202993228178" length="11.189630422579">
+					<Start>8704370.541990615427 376922.684613950201</Start>
+					<End>8704375.657267400995 376932.636587242014</End>
+				</Line>
+				<Line dir="22.412835669894" length="68.886201282777">
+					<Start>8704375.657267400995 376932.636587242014</Start>
+					<End>8704401.92202517949 376996.319169052178</End>
+				</Line>
+				<Line dir="18.715525258547" length="100.053557876549">
+					<Start>8704401.92202517949 376996.319169052178</Start>
+					<End>8704434.026174418628 377091.082231715787</End>
+				</Line>
+				<Line dir="1.989654765396" length="6.03358755273">
+					<Start>8704434.026174418628 377091.082231715787</Start>
+					<End>8704434.235654832795 377097.112181691744</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-054">
+				<ProfAlign name="CC-T9A-054">
+					<PVI>0. 4381.493721349165</PVI>
+					<PVI>10. 4376.346326498315</PVI>
+					<PVI>35. 4375.573978833854</PVI>
+					<PVI>75. 4368.</PVI>
+					<PVI>115.681900724652 4361.635522700846</PVI>
+					<PVI>216.851876489643 4355.54075589031</PVI>
+					<PVI>311.775657413527 4337.34542837739</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="1.38061586"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-055" length="70.181106383079" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="204.07532033825" length="4.247395701953">
+					<Start>8704528.835251519457 377278.190879391215</Start>
+					<End>8704527.102580694482 377274.312964737532</End>
+				</Line>
+				<Line dir="216.824510381029" length="48.777678094787">
+					<Start>8704527.102580694482 377274.312964737532</Start>
+					<End>8704497.866894688457 377235.267650753958</End>
+				</Line>
+				<Line dir="218.465956156603" length="13.61058804861">
+					<Start>8704497.866894688457 377235.267650753958</Start>
+					<End>8704489.400434941053 377224.610861069697</End>
+				</Line>
+				<Line dir="239.62634700194" length="3.545444537727">
+					<Start>8704489.400434941053 377224.610861069697</Start>
+					<End>8704486.341615878046 377222.818152808468</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-055">
+				<ProfAlign name="CC-T9A-055">
+					<PVI>0. 4340.20407012105</PVI>
+					<PVI>70.181106383097 4327.801229009405</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-056" length="44.80661084702" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="24.075320308291" length="1.240807953973">
+					<Start>8704528.835251519457 377278.190879391215</Start>
+					<End>8704529.341423274949 377279.323749433446</End>
+				</Line>
+				<Line dir="10.883775076755" length="25.216840529873">
+					<Start>8704529.341423274949 377279.323749433446</Start>
+					<End>8704534.102800682187 377304.086995010206</End>
+				</Line>
+				<Line dir="6.385494090008" length="9.757533753944">
+					<Start>8704534.102800682187 377304.086995010206</Start>
+					<End>8704535.188007539138 377313.783994083991</End>
+				</Line>
+				<Line dir="26.13211370642" length="8.591428609229">
+					<Start>8704535.188007539138 377313.783994083991</Start>
+					<End>8704538.972037285566 377321.497214191419</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-056">
+				<ProfAlign name="CC-T9A-056">
+					<PVI>0. 4340.20407012105</PVI>
+					<PVI>44.806610847008 4328.834100784734</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-057" length="98.071836042353" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="194.716320783167" length="0.004393239812">
+					<Start>8704619.081811599433 377373.671558969363</Start>
+					<End>8704619.080695569515 377373.667309847893</End>
+				</Line>
+				<Line dir="224.22273111909" length="6.605821093096">
+					<Start>8704619.080695569515 377373.667309847893</Start>
+					<End>8704614.473469149321 377368.933354099572</End>
+				</Line>
+				<Line dir="247.133159419709" length="21.889997649663">
+					<Start>8704614.473469149321 377368.933354099572</Start>
+					<End>8704594.303796492517 377360.427103337948</End>
+				</Line>
+				<Line dir="237.257206914078" length="26.869320830526">
+					<Start>8704594.303796492517 377360.427103337948</Start>
+					<End>8704571.703821247444 377345.894329314528</End>
+				</Line>
+				<Line dir="264.884998641464" length="8.956142199345">
+					<Start>8704571.703821247444 377345.894329314528</Start>
+					<End>8704562.783344585449 377345.095843736897</End>
+				</Line>
+				<Line dir="227.500880416013" length="30.143871144377">
+					<Start>8704562.783344585449 377345.095843736897</Start>
+					<End>8704540.558638619259 377324.731281078071</End>
+				</Line>
+				<Line dir="206.132113722114" length="3.602289885534">
+					<Start>8704540.558638619259 377324.731281078071</Start>
+					<End>8704538.972037285566 377321.497214191419</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-057">
+				<ProfAlign name="CC-T9A-057">
+					<PVI>-0.000000000407 4361.521365378052</PVI>
+					<PVI>65. 4338.905877960846</PVI>
+					<PVI>98.071836042334 4328.834100784734</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-058" length="13.76747762681" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="22.784928953455" length="6.270312258699">
+					<Start>8704619.081811599433 377373.671558969363</Start>
+					<End>8704621.510134782642 377379.452567734232</End>
+				</Line>
+				<Line dir="23.563029533556" length="7.497165368111">
+					<Start>8704621.510134782642 377379.452567734232</Start>
+					<End>8704624.507184069604 377386.324625950539</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-058">
+				<ProfAlign name="CC-T9A-058">
+					<PVI>0.000000000116 4361.521365378052</PVI>
+					<PVI>13.767477626796 4359.278351636603</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-059" length="16.943631673209" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="235.593369558036" length="6.560484336677">
+					<Start>8704638.398172000423 377395.939904345956</Start>
+					<End>8704632.985456777737 377392.23282076855</End>
+				</Line>
+				<Line dir="238.780370246727" length="7.267408124142">
+					<Start>8704632.985456777737 377392.23282076855</Start>
+					<End>8704626.770465774462 377388.465977571381</End>
+				</Line>
+				<Line dir="226.585670139133" length="3.11573921239">
+					<Start>8704626.770465774462 377388.465977571381</Start>
+					<End>8704624.507184069604 377386.324625950539</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-059">
+				<ProfAlign name="CC-T9A-059">
+					<PVI>0.000000000466 4364.264047287405</PVI>
+					<PVI>16.943631673232 4359.278351636603</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-060" length="22.950091766678" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="13.138314464213" length="14.354836931455">
+					<Start>8704638.454802002758 377396.182522218383</Start>
+					<End>8704641.71769329533 377410.161609589937</End>
+				</Line>
+				<Line dir="36.438688243815" length="8.595254835223">
+					<Start>8704641.71769329533 377410.161609589937</Start>
+					<End>8704646.822950158268 377417.076431210618</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-060">
+				<ProfAlign name="CC-T9A-060">
+					<PVI>0.000000000233 4364.264047287405</PVI>
+					<PVI>22.950091766659 4356.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-061" length="110.241996453097" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="243.002459980813" length="44.616551122693">
+					<Start>8704738.723762229085 377475.945496217697</Start>
+					<End>8704698.969254463911 377455.69171270862</End>
+				</Line>
+				<Line dir="245.390221330655" length="21.349279466563">
+					<Start>8704698.969254463911 377455.69171270862</Start>
+					<End>8704679.559235747904 377446.801104901184</End>
+				</Line>
+				<Line dir="228.521883091633" length="41.468985376534">
+					<Start>8704679.559235747904 377446.801104901184</Start>
+					<End>8704648.49030938372 377419.334788025124</End>
+				</Line>
+				<Line dir="216.438688232843" length="2.807180487308">
+					<Start>8704648.49030938372 377419.334788025124</Start>
+					<End>8704646.822950158268 377417.076431210618</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-061">
+				<ProfAlign name="CC-T9A-061">
+					<PVI>0.000000000116 4368.780558392406</PVI>
+					<PVI>57.901681409101 4359.4842933584</PVI>
+					<PVI>110.241996453085 4356.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-062" length="72.629178164859" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="63.00245998563" length="2.008026309184">
+					<Start>8704738.723762229085 377475.945496217697</Start>
+					<End>8704740.512965910137 377476.857044266944</End>
+				</Line>
+				<Line dir="35.732536470313" length="51.13648061686">
+					<Start>8704740.512965910137 377476.857044266944</Start>
+					<End>8704770.376786870882 377518.367185768788</End>
+				</Line>
+				<Line dir="347.302346245655" length="11.149510582587">
+					<Start>8704770.376786870882 377518.367185768788</Start>
+					<End>8704767.926054690033 377529.244018856087</End>
+				</Line>
+				<Line dir="27.106237063362" length="8.335160656228">
+					<Start>8704767.926054690033 377529.244018856087</Start>
+					<End>8704771.723902383819 377536.663672221301</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-062">
+				<ProfAlign name="CC-T9A-062">
+					<PVI>0. 4368.780558392406</PVI>
+					<PVI>50.884732592676 4358.956719517708</PVI>
+					<PVI>65. 4351.366377532482</PVI>
+					<PVI>72.629178164876 4348.381927257404</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-063" length="29.472234779544" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="243.000394113607" length="7.756894192288">
+					<Start>8704799.105936389416 377539.429536938143</Start>
+					<End>8704792.194468833506 377535.90802820836</End>
+				</Line>
+				<Line dir="287.984998937773" length="12.909705303017">
+					<Start>8704792.194468833506 377535.90802820836</Start>
+					<End>8704779.915565427393 377539.894131838984</End>
+				</Line>
+				<Line dir="248.477735143049" length="8.80563528424">
+					<Start>8704779.915565427393 377539.894131838984</Start>
+					<End>8704771.723902383819 377536.663672221592</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-063">
+				<ProfAlign name="CC-T9A-063">
+					<PVI>0.000000000349 4362.085016379133</PVI>
+					<PVI>29.472234779561 4348.381927257404</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-064" length="47.123299163893" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="63.000394093744" length="1.217468627299">
+					<Start>8704799.105936389416 377539.429536938143</Start>
+					<End>8704800.19071268104 377539.982248667337</End>
+				</Line>
+				<Line dir="40.000884986151" length="45.905830536594">
+					<Start>8704800.19071268104 377539.982248667337</Start>
+					<End>8704829.698954928666 377575.147699278838</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-064">
+				<ProfAlign name="CC-T9A-064">
+					<PVI>0.000000000349 4362.085016379133</PVI>
+					<PVI>16.621099993819 4358.354744326323</PVI>
+					<PVI>47.123299163883 4354.935051346198</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-065" length="13.501513622909" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="220.000884988868" length="13.501513622909">
+					<Start>8704838.3777203504 377585.490324712649</Start>
+					<End>8704829.698954928666 377575.147699278838</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-065">
+				<ProfAlign name="CC-T9A-065">
+					<PVI>-0.000000000058 4356.932779870927</PVI>
+					<PVI>5.505358895753 4356.398999720812</PVI>
+					<PVI>8.872199554637 4355.204113993794</PVI>
+					<PVI>13.501513622934 4354.935051346198</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-066" length="17.646289304626" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="40.000884968231" length="1.763932466525">
+					<Start>8704838.3777203504 377585.490324712649</Start>
+					<End>8704839.51157515496 377586.84155786375</End>
+				</Line>
+				<Line dir="12.08203361823" length="7.112287600183">
+					<Start>8704839.51157515496 377586.84155786375</Start>
+					<End>8704841.00026191771 377593.796300607384</End>
+				</Line>
+				<Line dir="28.478451096435" length="8.770069237918">
+					<Start>8704841.00026191771 377593.796300607384</Start>
+					<End>8704845.182078281417 377601.505160856352</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-066">
+				<ProfAlign name="CC-T9A-066">
+					<PVI>0.000000000116 4356.932779870927</PVI>
+					<PVI>11.267824991373 4350.463220221922</PVI>
+					<PVI>14.579462512222 4345.251881727949</PVI>
+					<PVI>17.646289304597 4343.514952825382</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-067" length="105.4009643931" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="194.640566606429" length="1.724905396422">
+					<Start>8704912.416123664007 377678.353757872886</Start>
+					<End>8704911.980146143585 377676.684859365399</End>
+				</Line>
+				<Line dir="207.270097089363" length="17.326754894584">
+					<Start>8704911.980146143585 377676.684859365399</Start>
+					<End>8704904.041274495423 377661.283860951953</End>
+				</Line>
+				<Line dir="216.376820287206" length="33.441229408519">
+					<Start>8704904.041274495423 377661.283860951953</Start>
+					<End>8704884.207508454099 377634.359196627745</End>
+				</Line>
+				<Line dir="220.487066488193" length="25.447446289547">
+					<Start>8704884.207508454099 377634.359196627745</Start>
+					<End>8704867.68508255668 377615.005076520552</End>
+				</Line>
+				<Line dir="248.515559897157" length="20.754088739117">
+					<Start>8704867.68508255668 377615.005076520552</Start>
+					<End>8704848.373048817739 377607.403921854508</End>
+				</Line>
+				<Line dir="208.411440669701" length="6.706539664912">
+					<Start>8704848.373048817739 377607.403921854508</Start>
+					<End>8704845.182078281417 377601.505160856352</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-067">
+				<ProfAlign name="CC-T9A-067">
+					<PVI>0. 4362.</PVI>
+					<PVI>77.962107170431 4358.696888867766</PVI>
+					<PVI>95. 4352.666283523664</PVI>
+					<PVI>105.400964393106 4343.514952825382</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-068" length="253.722832103284" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="14.640566615994" length="10.585718663082">
+					<Start>8704912.416123664007 377678.353757872886</Start>
+					<End>8704915.091711198911 377688.595763094374</End>
+				</Line>
+				<Line dir="319.771926503406" length="53.694191872206">
+					<Start>8704915.091711198911 377688.595763094374</Start>
+					<End>8704880.414291866124 377729.59018746193</End>
+				</Line>
+				<Line dir="26.417870952428" length="24.118917907965">
+					<Start>8704880.414291866124 377729.59018746193</Start>
+					<End>8704891.14514904283 377751.190439898055</End>
+				</Line>
+				<Line dir="22.627230525846" length="10.44224859949">
+					<Start>8704891.14514904283 377751.190439898055</Start>
+					<End>8704895.162637598813 377760.828922222368</End>
+				</Line>
+				<Line dir="16.157828628278" length="16.761403707165">
+					<Start>8704895.162637598813 377760.828922222368</Start>
+					<End>8704899.827071860433 377776.928229886165</End>
+				</Line>
+				<Line dir="358.823771817099" length="22.497117572452">
+					<Start>8704899.827071860433 377776.928229886165</Start>
+					<End>8704899.36525974609 377799.420607009088</End>
+				</Line>
+				<Line dir="350.907104786766" length="22.605814530952">
+					<Start>8704899.36525974609 377799.420607009088</Start>
+					<End>8704895.792735721916 377821.742343561258</End>
+				</Line>
+				<Line dir="11.887193671601" length="26.211480839839">
+					<Start>8704895.792735721916 377821.742343561258</Start>
+					<End>8704901.191919952631 377847.39172050223</End>
+				</Line>
+				<Line dir="20.297345285002" length="17.435335441919">
+					<Start>8704901.191919952631 377847.39172050223</Start>
+					<End>8704907.24010174349 377863.744408935541</End>
+				</Line>
+				<Line dir="23.882250567506" length="49.370602968215">
+					<Start>8704907.24010174349 377863.744408935541</Start>
+					<End>8704927.228202315047 377908.887872172054</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-068">
+				<ProfAlign name="CC-T9A-068">
+					<PVI>0. 4362.</PVI>
+					<PVI>63.946773592965 4337.043134566396</PVI>
+					<PVI>104.688721752027 4335.166544167325</PVI>
+					<PVI>180.125736909104 4292.780172616243</PVI>
+					<PVI>230.662982852256 4278.19051608257</PVI>
+					<PVI>253.72283210326 4277.983363108709</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-069" length="99.827245206115" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="213.736051324723" length="3.787673358349">
+					<Start>8705002.912065211684 377982.751487464295</Start>
+					<End>8705000.808513410389 377979.601639961824</End>
+				</Line>
+				<Line dir="218.381995176896" length="28.994209449997">
+					<Start>8705000.808513410389 377979.601639961824</Start>
+					<End>8704982.805965878069 377956.87340941088</End>
+				</Line>
+				<Line dir="239.586889014261" length="12.318832226498">
+					<Start>8704982.805965878069 377956.87340941088</Start>
+					<End>8704972.182231439278 377950.637233178713</End>
+				</Line>
+				<Line dir="222.068802144036" length="25.588360496046">
+					<Start>8704972.182231439278 377950.637233178713</Start>
+					<End>8704955.037453917786 377931.641949642682</End>
+				</Line>
+				<Line dir="231.665789093947" length="29.138169675223">
+					<Start>8704955.037453917786 377931.641949642682</Start>
+					<End>8704932.1812939886 377913.569072580256</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-069">
+				<ProfAlign name="CC-T9A-069">
+					<PVI>0.000000000116 4298.225341614336</PVI>
+					<PVI>36.933452885598 4295.685555679724</PVI>
+					<PVI>79.171956612554 4287.6028058175</PVI>
+					<PVI>99.827245206106 4280.674717308953</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-070" length="279.908605196965" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="33.736051317294" length="29.546645068869">
+					<Start>8705002.912065211684 377982.751487464295</Start>
+					<End>8705019.321320330724 378007.322620553023</End>
+				</Line>
+				<Line dir="27.942382604228" length="25.871877866521">
+					<Start>8705019.321320330724 378007.322620553023</Start>
+					<End>8705031.444453388453 378030.178335575853</End>
+				</Line>
+				<Line dir="13.822896129105" length="19.770921426078">
+					<Start>8705031.444453388453 378030.178335575853</Start>
+					<End>8705036.168151913211 378049.376669000485</End>
+				</Line>
+				<Line dir="27.170017066833" length="21.573697937485">
+					<Start>8705036.168151913211 378049.376669000485</Start>
+					<End>8705046.019402071834 378068.569826974359</End>
+				</Line>
+				<Line dir="25.105350237147" length="40.794388057701">
+					<Start>8705046.019402071834 378068.569826974359</Start>
+					<End>8705063.327807489783 378105.510335889237</End>
+				</Line>
+				<Line dir="25.873401607378" length="46.94664761283">
+					<Start>8705063.327807489783 378105.510335889237</Start>
+					<End>8705083.814579935744 378147.751073061198</End>
+				</Line>
+				<Line dir="8.550663500404" length="53.592815865985">
+					<Start>8705083.814579935744 378147.751073061198</Start>
+					<End>8705091.782968031242 378200.748192828265</End>
+				</Line>
+				<Line dir="2.600472472721" length="37.305879546695">
+					<Start>8705091.782968031242 378200.748192828265</Start>
+					<End>8705093.475581517443 378238.015654619201</End>
+				</Line>
+				<Line dir="16.299353024828" length="4.505731814799">
+					<Start>8705093.475581517443 378238.015654619201</Start>
+					<End>8705094.740141604096 378242.340294138761</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-070">
+				<ProfAlign name="CC-T9A-070">
+					<PVI>-0.000000000116 4298.225341614336</PVI>
+					<PVI>73.259004934458 4288.278953457251</PVI>
+					<PVI>203.913972275332 4281.778726696968</PVI>
+					<PVI>279.908605196979 4258.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-071" length="115.546410690026" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="194.886825746212" length="23.601195928486">
+					<Start>8705074.351890506223 378620.164393867424</Start>
+					<End>8705068.288493487984 378597.355367894052</End>
+				</Line>
+				<Line dir="191.780031125609" length="19.697979754593">
+					<Start>8705068.288493487984 378597.355367894052</Start>
+					<End>8705064.267054755241 378578.072255154373</End>
+				</Line>
+				<Line dir="187.276857466548" length="28.283970083837">
+					<Start>8705064.267054755241 378578.072255154373</Start>
+					<End>8705060.684495134279 378550.016093081387</End>
+				</Line>
+				<Line dir="181.311154791625" length="43.96326492311">
+					<Start>8705060.684495134279 378550.016093081387</Start>
+					<End>8705059.678528986871 378506.064338909229</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-071">
+				<ProfAlign name="CC-T9A-071">
+					<PVI>0.000000000116 4257.237816689536</PVI>
+					<PVI>115.546410690004 4244.960090821609</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-072" length="63.686290080059" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="65.89638100226" length="54.212190551093">
+					<Start>8705535.558634525165 379105.425998028135</Start>
+					<End>8705585.043976567686 379127.565612462058</End>
+				</Line>
+				<Line dir="57.433545184472" length="9.474099528966">
+					<Start>8705585.043976567686 379127.565612462058</Start>
+					<End>8705593.028441531584 379132.665306680836</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-072">
+				<ProfAlign name="CC-T9A-072">
+					<PVI>0.000000000931 4242.535820554942</PVI>
+					<PVI>35.009069874184 4233.580280436203</PVI>
+					<PVI>63.686290080077 4231.299773352221</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-073" length="17.428892819116" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="237.433545187913" length="17.428892819116">
+					<Start>8705607.716949252412 379142.046886816155</Start>
+					<End>8705593.028441531584 379132.665306680836</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-073">
+				<ProfAlign name="CC-T9A-073">
+					<PVI>0. 4232.96691387333</PVI>
+					<PVI>17.428892819094 4231.299773352221</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-074" length="72.430130171054" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="57.433545205731" length="1.264492721052">
+					<Start>8705607.716949252412 379142.046886816155</Start>
+					<End>8705608.782622860745 379142.727534744306</End>
+				</Line>
+				<Line dir="60.420809913065" length="24.845583460874">
+					<Start>8705608.782622860745 379142.727534744306</Start>
+					<End>8705630.390187583864 379154.991961524531</End>
+				</Line>
+				<Line dir="63.144025297743" length="14.719509152953">
+					<Start>8705630.390187583864 379154.991961524531</Start>
+					<End>8705643.522122766823 379161.641489932954</End>
+				</Line>
+				<Line dir="49.346574988108" length="31.600544836175">
+					<Start>8705643.522122766823 379161.641489932954</Start>
+					<End>8705667.496323820204 379182.22867327102</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-074">
+				<ProfAlign name="CC-T9A-074">
+					<PVI>0. 4232.96691387333</PVI>
+					<PVI>19.42461579747 4228.419220888987</PVI>
+					<PVI>37.351460467966 4228.047800712287</PVI>
+					<PVI>72.430130171066 4224.88372370787</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-075" length="63.446672987896" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="49.346574990822" length="2.286513702687">
+					<Start>8705683.819443851709 379196.245701992011</Start>
+					<End>8705685.554139867425 379197.735324308451</End>
+				</Line>
+				<Line dir="52.583586985014" length="39.131968956256">
+					<Start>8705685.554139867425 379197.735324308451</Start>
+					<End>8705716.634338306263 379221.512041058159</End>
+				</Line>
+				<Line dir="45.527778190809" length="22.028190328953">
+					<Start>8705716.634338306263 379221.512041058159</Start>
+					<End>8705732.353438625112 379236.944184601249</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-075">
+				<ProfAlign name="CC-T9A-075">
+					<PVI>0. 4225.344431892037</PVI>
+					<PVI>31.401151505357 4221.609974890947</PVI>
+					<PVI>63.446672987891 4220.646649939939</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-076" length="147.450387802392" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="218.507469549103" length="33.691795300869">
+					<Start>8705809.16664162837 379358.933608436841</Start>
+					<End>8705788.18956861645 379332.56886913511</End>
+				</Line>
+				<Line dir="190.731490856423" length="18.90405059063">
+					<Start>8705788.18956861645 379332.56886913511</Start>
+					<End>8705784.669508682564 379313.995439005084</End>
+				</Line>
+				<Line dir="191.881454113708" length="10.640124418459">
+					<Start>8705784.669508682564 379313.995439005084</Start>
+					<End>8705782.478840660304 379303.583272023301</End>
+				</Line>
+				<Line dir="201.344015627246" length="12.985685033592">
+					<Start>8705782.478840660304 379303.583272023301</Start>
+					<End>8705777.752481590956 379291.488250496273</End>
+				</Line>
+				<Line dir="212.158729651139" length="7.63894985003">
+					<Start>8705777.752481590956 379291.488250496273</Start>
+					<End>8705773.686523558572 379285.021292935708</End>
+				</Line>
+				<Line dir="212.017170521832" length="9.193295775418">
+					<Start>8705773.686523558572 379285.021292935708</Start>
+					<End>8705768.812482815236 379277.226396268874</End>
+				</Line>
+				<Line dir="219.83778607472" length="32.357359129507">
+					<Start>8705768.812482815236 379277.226396268874</Start>
+					<End>8705748.083833182231 379252.380435345054</End>
+				</Line>
+				<Line dir="225.540728671828" length="22.039127703887">
+					<Start>8705748.083833182231 379252.380435345054</Start>
+					<End>8705732.353438625112 379236.944184601249</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-076">
+				<ProfAlign name="CC-T9A-076">
+					<PVI>0. 4242.273299917579</PVI>
+					<PVI>19.082564372453 4240.</PVI>
+					<PVI>38.958515330218 4239.897583737969</PVI>
+					<PVI>70. 4227.138425400481</PVI>
+					<PVI>85. 4223.387943409383</PVI>
+					<PVI>147.450387802382 4220.646649939939</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-077" length="233.506811211002" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="34.149977580625" length="9.799861318924">
+					<Start>8705809.16664162837 379358.933608436841</Start>
+					<End>8705814.667902324349 379367.043689362763</End>
+				</Line>
+				<Line dir="32.618461220524" length="43.29183379795">
+					<Start>8705814.667902324349 379367.043689362763</Start>
+					<End>8705838.004027780145 379403.50748129806</End>
+				</Line>
+				<Line dir="44.168493999252" length="14.393327489617">
+					<Start>8705838.004027780145 379403.50748129806</Start>
+					<End>8705848.032877804711 379413.831726713979</End>
+				</Line>
+				<Line dir="23.10378425586" length="78.449402796143">
+					<Start>8705848.032877804711 379413.831726713979</Start>
+					<End>8705878.816256197169 379485.989140843216</End>
+				</Line>
+				<Line dir="26.15138727882" length="87.572385808369">
+					<Start>8705878.816256197169 379485.989140843216</Start>
+					<End>8705917.413295999169 379564.596972989209</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-077">
+				<ProfAlign name="CC-T9A-077">
+					<PVI>-0.000000000116 4242.273299917579</PVI>
+					<PVI>52.180080840481 4231.348233815283</PVI>
+					<PVI>168.58228930831 4223.864643584937</PVI>
+					<PVI>233.506811211002 4216.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-078" length="16.514454820318" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="206.151387277294" length="16.514454820318">
+					<Start>8705924.691949699074 379579.420886721055</Start>
+					<End>8705917.413295999169 379564.596972989209</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-078">
+				<ProfAlign name="CC-T9A-078">
+					<PVI>-0.000000000698 4217.635133113712</PVI>
+					<PVI>5.639660820423 4216.50602340512</PVI>
+					<PVI>16.51445482031 4216.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-079" length="37.399419243447" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="26.151387278716" length="12.457656406892">
+					<Start>8705924.691949699074 379579.420886721055</Start>
+					<End>8705930.182592162862 379590.603285769874</End>
+				</Line>
+				<Line dir="31.316548540949" length="24.941762836555">
+					<Start>8705930.182592162862 379590.603285769874</Start>
+					<End>8705943.146469486877 379611.911251841811</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-079">
+				<ProfAlign name="CC-T9A-079">
+					<PVI>0. 4217.635133113712</PVI>
+					<PVI>37.399419243447 4214.559432072565</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-080" length="112.987807987809" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="221.714365015643" length="25.568403773152">
+					<Start>8706007.533276721835 379704.393443357083</Start>
+					<End>8705990.519612675533 379685.307361851796</End>
+				</Line>
+				<Line dir="209.99891517792" length="21.70867892">
+					<Start>8705990.519612675533 379685.307361851796</Start>
+					<End>8705979.665629176423 379666.506888914853</End>
+				</Line>
+				<Line dir="214.872557995076" length="45.592105378153">
+					<Start>8705979.665629176423 379666.506888914853</Start>
+					<End>8705953.598206453025 379629.101948794967</End>
+				</Line>
+				<Line dir="211.299098148297" length="20.118619916505">
+					<Start>8705953.598206453025 379629.101948794967</Start>
+					<End>8705943.146469486877 379611.911251841811</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-080">
+				<ProfAlign name="CC-T9A-080">
+					<PVI>0. 4227.787747174501</PVI>
+					<PVI>27.213732887118 4225.224040096626</PVI>
+					<PVI>32.017909987189 4218.518934445456</PVI>
+					<PVI>98.241333612998 4216.881044574082</PVI>
+					<PVI>112.987807987782 4214.559432072565</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-081" length="25.859041185733" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="41.71436501654" length="6.137974617115">
+					<Start>8706007.533276721835 379704.393443357083</Start>
+					<End>8706011.617592621595 379708.975265705376</End>
+				</Line>
+				<Line dir="60.771034340747" length="19.721066568618">
+					<Start>8706011.617592621595 379708.975265705376</Start>
+					<End>8706028.827680900693 379718.605080243025</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-081">
+				<ProfAlign name="CC-T9A-081">
+					<PVI>-0.000000000116 4227.787747174501</PVI>
+					<PVI>7.214176253241 4226.828195773065</PVI>
+					<PVI>18.189174342202 4219.676966154948</PVI>
+					<PVI>25.859041185759 4208.313707893714</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-082" length="98.324005336323" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="233.495023097008" length="44.176285895121">
+					<Start>8706110.359539926052 379786.858112432703</Start>
+					<End>8706074.850412080064 379760.577966407523</End>
+				</Line>
+				<Line dir="225.581746539034" length="54.147719441202">
+					<Start>8706074.850412080064 379760.577966407523</Start>
+					<End>8706036.17541741021 379722.680469023529</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-082">
+				<ProfAlign name="CC-T9A-082">
+					<PVI>0. 4225.238421944901</PVI>
+					<PVI>94.091866865463 4214.119837975129</PVI>
+					<PVI>98.324005336326 4208.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-083" length="87.748507969659" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="53.495023079834" length="1.657490053402">
+					<Start>8706110.359539926052 379786.858112432703</Start>
+					<End>8706111.691839031875 379787.844141017355</End>
+				</Line>
+				<Line dir="63.845301238231" length="75.533114274145">
+					<Start>8706111.691839031875 379787.844141017355</Start>
+					<End>8706179.490903850645 379821.138857740152</End>
+				</Line>
+				<Line dir="68.890467275347" length="10.557903642111">
+					<Start>8706179.490903850645 379821.138857740152</Start>
+					<End>8706189.340304868296 379824.941308122419</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-083">
+				<ProfAlign name="CC-T9A-083">
+					<PVI>0. 4225.238421944901</PVI>
+					<PVI>33.127100415237 4222.64745910652</PVI>
+					<PVI>87.748507969663 4218.973094347864</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-084" length="72.459793168267" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="253.245833318629" length="28.728353732383">
+					<Start>8706257.64593260549 379848.972679480212</Start>
+					<End>8706230.137085998431 379840.691274616169</End>
+				</Line>
+				<Line dir="248.89046727436" length="43.731439435884">
+					<Start>8706230.137085998431 379840.691274616169</Start>
+					<End>8706189.340304868296 379824.941308122419</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-084">
+				<ProfAlign name="CC-T9A-084">
+					<PVI>0. 4223.208299994469</PVI>
+					<PVI>72.459793168295 4218.973094347864</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-085" length="188.837181975661" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="73.24583331029" length="1.484132624164">
+					<Start>8706257.64593260549 379848.972679480212</Start>
+					<End>8706259.067064393312 379849.400504313235</End>
+				</Line>
+				<Line dir="78.106805466709" length="79.284060257815">
+					<Start>8706259.067064393312 379849.400504313235</Start>
+					<End>8706336.649171046913 379865.739994456875</End>
+				</Line>
+				<Line dir="79.917992463748" length="102.631419112998">
+					<Start>8706336.649171046913 379865.739994456875</Start>
+					<End>8706437.695776460692 379883.706399870862</End>
+				</Line>
+				<Line dir="89.010244418351" length="5.437569980684">
+					<Start>8706437.695776460692 379883.706399870862</Start>
+					<End>8706443.132535154 379883.800326467608</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-085">
+				<ProfAlign name="CC-T9A-085">
+					<PVI>0. 4223.208299994469</PVI>
+					<PVI>76.393077730667 4222.574767177925</PVI>
+					<PVI>188.837181975716 4207.675002742559</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-086" length="82.21829585293" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="242.093509050215" length="3.442374275665">
+					<Start>8706597.334258563817 379986.794242750737</Start>
+					<End>8706594.292188996449 379985.18310855364</End>
+				</Line>
+				<Line dir="223.121226737932" length="20.933449070505">
+					<Start>8706594.292188996449 379985.18310855364</Start>
+					<End>8706579.983250571415 379969.903593799041</End>
+				</Line>
+				<Line dir="226.0186704199" length="44.473766440414">
+					<Start>8706579.983250571415 379969.903593799041</Start>
+					<End>8706547.981434846297 379939.019946156768</End>
+				</Line>
+				<Line dir="233.476564530149" length="13.368706066347">
+					<Start>8706547.981434846297 379939.019946156768</Start>
+					<End>8706537.238162236288 379931.063540214673</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-086">
+				<ProfAlign name="CC-T9A-086">
+					<PVI>-0.000000000407 4224.425819905475</PVI>
+					<PVI>34.283853525179 4214.96321776323</PVI>
+					<PVI>82.218295852945 4208.070081828162</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-087" length="25.501474366956" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="45.619708313147" length="25.501474366956">
+					<Start>8706597.184705870226 379986.647890673543</Start>
+					<End>8706615.410948872566 380004.484069101338</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-087">
+				<ProfAlign name="CC-T9A-087">
+					<PVI>0.000000000058 4224.425819905475</PVI>
+					<PVI>25.501474366931 4223.001403784379</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-088" length="57.124285701893" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="55.678760074791" length="33.555465249018">
+					<Start>8707261.508700242266 380302.379646349931</Start>
+					<End>8707289.221801118925 380321.29929983191</End>
+				</Line>
+				<Line dir="49.507028387111" length="22.49595493124">
+					<Start>8707289.221801118925 380321.29929983191</Start>
+					<End>8707306.329651502892 380335.907155372959</End>
+				</Line>
+				<Line dir="59.338448366532" length="1.072865521636">
+					<Start>8707306.329651502892 380335.907155372959</Start>
+					<End>8707307.252524714917 380336.454280095524</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-088">
+				<ProfAlign name="CC-T9A-088">
+					<PVI>0.000000000058 4217.92277559638</PVI>
+					<PVI>42.385257595335 4214.94843429327</PVI>
+					<PVI>57.124285701895 4212.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-089" length="34.623904635374" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="235.411975860591" length="11.553714146755">
+					<Start>8707336.609033204615 380354.778004550841</Start>
+					<End>8707327.097379799932 380348.219288205844</End>
+				</Line>
+				<Line dir="239.338448386131" length="23.070190488619">
+					<Start>8707327.097379799932 380348.219288205844</Start>
+					<End>8707307.252524714917 380336.454280095524</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-089">
+				<ProfAlign name="CC-T9A-089">
+					<PVI>0.000000000058 4214.714148661122</PVI>
+					<PVI>34.623904635373 4212.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-090" length="29.172255123029" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="55.411975867796" length="2.381865750116">
+					<Start>8707336.609033204615 380354.778004550841</Start>
+					<End>8707338.569916188717 380356.130122287665</End>
+				</Line>
+				<Line dir="49.968085873501" length="22.282832585785">
+					<Start>8707338.569916188717 380356.130122287665</Start>
+					<End>8707355.631575543433 380370.462756662047</End>
+				</Line>
+				<Line dir="62.694078126614" length="4.507556787129">
+					<Start>8707355.631575543433 380370.462756662047</Start>
+					<End>8707359.636854482815 380372.530559555686</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-090">
+				<ProfAlign name="CC-T9A-090">
+					<PVI>0.000000000116 4214.714148661122</PVI>
+					<PVI>29.172255123034 4210.61230930686</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-091" length="23.046332126203" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="233.646234127707" length="0.343566815418">
+					<Start>8707380.075190220028 380383.170831095835</Start>
+					<End>8707379.798490993679 380382.967175271478</End>
+				</Line>
+				<Line dir="242.52766403179" length="8.498799269709">
+					<Start>8707379.798490993679 380382.967175271478</Start>
+					<End>8707372.258070083335 380379.046506767045</End>
+				</Line>
+				<Line dir="242.694078130382" length="14.203966041076">
+					<Start>8707372.258070083335 380379.046506767045</Start>
+					<End>8707359.636854482815 380372.530559555686</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-091">
+				<ProfAlign name="CC-T9A-091">
+					<PVI>0. 4214.452950820327</PVI>
+					<PVI>23.046332126192 4210.61230930686</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-092" length="104.456564854156" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="53.646234210286" length="28.668894256814">
+					<Start>8707380.075190220028 380383.170831095835</Start>
+					<End>8707403.164326054975 380400.164868412015</End>
+				</Line>
+				<Line dir="58.604507412762" length="12.717974766485">
+					<Start>8707403.164326054975 380400.164868412015</Start>
+					<End>8707414.020284799859 380406.790201753844</End>
+				</Line>
+				<Line dir="56.778620929359" length="30.743738123833">
+					<Start>8707414.020284799859 380406.790201753844</Start>
+					<End>8707439.73926452361 380423.63393993146</End>
+				</Line>
+				<Line dir="62.573357505452" length="18.158349650475">
+					<Start>8707439.73926452361 380423.63393993146</Start>
+					<End>8707455.856639217585 380431.997904003772</End>
+				</Line>
+				<Line dir="66.223380027714" length="14.167608056548">
+					<Start>8707455.856639217585 380431.997904003772</Start>
+					<End>8707468.821761080995 380437.709885543562</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-092">
+				<ProfAlign name="CC-T9A-092">
+					<PVI>-0.000000000058 4214.452950820327</PVI>
+					<PVI>20.198106009164 4211.602069569752</PVI>
+					<PVI>43.120654868486 4210.060426674783</PVI>
+					<PVI>60.763476065069 4207.26853976585</PVI>
+					<PVI>104.456564854132 4205.14512828365</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-093" length="53.16223323705" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="247.340835667038" length="19.053171560397">
+					<Start>8707517.905057555065 380458.124392953003</Start>
+					<End>8707500.322545113042 380450.784188409802</End>
+				</Line>
+				<Line dir="247.896033091286" length="25.201802811148">
+					<Start>8707500.322545113042 380450.784188409802</Start>
+					<End>8707476.973009774461 380441.301042075153</End>
+				</Line>
+				<Line dir="246.22338002801" length="8.907258865505">
+					<Start>8707476.973009774461 380441.301042075153</Start>
+					<End>8707468.821761080995 380437.709885543562</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-093">
+				<ProfAlign name="CC-T9A-093">
+					<PVI>0. 4208.488220714033</PVI>
+					<PVI>21.12846296624 4208.153059812263</PVI>
+					<PVI>34.301587333379 4206.013367839158</PVI>
+					<PVI>53.162233237061 4205.14512828365</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-094" length="91.18007831604" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="67.340835670486" length="3.352237522262">
+					<Start>8707517.905057555065 380458.124392953003</Start>
+					<End>8707520.998545574024 380459.415837215143</End>
+				</Line>
+				<Line dir="68.664748194134" length="22.037342072012">
+					<Start>8707520.998545574024 380459.415837215143</Start>
+					<End>8707541.525614762679 380467.433559842117</End>
+				</Line>
+				<Line dir="66.87880161476" length="22.793724491809">
+					<Start>8707541.525614762679 380467.433559842117</Start>
+					<End>8707562.488462438807 380476.384140466631</End>
+				</Line>
+				<Line dir="73.040280290978" length="23.625153959463">
+					<Start>8707562.488462438807 380476.384140466631</Start>
+					<End>8707585.086159961298 380483.275581991475</End>
+				</Line>
+				<Line dir="74.211151808904" length="19.371620270494">
+					<Start>8707585.086159961298 380483.275581991475</Start>
+					<End>8707603.726907804608 380488.546463487612</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-094">
+				<ProfAlign name="CC-T9A-094">
+					<PVI>0. 4208.488220714033</PVI>
+					<PVI>91.180078316014 4204.789655378088</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-095" length="26.297324143351" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="255.07893659492" length="1.81748234754">
+					<Start>8707629.425713643432 380494.095470214612</Start>
+					<End>8707627.669514100999 380493.627490246261</End>
+				</Line>
+				<Line dir="258.302610170126" length="22.779518457088">
+					<Start>8707627.669514100999 380493.627490246261</Start>
+					<End>8707605.363079594448 380489.009109497361</End>
+				</Line>
+				<Line dir="254.211151814313" length="1.700323338723">
+					<Start>8707605.363079594448 380489.009109497361</Start>
+					<End>8707603.726907804608 380488.546463487612</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-095">
+				<ProfAlign name="CC-T9A-095">
+					<PVI>0.000000000233 4208.825302839279</PVI>
+					<PVI>26.29732414335 4204.789655378088</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-096" length="212.406511924432" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="75.078936600444" length="19.354257416317">
+					<Start>8707629.425713643432 380494.095470214612</Start>
+					<End>8707648.127374248579 380499.078960030689</End>
+				</Line>
+				<Line dir="79.479224004184" length="24.835573358993">
+					<Start>8707648.127374248579 380499.078960030689</Start>
+					<End>8707672.545430887491 380503.613738310698</End>
+				</Line>
+				<Line dir="83.855134476143" length="28.541925822528">
+					<Start>8707672.545430887491 380503.613738310698</Start>
+					<End>8707700.923367051408 380506.668941861251</End>
+				</Line>
+				<Line dir="92.559510092074" length="23.271461801992">
+					<Start>8707700.923367051408 380506.668941861251</Start>
+					<End>8707724.171612720937 380505.629707676475</End>
+				</Line>
+				<Line dir="90." length="24.727025251836">
+					<Start>8707724.171612720937 380505.629707676475</Start>
+					<End>8707748.898637972772 380505.629707676475</End>
+				</Line>
+				<Line dir="85.961989414907" length="17.270853058748">
+					<Start>8707748.898637972772 380505.629707676475</Start>
+					<End>8707766.1266170647 380506.845890962402</End>
+				</Line>
+				<Line dir="83.17152003299" length="12.585128762046">
+					<Start>8707766.1266170647 380506.845890962402</Start>
+					<End>8707778.622473599389 380508.342231639428</End>
+				</Line>
+				<Line dir="80.247617064799" length="19.774652191483">
+					<Start>8707778.622473599389 380508.342231639428</Start>
+					<End>8707798.111362587661 380511.691869723902</End>
+				</Line>
+				<Line dir="77.980089682186" length="8.471187318133">
+					<Start>8707798.111362587661 380511.691869723902</Start>
+					<End>8707806.396821599454 380513.456007910892</End>
+				</Line>
+				<Line dir="74.350797948588" length="19.833964420169">
+					<Start>8707806.396821599454 380513.456007910892</Start>
+					<End>8707825.495566347614 380518.806156849489</End>
+				</Line>
+				<Line dir="71.196682633583" length="7.843940204049">
+					<Start>8707825.495566347614 380518.806156849489</Start>
+					<End>8707832.920880166814 380521.334419614926</End>
+				</Line>
+				<Line dir="58.325416279029" length="5.896542318138">
+					<Start>8707832.920880166814 380521.334419614926</Start>
+					<End>8707837.939097857103 380524.430659677077</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-096">
+				<ProfAlign name="CC-T9A-096">
+					<PVI>0. 4208.825302839279</PVI>
+					<PVI>14.613817829639 4205.885529398918</PVI>
+					<PVI>71.207363247115 4202.012173123658</PVI>
+					<PVI>164.081531867152 4199.682970935479</PVI>
+					<PVI>212.406511924404 4187.722623031586</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-097" length="84.240363806942" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="227.117884192925" length="9.595514333901">
+					<Start>8709207.637026788667 381588.852119060582</Start>
+					<End>8709200.605862401426 381582.322446580918</End>
+				</Line>
+				<Line dir="221.100655466367" length="35.940946568438">
+					<Start>8709200.605862401426 381582.322446580918</Start>
+					<End>8709176.978863978758 381555.238935254456</End>
+				</Line>
+				<Line dir="211.269840781943" length="26.987819651591">
+					<Start>8709176.978863978758 381555.238935254456</Start>
+					<End>8709162.970316082239 381532.171577465197</End>
+				</Line>
+				<Line dir="211.269840780182" length="11.716083253013">
+					<Start>8709162.970316082239 381532.171577465197</Start>
+					<End>8709156.888857278973 381522.157464143704</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-097">
+				<ProfAlign name="CC-T9A-097">
+					<PVI>0. 4143.339653110132</PVI>
+					<PVI>45. 4138.365243678913</PVI>
+					<PVI>71.322373860108 4130.107692660764</PVI>
+					<PVI>84.240363806952 4126.685970949009</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-098" length="82.285549067498" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="47.117884187744" length="14.673361954313">
+					<Start>8709207.637026788667 381588.852119060582</Start>
+					<End>8709218.389011144638 381598.837227144686</End>
+				</Line>
+				<Line dir="51.109902882393" length="51.775139189028">
+					<Start>8709218.389011144638 381598.837227144686</Start>
+					<End>8709258.6882773377 381631.343137104937</End>
+				</Line>
+				<Line dir="60.382948413268" length="15.837047924157">
+					<Start>8709258.6882773377 381631.343137104937</Start>
+					<End>8709272.456181546673 381639.169815879781</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-098">
+				<ProfAlign name="CC-T9A-098">
+					<PVI>0.000000000058 4143.339653110132</PVI>
+					<PVI>68.819641998038 4139.465303704143</PVI>
+					<PVI>82.285549067601 4132.854863516986</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-099" length="77.276032124768" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="230.976397298768" length="26.838141404718">
+					<Start>8709331.999608483166 381688.191475956584</Start>
+					<End>8709311.149414708838 381671.293095749221</End>
+				</Line>
+				<Line dir="232.064208868302" length="29.608898772737">
+					<Start>8709311.149414708838 381671.293095749221</Start>
+					<End>8709287.796870222315 381653.090196185163</End>
+				</Line>
+				<Line dir="224.933884536284" length="16.969173259813">
+					<Start>8709287.796870222315 381653.090196185163</Start>
+					<End>8709275.811706781387 381641.077340637217</End>
+				</Line>
+				<Line dir="240.382948412109" length="3.859818687499">
+					<Start>8709275.811706781387 381641.077340637217</Start>
+					<End>8709272.456181546673 381639.169815879955</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-099">
+				<ProfAlign name="CC-T9A-099">
+					<PVI>0. 4140.862637396902</PVI>
+					<PVI>36.189998088346 4138.034033447504</PVI>
+					<PVI>63.73059773253 4136.968211866915</PVI>
+					<PVI>77.276032124762 4132.629078250378</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-100" length="19.415056254643" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="50.976397305242" length="0.655130919359">
+					<Start>8709331.999608483166 381688.191475956584</Start>
+					<End>8709332.508570948616 381688.603972902347</End>
+				</Line>
+				<Line dir="53.533807656801" length="18.759925335284">
+					<Start>8709332.508570948616 381688.603972902347</Start>
+					<End>8709347.595447331667 381699.75390382536</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-100">
+				<ProfAlign name="CC-T9A-100">
+					<PVI>0. 4140.862637396902</PVI>
+					<PVI>19.415056254657 4138.898517763242</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-101" length="45.382332560677" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="229.201076060054" length="30.438330670838">
+					<Start>8709382.655568050221 381728.524446559779</Start>
+					<End>8709359.613528702408 381708.635846892605</End>
+				</Line>
+				<Line dir="233.533807659681" length="14.94400188984">
+					<Start>8709359.613528702408 381708.635846892605</Start>
+					<End>8709347.595447331667 381699.75390382536</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-101">
+				<ProfAlign name="CC-T9A-101">
+					<PVI>0. 4144.029089825228</PVI>
+					<PVI>24.615903619619 4140.613131368533</PVI>
+					<PVI>45.382332560665 4138.898517763242</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-102" length="81.026321276389" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="49.201076063275" length="5.196103202328">
+					<Start>8709382.655568050221 381728.524446559779</Start>
+					<End>8709386.589056247845 381731.919613578997</End>
+				</Line>
+				<Line dir="55.312040887027" length="20.960971612379">
+					<Start>8709386.589056247845 381731.919613578997</Start>
+					<End>8709403.824501456693 381743.84864368994</End>
+				</Line>
+				<Line dir="60.749609102612" length="29.217150856309">
+					<Start>8709403.824501456693 381743.84864368994</Start>
+					<End>8709429.316251518205 381758.124938130786</End>
+				</Line>
+				<Line dir="50.439986869465" length="17.404954692272">
+					<Start>8709429.316251518205 381758.124938130786</Start>
+					<End>8709442.734739096835 381769.209911696031</End>
+				</Line>
+				<Line dir="60.575044844568" length="6.521022985892">
+					<Start>8709442.734739096835 381769.209911696031</Start>
+					<End>8709448.414549566805 381772.413580500346</End>
+				</Line>
+				<Line dir="55.285711344504" length="1.72611792721">
+					<Start>8709448.414549566805 381772.413580500346</Start>
+					<End>8709449.833422034979 381773.396577966108</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-102">
+				<ProfAlign name="CC-T9A-102">
+					<PVI>0. 4144.029089825228</PVI>
+					<PVI>81.026321276382 4128.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-103" length="5.91176092113" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="235.285711322826" length="5.91176092113">
+					<Start>8709454.692901607603 381776.763234389306</Start>
+					<End>8709449.833422034979 381773.396577966108</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-103">
+				<ProfAlign name="CC-T9A-103">
+					<PVI>-0.000000000407 4130.278674533591</PVI>
+					<PVI>5.911760921124 4128.</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-104" length="116.770985735162" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="55.285711336665" length="2.507722719577">
+					<Start>8709454.692901607603 381776.763234389306</Start>
+					<End>8709456.754254814237 381778.19134369737</End>
+				</Line>
+				<Line dir="53.916221957646" length="17.108118107941">
+					<Start>8709456.754254814237 381778.19134369737</Start>
+					<End>8709470.580294551328 381788.267470452411</End>
+				</Line>
+				<Line dir="53.156037213312" length="37.209445668011">
+					<Start>8709470.580294551328 381788.267470452411</Start>
+					<End>8709500.357953719795 381810.579661321244</End>
+				</Line>
+				<Line dir="55.474670369535" length="30.212496186044">
+					<Start>8709500.357953719795 381810.579661321244</Start>
+					<End>8709525.249295409769 381827.703213367029</End>
+				</Line>
+				<Line dir="57.499455198721" length="20.007071228478">
+					<Start>8709525.249295409769 381827.703213367029</Start>
+					<End>8709542.122985923663 381838.453165347513</End>
+				</Line>
+				<Line dir="62.222892003205" length="9.726131825111">
+					<Start>8709542.122985923663 381838.453165347513</Start>
+					<End>8709550.728348784149 381842.985865461</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-104">
+				<ProfAlign name="CC-T9A-104">
+					<PVI>0. 4130.278674533591</PVI>
+					<PVI>116.770985735173 4124.656370801851</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-105" length="45.323673634523" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="236.743935648199" length="1.412294411255">
+					<Start>8709618.862044462934 381902.774234864162</Start>
+					<End>8709617.681044165045 381901.999758395541</End>
+				</Line>
+				<Line dir="228.744077453651" length="15.574035436157">
+					<Start>8709617.681044165045 381901.999758395541</Start>
+					<End>8709605.972925875336 381891.729873007629</End>
+				</Line>
+				<Line dir="224.661183843541" length="20.423560151579">
+					<Start>8709605.972925875336 381891.729873007629</Start>
+					<End>8709591.616940014064 381877.203088118462</End>
+				</Line>
+				<Line dir="212.059678773468" length="7.913783635532">
+					<Start>8709591.616940014064 381877.203088118462</Start>
+					<End>8709587.416285490617 381870.496190698294</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-105">
+				<ProfAlign name="CC-T9A-105">
+					<PVI>0. 4131.071506559849</PVI>
+					<PVI>45.323673634499 4124.935101022944</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-106" length="67.520936670837" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="56.743935655298" length="18.279257829815">
+					<Start>8709618.862044462934 381902.774234864162</Start>
+					<End>8709634.147673841566 381912.798246102582</End>
+				</Line>
+				<Line dir="58.684730394301" length="14.647361253879">
+					<Start>8709634.147673841566 381912.798246102582</Start>
+					<End>8709646.66121256724 381920.411165402213</End>
+				</Line>
+				<Line dir="66.139093667911" length="25.129753139829">
+					<Start>8709646.66121256724 381920.411165402213</Start>
+					<End>8709669.643130125478 381930.57659496594</End>
+				</Line>
+				<Line dir="69.289850762055" length="9.464564447314">
+					<Start>8709669.643130125478 381930.57659496594</Start>
+					<End>8709678.496107691899 381933.923648653261</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-106">
+				<ProfAlign name="CC-T9A-106">
+					<PVI>-0.000000000058 4131.071506559849</PVI>
+					<PVI>37.235554727784 4128.60879464075</PVI>
+					<PVI>67.52093667083 4124.497315466404</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-107" length="80.559200160334" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="236.354387284716" length="26.056719230694">
+					<Start>8709846.09730088152 382035.275191353692</Start>
+					<End>8709824.405592150986 382020.838349960337</End>
+				</Line>
+				<Line dir="239.902868453308" length="25.752729477962">
+					<Start>8709824.405592150986 382020.838349960337</Start>
+					<End>8709802.124935097992 382007.924195057596</End>
+				</Line>
+				<Line dir="236.333304628109" length="28.749751451678">
+					<Start>8709802.124935097992 382007.924195057596</Start>
+					<End>8709778.197192613035 381991.986461589288</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-107">
+				<ProfAlign name="CC-T9A-107">
+					<PVI>0.000000000116 4133.844168459997</PVI>
+					<PVI>80.559200160322 4125.494341349229</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-108" length="59.455752191882" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="56.354387520686" length="0.082638195933">
+					<Start>8709846.09730088152 382035.275191353692</Start>
+					<End>8709846.166095562279 382035.320977414085</End>
+				</Line>
+				<Line dir="67.919019620598" length="25.018417926884">
+					<Start>8709846.166095562279 382035.320977414085</Start>
+					<End>8709869.349499331787 382044.725817935017</End>
+				</Line>
+				<Line dir="69.737751623191" length="9.897523796075">
+					<Start>8709869.349499331787 382044.725817935017</Start>
+					<End>8709878.634537864476 382048.153504726477</End>
+				</Line>
+				<Line dir="69.776370264859" length="14.695506106201">
+					<Start>8709878.634537864476 382048.153504726477</Start>
+					<End>8709892.424073899165 382053.233523984847</End>
+				</Line>
+				<Line dir="67.501433870014" length="9.76166616679">
+					<Start>8709892.424073899165 382053.233523984847</Start>
+					<End>8709901.442770957947 382056.968926200643</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-108">
+				<ProfAlign name="CC-T9A-108">
+					<PVI>0.000000000233 4133.844168459997</PVI>
+					<PVI>59.45575219189 4124.963015381247</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-109" length="18.314300531072" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="213.140260788955" length="6.18452944487">
+					<Start>8710062.866354510188 382215.35570418759</Start>
+					<End>8710059.485331157222 382210.177182628191</End>
+				</Line>
+				<Line dir="200.387300687356" length="12.129771086203">
+					<Start>8710059.485331157222 382210.177182628191</Start>
+					<End>8710055.259752003476 382198.807229795435</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-109">
+				<ProfAlign name="CC-T9A-109">
+					<PVI>-0.000000000349 4128.212403630838</PVI>
+					<PVI>18.314300531056 4125.012132279575</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-110" length="68.472823763143" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="33.140260788608" length="14.331458267121">
+					<Start>8710062.866354510188 382215.35570418759</Start>
+					<End>8710070.701226267964 382227.355932543811</End>
+				</Line>
+				<Line dir="40.283307084254" length="28.185008533625">
+					<Start>8710070.701226267964 382227.355932543811</Start>
+					<End>8710088.924738222733 382248.857056190609</End>
+				</Line>
+				<Line dir="37.501453744215" length="25.956356962397">
+					<Start>8710088.924738222733 382248.857056190609</Start>
+					<End>8710104.726489661261 382269.449217763264</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-110">
+				<ProfAlign name="CC-T9A-110">
+					<PVI>0. 4128.212403630838</PVI>
+					<PVI>68.472823763033 4124.495852397755</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+		<Alignment name="CC-T9A-111" length="34.460318501872" staStart="0." desc="">
+			<CoordGeom>
+				<Line dir="200.078097559461" length="13.194972877963">
+					<Start>8710114.388394132257 382302.479057904566</Start>
+					<End>8710109.858550941572 382290.086002191063</End>
+				</Line>
+				<Line dir="193.96531625746" length="21.265345623909">
+					<Start>8710109.858550941572 382290.086002191063</Start>
+					<End>8710104.726489661261 382269.449217763264</End>
+				</Line>
+			</CoordGeom>
+			<Profile name="CC-T9A-111">
+				<ProfAlign name="CC-T9A-111">
+					<PVI>0.000000000466 4134.673256212845</PVI>
+					<PVI>34.460318501981 4124.495852397755</PVI>
+				</ProfAlign>
+			</Profile>
+			<Feature name="SpeedStation" code="0" source="Autodesk Civil 3D">
+				<Property label="station" value="0.00000000"></Property>
+				<Property label="speed" value="100.00000000"></Property>
+			</Feature>
+		</Alignment>
+	</Alignments>
+</LandXML>

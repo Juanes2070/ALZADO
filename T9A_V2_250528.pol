@@ -1,0 +1,2489 @@
+#-------------------------------------------------------------------------------
+# PROYECTO DE OBRA LINEAL
+#-------------------------------------------------------------------------------
+#    revision de formato
+#-----------------------
+     r 1034
+#    TITULO DEL PROYECTO
+#-----------------------
+     TP AP1 V1
+#    comentario         
+#-----------------------
+     C  
+     C2 AP1
+     C3 
+#-----------------------
+#    PLANTA   CONTROL FICHERO
+#-----------  ---------------
+    CEJ 122 NCC_T9A_250528.cej
+#-------------------------------------------------------------------------------
+#    ALZADO   eje CONTROL
+#------- --- ---- -------
+    ALZ   1    1 248
+    ALZ   1   10 179
+    ALZ   1   11 205
+    ALZ   1   12 21
+    ALZ   1   13 21
+    ALZ   1   14 136
+    ALZ   1   15 6
+    ALZ   1   30 45
+    ALZ   1   31 239
+    ALZ   1   32 120
+    ALZ   1   33 232
+    ALZ   1   34 238
+    ALZ   1   35 249
+    ALZ   1   36 73
+    ALZ   1   37 175
+    ALZ   1   38 88
+    ALZ   1   39 121
+    ALZ   1   40 88
+    ALZ   1   41 193
+    ALZ   1   50 213
+    ALZ   1   51 141
+    ALZ   1   52 204
+    ALZ   1   53 3
+    ALZ   1   70 198
+    ALZ   1   71 136
+    ALZ   1  100 135
+    ALZ   1  101 242
+    ALZ   0  120 145
+    ALZ   0  121 125
+    ALZ   1  130 139
+    ALZ   1  131 52
+    ALZ   1  132 178
+    ALZ   1  133 12
+    ALZ   0  141 68
+    ALZ   1  143 32
+    ALZ   0  160 134
+    ALZ   0  161 7
+    ALZ   0  162 -1
+    ALZ   0  163 170
+    ALZ   0  164 241
+    ALZ   0  165 71
+    ALZ   0  166 240
+    ALZ   0  167 20
+    ALZ   0  168 232
+    ALZ   0  169 69
+    ALZ   0  170 112
+    ALZ   0  171 119
+    ALZ   0  172 38
+    ALZ   0  173 202
+    ALZ   0  174 28
+    ALZ   1  175 76
+    ALZ   1  188 140
+    ALZ   1  189 213
+    ALZ   1  190 127
+    ALZ   0  193 24
+    ALZ   1  200 76
+    ALZ   1  387 59
+    ALZ   1  388 58
+    ALZ   0  801 128
+    ALZ   0  802 177
+    ALZ   0  803 160
+    ALZ   0  804 127
+    ALZ   0  805 13
+    ALZ   0  806 159
+    ALZ   0  807 18
+    ALZ   0  808 151
+    ALZ   0  809 71
+    ALZ   0  810 62
+    ALZ   0  811 241
+    ALZ   0  812 9
+    ALZ   0  813 207
+    ALZ   0  814 27
+    ALZ   0  815 172
+    ALZ   0  816 133
+    ALZ   0  817 177
+    ALZ   0  818 158
+    ALZ   0  819 241
+    ALZ   0  820 125
+    ALZ   0  821 237
+    ALZ   0  822 91
+    ALZ   0  823 134
+    ALZ   0  824 36
+    ALZ   0  825 176
+    ALZ   0  826 179
+    ALZ   0  827 168
+    ALZ   0  828 16
+    ALZ   0  829 246
+    ALZ   0  830 182
+    ALZ   0  831 228
+    ALZ   0  832 154
+    ALZ   0  833 220
+    ALZ   1  834 167
+    ALZ   1  835 182
+    ALZ   1  836 190
+    ALZ   1  837 26
+    ALZ   1  838 92
+#-------------------------------------------------------------------------------
+#    VOL  eje Archivo
+#------- ---- ----------------
+   VOLA    1 1
+   VOL     1 001 Tronco9A_250423b.vol
+   VOLV    1    1 001 Tronco9A_250423b.vol
+   VOLA    2 1
+   VOLA    3 1
+   VOLA    4 1
+   VOLA    5 1
+   VOLA    6 1
+   VOLA    7 1
+   VOLA    8 1
+   VOLA    9 1
+   VOLA   10 1
+   VOL    10 010 INT Rotonda.vol
+   VOLV   10    1 010 INT Rotonda.vol
+   VOLA   11 1
+   VOL    11 011 INT Ramal.vol
+   VOLV   11    1 011 INT Ramal.vol
+   VOLA   12 1
+   VOL    12 012 INT Ramal.vol
+   VOLV   12    1 012 INT Ramal.vol
+   VOLA   13 1
+   VOL    13 013 INT Ramal.vol
+   VOLV   13    1 013 INT Ramal.vol
+   VOLA   14 1
+   VOL    14 014 INT Ramal.vol
+   VOLV   14    1 014 INT Ramal.vol
+   VOLA   15 1
+   VOL    15 015 INT conexión.vol
+   VOLV   15    1 015 INT conexión.vol
+   VOLA   16 1
+   VOLA   17 1
+   VOLA   18 1
+   VOLA   19 1
+   VOLA   20 1
+   VOLA   21 1
+   VOLA   22 1
+   VOLA   23 1
+   VOLA   24 1
+   VOLA   25 1
+   VOLA   26 1
+   VOLA   27 1
+   VOLA   28 1
+   VOLA   29 1
+   VOLA   30 1
+   VOL    30 030 REU JU-102_1_250526.vol
+   VOLV   30    1 030 REU JU-102_1_250526.vol
+   VOLA   31 1
+   VOL    31 031 REU JU-102_2_250521.vol
+   VOLV   31    1 031 REU JU-102_2_250521.vol
+   VOLA   32 1
+   VOL    32 032 REU JU-102_3.vol
+   VOLV   32    1 032 REU JU-102_3.vol
+   VOLA   33 1
+   VOL    33 033 REU JU-768.vol
+   VOLV   33    1 033 REU JU-768.vol
+   VOLA   34 1
+   VOL    34 034 REU Camino.vol
+   VOLV   34    1 034 REU Camino.vol
+   VOLA   35 1
+   VOL    35 035 REU Camino.vol
+   VOLV   35    1 035 REU Camino.vol
+   VOLA   36 1
+   VOL    36 036 REU Camino.vol
+   VOLV   36    1 036 REU Camino.vol
+   VOLA   37 1
+   VOL    37 037 REU Camino.vol
+   VOLV   37    1 037 REU Camino.vol
+   VOLA   38 1
+   VOL    38 038 REU Camino.vol
+   VOLV   38    1 038 REU Camino.vol
+   VOLA   39 1
+   VOL    39 039 REU Camino.vol
+   VOLV   39    1 039 REU Camino.vol
+   VOLA   40 1
+   VOL    40 040 REU Camino.vol
+   VOLV   40    1 040 REU Camino.vol
+   VOLA   41 1
+   VOL    41 041 REU Camino.vol
+   VOLV   41    1 041 REU Camino.vol
+   VOLA   42 1
+   VOLA   43 1
+   VOLA   44 1
+   VOLA   45 1
+   VOLA   46 1
+   VOLA   47 1
+   VOLA   48 1
+   VOLA   49 1
+   VOLA   50 1
+   VOL    50 050 INS RamalSalidaAS.vol
+   VOLV   50    1 050 INS RamalSalidaAS.vol
+   VOLA   51 1
+   VOL    51 051 INS RamalEntradaAS.vol
+   VOLV   51    1 051 INS RamalEntradaAS.vol
+   VOLA   52 1
+   VOL    52 052 INS ConexAS.vol
+   VOLV   52    1 052 INS ConexAS.vol
+   VOLA   53 1
+   VOL    53 053 INS vial sobrepeso.vol
+   VOLV   53    1 053 INS vial sobrepeso.vol
+   VOLA   54 1
+   VOLA   55 1
+   VOLA   56 1
+   VOLA   57 1
+   VOLA   58 1
+   VOLA   59 1
+   VOLA   60 1
+   VOLA   61 1
+   VOLA   62 1
+   VOLA   63 1
+   VOLA   64 1
+   VOLA   65 1
+   VOLA   66 1
+   VOLA   67 1
+   VOLA   68 1
+   VOLA   69 1
+   VOLA   70 1
+   VOL    70 070 LF 901_9_MD.vol
+   VOLV   70    1 070 LF 901_9_MD.vol
+   VOLA   71 1
+   VOL    71 071 LF 905_6_MD.vol
+   VOLV   71    1 071 LF 905_6_MD.vol
+   VOLA   72 1
+   VOLA   73 1
+   VOLA   74 1
+   VOLA   75 1
+   VOLA   76 1
+   VOLA   77 1
+   VOLA   78 1
+   VOLA   79 1
+   VOLA   80 1
+   VOLA   81 1
+   VOLA   82 1
+   VOLA   83 1
+   VOLA   84 1
+   VOLA   85 1
+   VOLA   86 1
+   VOLA   87 1
+   VOLA   88 1
+   VOLA   89 1
+   VOLA   90 1
+   VOLA   91 1
+   VOLA   92 1
+   VOLA   93 1
+   VOLA   94 1
+   VOLA   95 1
+   VOLA   96 1
+   VOLA   97 1
+   VOLA   98 1
+   VOLA   99 1
+   VOLA  100 1
+   VOL   100 100_ACC_1.vol
+   VOLV  100    1 100_ACC_1.vol
+   VOLA  101 1
+   VOL   101 101_ACC_2.vol
+   VOLV  101    1 101_ACC_2.vol
+   VOLA  102 1
+   VOLA  103 1
+   VOLA  104 1
+   VOLA  105 1
+   VOLA  106 1
+   VOLA  107 1
+   VOLA  108 1
+   VOLA  109 1
+   VOLA  110 1
+   VOLA  111 1
+   VOLA  112 1
+   VOLA  113 1
+   VOLA  114 1
+   VOLA  115 1
+   VOLA  116 1
+   VOLA  117 1
+   VOLA  118 1
+   VOLA  119 1
+   VOLA  120 1
+   VOL   120 120 T8B_250422.vol
+   VOLV  120    1 120 T8B_250422.vol
+   VOLA  121 1
+   VOL   121 121 T9B_250220.vol
+   VOLV  121    1 121 T9B_250220.vol
+   VOLA  122 1
+   VOLA  123 1
+   VOLA  124 1
+   VOLA  125 1
+   VOLA  126 1
+   VOLA  127 1
+   VOLA  128 1
+   VOLA  129 1
+   VOLA  130 1
+   VOL   130 130 EXI Camino vecinal.vol
+   VOLV  130    1 130 EXI Camino vecinal.vol
+   VOLA  131 1
+   VOL   131 131 EXI JU-102.vol
+   VOLV  131    1 131 EXI JU-102.vol
+   VOLA  132 1
+   VOL   132 132 EXI Camino vecinal.vol
+   VOLV  132    1 132 EXI Camino vecinal.vol
+   VOLA  133 1
+   VOL   133 133 EXI Camino vecinal.vol
+   VOLV  133    1 133 EXI Camino vecinal.vol
+   VOLA  134 1
+   VOLA  135 1
+   VOLA  136 1
+   VOLA  137 1
+   VOLA  138 1
+   VOLA  139 1
+   VOLA  140 1
+   VOLA  141 1
+   VOL   141 141 AUX apertura peaje Lima.vol
+   VOLV  141    1 141 AUX apertura peaje Lima.vol
+   VOLA  142 1
+   VOLA  143 1
+   VOL   143 143_PerimetroAreaControl.vol
+   VOLV  143    1 143_PerimetroAreaControl.vol
+   VOLA  144 1
+   VOLA  145 1
+   VOLA  146 1
+   VOLA  147 1
+   VOLA  148 1
+   VOLA  149 1
+   VOLA  150 1
+   VOLA  151 1
+   VOLA  152 1
+   VOLA  153 1
+   VOLA  154 1
+   VOLA  155 1
+   VOLA  156 1
+   VOLA  157 1
+   VOLA  158 1
+   VOLA  159 1
+   VOLA  160 1
+   VOL   160 160 REU JU-102_2b.vol
+   VOLV  160    1 160 REU JU-102_2b.vol
+   VOLA  161 1
+   VOL   161 161 REU JU-102_1_Tanteo1.vol
+   VOLV  161    1 161 REU JU-102_1_Tanteo1.vol
+   VOLA  162 1
+   VOL   162 -
+   VOLA  163 1
+   VOL   163 163_Tronco_Sol1.vol
+   VOLV  163    1 163_Tronco_Sol1.vol
+   VOLA  164 1
+   VOL   164 164 JU-102_Sol1.vol
+   VOLV  164    1 164 JU-102_Sol1.vol
+   VOLA  165 1
+   VOL   165 165_Tronco_Sol2.vol
+   VOLV  165    1 165_Tronco_Sol2.vol
+   VOLA  166 1
+   VOL   166 166_JU102_Sol2.vol
+   VOLV  166    1 166_JU102_Sol2.vol
+   VOLA  167 1
+   VOL   167 167 REU JU-102_2b.vol
+   VOLV  167    1 167 REU JU-102_2b.vol
+   VOLA  168 1
+   VOL   168 168_Tronco_Sol3.vol
+   VOLV  168    1 168_Tronco_Sol3.vol
+   VOLA  169 1
+   VOL   169 169 REU JU-768.vol
+   VOLV  169    1 169 REU JU-768.vol
+   VOLA  170 1
+   VOL   170 170 temp.vol
+   VOLV  170    1 170 temp.vol
+   VOLA  171 1
+   VOL   171 171 Tronco9A_240314.vol
+   VOLV  171    1 171 Tronco9A_240314.vol
+   VOLA  172 1
+   VOL   172 172 Tronco9A_240925a.vol
+   VOLV  172    1 172 Tronco9A_240925a.vol
+   VOLA  173 1
+   VOL   173 173 Tronco9A_250317.vol
+   VOLV  173    1 173 Tronco9A_250317.vol
+   VOLA  174 1
+   VOL   174 174 REU JU-102_2_250320.vol
+   VOLV  174    1 174 REU JU-102_2_250320.vol
+   VOLA  175 1
+   VOL   175 175 REU Camino.vol
+   VOLV  175    1 175 REU Camino.vol
+   VOLA  176 1
+   VOLA  177 1
+   VOLA  178 1
+   VOLA  179 1
+   VOLA  180 1
+   VOLA  181 1
+   VOLA  182 1
+   VOLA  183 1
+   VOLA  184 1
+   VOLA  185 1
+   VOLA  186 1
+   VOLA  187 1
+   VOLA  188 1
+   VOL   188 188 REU JU-102_2.vol
+   VOLV  188    1 188 REU JU-102_2.vol
+   VOLA  189 1
+   VOL   189 189 Tronco9A_250506_1.vol
+   VOLV  189    1 189 Tronco9A_250506_1.vol
+   VOLA  190 1
+   VOL   190 190 Tronco9A_250506_2.vol
+   VOLV  190    1 190 Tronco9A_250506_2.vol
+   VOLA  191 1
+   VOLA  192 1
+   VOLA  193 1
+   VOL   193 193 REU JU-102_2_250423.vol
+   VOLV  193    1 193 REU JU-102_2_250423.vol
+   VOLA  194 1
+   VOLA  195 1
+   VOLA  196 1
+   VOLA  197 1
+   VOLA  198 1
+   VOLA  199 1
+   VOLA  200 1
+   VOL   200 200 Muro_area_control.vol
+   VOLV  200    1 200 Muro_area_control.vol
+   VOLA  201 1
+   VOLA  202 1
+   VOLA  203 1
+   VOLA  204 1
+   VOLA  205 1
+   VOLA  206 1
+   VOLA  207 1
+   VOLA  208 1
+   VOLA  209 1
+   VOLA  210 1
+   VOLA  211 1
+   VOLA  212 1
+   VOLA  213 1
+   VOLA  214 1
+   VOLA  215 1
+   VOLA  216 1
+   VOLA  217 1
+   VOLA  218 1
+   VOLA  219 1
+   VOLA  220 1
+   VOLA  221 1
+   VOLA  222 1
+   VOLA  223 1
+   VOLA  224 1
+   VOLA  225 1
+   VOLA  226 1
+   VOLA  227 1
+   VOLA  228 1
+   VOLA  229 1
+   VOLA  230 1
+   VOLA  231 1
+   VOLA  232 1
+   VOLA  233 1
+   VOLA  234 1
+   VOLA  235 1
+   VOLA  236 1
+   VOLA  237 1
+   VOLA  238 1
+   VOLA  239 1
+   VOLA  240 1
+   VOLA  241 1
+   VOLA  242 1
+   VOLA  243 1
+   VOLA  244 1
+   VOLA  245 1
+   VOLA  246 1
+   VOLA  247 1
+   VOLA  248 1
+   VOLA  249 1
+   VOLA  250 1
+   VOLA  251 1
+   VOLA  252 1
+   VOLA  253 1
+   VOLA  254 1
+   VOLA  255 1
+   VOLA  256 1
+   VOLA  257 1
+   VOLA  258 1
+   VOLA  259 1
+   VOLA  260 1
+   VOLA  261 1
+   VOLA  262 1
+   VOLA  263 1
+   VOLA  264 1
+   VOLA  265 1
+   VOLA  266 1
+   VOLA  267 1
+   VOLA  268 1
+   VOLA  269 1
+   VOLA  270 1
+   VOLA  271 1
+   VOLA  272 1
+   VOLA  273 1
+   VOLA  274 1
+   VOLA  275 1
+   VOLA  276 1
+   VOLA  277 1
+   VOLA  278 1
+   VOLA  279 1
+   VOLA  280 1
+   VOLA  281 1
+   VOLA  282 1
+   VOLA  283 1
+   VOLA  284 1
+   VOLA  285 1
+   VOLA  286 1
+   VOLA  287 1
+   VOLA  288 1
+   VOLA  289 1
+   VOLA  290 1
+   VOLA  291 1
+   VOLA  292 1
+   VOLA  293 1
+   VOLA  294 1
+   VOLA  295 1
+   VOLA  296 1
+   VOLA  297 1
+   VOLA  298 1
+   VOLA  299 1
+   VOLA  300 1
+   VOLA  301 1
+   VOLA  302 1
+   VOLA  303 1
+   VOLA  304 1
+   VOLA  305 1
+   VOLA  306 1
+   VOLA  307 1
+   VOLA  308 1
+   VOLA  309 1
+   VOLA  310 1
+   VOLA  311 1
+   VOLA  312 1
+   VOLA  313 1
+   VOLA  314 1
+   VOLA  315 1
+   VOLA  316 1
+   VOLA  317 1
+   VOLA  318 1
+   VOLA  319 1
+   VOLA  320 1
+   VOLA  321 1
+   VOLA  322 1
+   VOLA  323 1
+   VOLA  324 1
+   VOLA  325 1
+   VOLA  326 1
+   VOLA  327 1
+   VOLA  328 1
+   VOLA  329 1
+   VOLA  330 1
+   VOLA  331 1
+   VOLA  332 1
+   VOLA  333 1
+   VOLA  334 1
+   VOLA  335 1
+   VOLA  336 1
+   VOLA  337 1
+   VOLA  338 1
+   VOLA  339 1
+   VOLA  340 1
+   VOLA  341 1
+   VOLA  342 1
+   VOLA  343 1
+   VOLA  344 1
+   VOLA  345 1
+   VOLA  346 1
+   VOLA  347 1
+   VOLA  348 1
+   VOLA  349 1
+   VOLA  350 1
+   VOLA  351 1
+   VOLA  352 1
+   VOLA  353 1
+   VOLA  354 1
+   VOLA  355 1
+   VOLA  356 1
+   VOLA  357 1
+   VOLA  358 1
+   VOLA  359 1
+   VOLA  360 1
+   VOLA  361 1
+   VOLA  362 1
+   VOLA  363 1
+   VOLA  364 1
+   VOLA  365 1
+   VOLA  366 1
+   VOLA  367 1
+   VOLA  368 1
+   VOLA  369 1
+   VOLA  370 1
+   VOLA  371 1
+   VOLA  372 1
+   VOLA  373 1
+   VOLA  374 1
+   VOLA  375 1
+   VOLA  376 1
+   VOLA  377 1
+   VOLA  378 1
+   VOLA  379 1
+   VOLA  380 1
+   VOLA  381 1
+   VOLA  382 1
+   VOLA  383 1
+   VOLA  384 1
+   VOLA  385 1
+   VOLA  386 1
+   VOLA  387 1
+   VOL   387 ISPOL387.vol
+   VOLV  387    1 ISPOL387.vol
+   VOLA  388 1
+   VOL   388 388.vol
+   VOLV  388    1 388.vol
+   VOLA  389 1
+   VOLA  390 1
+   VOLA  391 1
+   VOLA  392 1
+   VOLA  393 1
+   VOLA  394 1
+   VOLA  395 1
+   VOLA  396 1
+   VOLA  397 1
+   VOLA  398 1
+   VOLA  399 1
+   VOLA  400 1
+   VOLA  401 1
+   VOLA  402 1
+   VOLA  403 1
+   VOLA  404 1
+   VOLA  405 1
+   VOLA  406 1
+   VOLA  407 1
+   VOLA  408 1
+   VOLA  409 1
+   VOLA  410 1
+   VOLA  411 1
+   VOLA  412 1
+   VOLA  413 1
+   VOLA  414 1
+   VOLA  415 1
+   VOLA  416 1
+   VOLA  417 1
+   VOLA  418 1
+   VOLA  419 1
+   VOLA  420 1
+   VOLA  421 1
+   VOLA  422 1
+   VOLA  423 1
+   VOLA  424 1
+   VOLA  425 1
+   VOLA  426 1
+   VOLA  427 1
+   VOLA  428 1
+   VOLA  429 1
+   VOLA  430 1
+   VOLA  431 1
+   VOLA  432 1
+   VOLA  433 1
+   VOLA  434 1
+   VOLA  435 1
+   VOLA  436 1
+   VOLA  437 1
+   VOLA  438 1
+   VOLA  439 1
+   VOLA  440 1
+   VOLA  441 1
+   VOLA  442 1
+   VOLA  443 1
+   VOLA  444 1
+   VOLA  445 1
+   VOLA  446 1
+   VOLA  447 1
+   VOLA  448 1
+   VOLA  449 1
+   VOLA  450 1
+   VOLA  451 1
+   VOLA  452 1
+   VOLA  453 1
+   VOLA  454 1
+   VOLA  455 1
+   VOLA  456 1
+   VOLA  457 1
+   VOLA  458 1
+   VOLA  459 1
+   VOLA  460 1
+   VOLA  461 1
+   VOLA  462 1
+   VOLA  463 1
+   VOLA  464 1
+   VOLA  465 1
+   VOLA  466 1
+   VOLA  467 1
+   VOLA  468 1
+   VOLA  469 1
+   VOLA  470 1
+   VOLA  471 1
+   VOLA  472 1
+   VOLA  473 1
+   VOLA  474 1
+   VOLA  475 1
+   VOLA  476 1
+   VOLA  477 1
+   VOLA  478 1
+   VOLA  479 1
+   VOLA  480 1
+   VOLA  481 1
+   VOLA  482 1
+   VOLA  483 1
+   VOLA  484 1
+   VOLA  485 1
+   VOLA  486 1
+   VOLA  487 1
+   VOLA  488 1
+   VOLA  489 1
+   VOLA  490 1
+   VOLA  491 1
+   VOLA  492 1
+   VOLA  493 1
+   VOLA  494 1
+   VOLA  495 1
+   VOLA  496 1
+   VOLA  497 1
+   VOLA  498 1
+   VOLA  499 1
+   VOLA  500 1
+   VOLA  501 1
+   VOLA  502 1
+   VOLA  503 1
+   VOLA  504 1
+   VOLA  505 1
+   VOLA  506 1
+   VOLA  507 1
+   VOLA  508 1
+   VOLA  509 1
+   VOLA  510 1
+   VOLA  511 1
+   VOLA  512 1
+   VOLA  513 1
+   VOLA  514 1
+   VOLA  515 1
+   VOLA  516 1
+   VOLA  517 1
+   VOLA  518 1
+   VOLA  519 1
+   VOLA  520 1
+   VOLA  521 1
+   VOLA  522 1
+   VOLA  523 1
+   VOLA  524 1
+   VOLA  525 1
+   VOLA  526 1
+   VOLA  527 1
+   VOLA  528 1
+   VOLA  529 1
+   VOLA  530 1
+   VOLA  531 1
+   VOLA  532 1
+   VOLA  533 1
+   VOLA  534 1
+   VOLA  535 1
+   VOLA  536 1
+   VOLA  537 1
+   VOLA  538 1
+   VOLA  539 1
+   VOLA  540 1
+   VOLA  541 1
+   VOLA  542 1
+   VOLA  543 1
+   VOLA  544 1
+   VOLA  545 1
+   VOLA  546 1
+   VOLA  547 1
+   VOLA  548 1
+   VOLA  549 1
+   VOLA  550 1
+   VOLA  551 1
+   VOLA  552 1
+   VOLA  553 1
+   VOLA  554 1
+   VOLA  555 1
+   VOLA  556 1
+   VOLA  557 1
+   VOLA  558 1
+   VOLA  559 1
+   VOLA  560 1
+   VOLA  561 1
+   VOLA  562 1
+   VOLA  563 1
+   VOLA  564 1
+   VOLA  565 1
+   VOLA  566 1
+   VOLA  567 1
+   VOLA  568 1
+   VOLA  569 1
+   VOLA  570 1
+   VOLA  571 1
+   VOLA  572 1
+   VOLA  573 1
+   VOLA  574 1
+   VOLA  575 1
+   VOLA  576 1
+   VOLA  577 1
+   VOLA  578 1
+   VOLA  579 1
+   VOLA  580 1
+   VOLA  581 1
+   VOLA  582 1
+   VOLA  583 1
+   VOLA  584 1
+   VOLA  585 1
+   VOLA  586 1
+   VOLA  587 1
+   VOLA  588 1
+   VOLA  589 1
+   VOLA  590 1
+   VOLA  591 1
+   VOLA  592 1
+   VOLA  593 1
+   VOLA  594 1
+   VOLA  595 1
+   VOLA  596 1
+   VOLA  597 1
+   VOLA  598 1
+   VOLA  599 1
+   VOLA  600 1
+   VOLA  601 1
+   VOLA  602 1
+   VOLA  603 1
+   VOLA  604 1
+   VOLA  605 1
+   VOLA  606 1
+   VOLA  607 1
+   VOLA  608 1
+   VOLA  609 1
+   VOLA  610 1
+   VOLA  611 1
+   VOLA  612 1
+   VOLA  613 1
+   VOLA  614 1
+   VOLA  615 1
+   VOLA  616 1
+   VOLA  617 1
+   VOLA  618 1
+   VOLA  619 1
+   VOLA  620 1
+   VOLA  621 1
+   VOLA  622 1
+   VOLA  623 1
+   VOLA  624 1
+   VOLA  625 1
+   VOLA  626 1
+   VOLA  627 1
+   VOLA  628 1
+   VOLA  629 1
+   VOLA  630 1
+   VOLA  631 1
+   VOLA  632 1
+   VOLA  633 1
+   VOLA  634 1
+   VOLA  635 1
+   VOLA  636 1
+   VOLA  637 1
+   VOLA  638 1
+   VOLA  639 1
+   VOLA  640 1
+   VOLA  641 1
+   VOLA  642 1
+   VOLA  643 1
+   VOLA  644 1
+   VOLA  645 1
+   VOLA  646 1
+   VOLA  647 1
+   VOLA  648 1
+   VOLA  649 1
+   VOLA  650 1
+   VOLA  651 1
+   VOLA  652 1
+   VOLA  653 1
+   VOLA  654 1
+   VOLA  655 1
+   VOLA  656 1
+   VOLA  657 1
+   VOLA  658 1
+   VOLA  659 1
+   VOLA  660 1
+   VOLA  661 1
+   VOLA  662 1
+   VOLA  663 1
+   VOLA  664 1
+   VOLA  665 1
+   VOLA  666 1
+   VOLA  667 1
+   VOLA  668 1
+   VOLA  669 1
+   VOLA  670 1
+   VOLA  671 1
+   VOLA  672 1
+   VOLA  673 1
+   VOLA  674 1
+   VOLA  675 1
+   VOLA  676 1
+   VOLA  677 1
+   VOLA  678 1
+   VOLA  679 1
+   VOLA  680 1
+   VOLA  681 1
+   VOLA  682 1
+   VOLA  683 1
+   VOLA  684 1
+   VOLA  685 1
+   VOLA  686 1
+   VOLA  687 1
+   VOLA  688 1
+   VOLA  689 1
+   VOLA  690 1
+   VOLA  691 1
+   VOLA  692 1
+   VOLA  693 1
+   VOLA  694 1
+   VOLA  695 1
+   VOLA  696 1
+   VOLA  697 1
+   VOLA  698 1
+   VOLA  699 1
+   VOLA  700 1
+   VOLA  701 1
+   VOLA  702 1
+   VOLA  703 1
+   VOLA  704 1
+   VOLA  705 1
+   VOLA  706 1
+   VOLA  707 1
+   VOLA  708 1
+   VOLA  709 1
+   VOLA  710 1
+   VOLA  711 1
+   VOLA  712 1
+   VOLA  713 1
+   VOLA  714 1
+   VOLA  715 1
+   VOLA  716 1
+   VOLA  717 1
+   VOLA  718 1
+   VOLA  719 1
+   VOLA  720 1
+   VOLA  721 1
+   VOLA  722 1
+   VOLA  723 1
+   VOLA  724 1
+   VOLA  725 1
+   VOLA  726 1
+   VOLA  727 1
+   VOLA  728 1
+   VOLA  729 1
+   VOLA  730 1
+   VOLA  731 1
+   VOLA  732 1
+   VOLA  733 1
+   VOLA  734 1
+   VOLA  735 1
+   VOLA  736 1
+   VOLA  737 1
+   VOLA  738 1
+   VOLA  739 1
+   VOLA  740 1
+   VOLA  741 1
+   VOLA  742 1
+   VOLA  743 1
+   VOLA  744 1
+   VOLA  745 1
+   VOLA  746 1
+   VOLA  747 1
+   VOLA  748 1
+   VOLA  749 1
+   VOLA  750 1
+   VOLA  751 1
+   VOLA  752 1
+   VOLA  753 1
+   VOLA  754 1
+   VOLA  755 1
+   VOLA  756 1
+   VOLA  757 1
+   VOLA  758 1
+   VOLA  759 1
+   VOLA  760 1
+   VOLA  761 1
+   VOLA  762 1
+   VOLA  763 1
+   VOLA  764 1
+   VOLA  765 1
+   VOLA  766 1
+   VOLA  767 1
+   VOLA  768 1
+   VOLA  769 1
+   VOLA  770 1
+   VOLA  771 1
+   VOLA  772 1
+   VOLA  773 1
+   VOLA  774 1
+   VOLA  775 1
+   VOLA  776 1
+   VOLA  777 1
+   VOLA  778 1
+   VOLA  779 1
+   VOLA  780 1
+   VOLA  781 1
+   VOLA  782 1
+   VOLA  783 1
+   VOLA  784 1
+   VOLA  785 1
+   VOLA  786 1
+   VOLA  787 1
+   VOLA  788 1
+   VOLA  789 1
+   VOLA  790 1
+   VOLA  791 1
+   VOLA  792 1
+   VOLA  793 1
+   VOLA  794 1
+   VOLA  795 1
+   VOLA  796 1
+   VOLA  797 1
+   VOLA  798 1
+   VOLA  799 1
+   VOLA  800 1
+   VOLA  801 1
+   VOL   801 ISPOL801.vol
+   VOLV  801    1 ISPOL801.vol
+   VOLA  802 1
+   VOL   802 ISPOL802.vol
+   VOLV  802    1 ISPOL802.vol
+   VOLA  803 1
+   VOL   803 ISPOL803.vol
+   VOLV  803    1 ISPOL803.vol
+   VOLA  804 1
+   VOL   804 ISPOL804.vol
+   VOLV  804    1 ISPOL804.vol
+   VOLA  805 1
+   VOL   805 ISPOL805.vol
+   VOLV  805    1 ISPOL805.vol
+   VOLA  806 1
+   VOL   806 ISPOL806.vol
+   VOLV  806    1 ISPOL806.vol
+   VOLA  807 1
+   VOL   807 ISPOL807.vol
+   VOLV  807    1 ISPOL807.vol
+   VOLA  808 1
+   VOL   808 ISPOL808.vol
+   VOLV  808    1 ISPOL808.vol
+   VOLA  809 1
+   VOL   809 ISPOL809.vol
+   VOLV  809    1 ISPOL809.vol
+   VOLA  810 1
+   VOL   810 ISPOL810.vol
+   VOLV  810    1 ISPOL810.vol
+   VOLA  811 1
+   VOL   811 ISPOL811.vol
+   VOLV  811    1 ISPOL811.vol
+   VOLA  812 1
+   VOL   812 ISPOL812.vol
+   VOLV  812    1 ISPOL812.vol
+   VOLA  813 1
+   VOL   813 ISPOL813.vol
+   VOLV  813    1 ISPOL813.vol
+   VOLA  814 1
+   VOL   814 ISPOL814.vol
+   VOLV  814    1 ISPOL814.vol
+   VOLA  815 1
+   VOL   815 ISPOL815.vol
+   VOLV  815    1 ISPOL815.vol
+   VOLA  816 1
+   VOL   816 ISPOL816.vol
+   VOLV  816    1 ISPOL816.vol
+   VOLA  817 1
+   VOL   817 ISPOL817.vol
+   VOLV  817    1 ISPOL817.vol
+   VOLA  818 1
+   VOL   818 ISPOL818.vol
+   VOLV  818    1 ISPOL818.vol
+   VOLA  819 1
+   VOL   819 ISPOL819.vol
+   VOLV  819    1 ISPOL819.vol
+   VOLA  820 1
+   VOL   820 ISPOL820.vol
+   VOLV  820    1 ISPOL820.vol
+   VOLA  821 1
+   VOL   821 ISPOL821.vol
+   VOLV  821    1 ISPOL821.vol
+   VOLA  822 1
+   VOL   822 ISPOL822.vol
+   VOLV  822    1 ISPOL822.vol
+   VOLA  823 1
+   VOL   823 ISPOL823.vol
+   VOLV  823    1 ISPOL823.vol
+   VOLA  824 1
+   VOL   824 ISPOL824.vol
+   VOLV  824    1 ISPOL824.vol
+   VOLA  825 1
+   VOL   825 ISPOL825.vol
+   VOLV  825    1 ISPOL825.vol
+   VOLA  826 1
+   VOL   826 ISPOL826.vol
+   VOLV  826    1 ISPOL826.vol
+   VOLA  827 1
+   VOL   827 ISPOL827.vol
+   VOLV  827    1 ISPOL827.vol
+   VOLA  828 1
+   VOL   828 ISPOL828.vol
+   VOLV  828    1 ISPOL828.vol
+   VOLA  829 1
+   VOL   829 ISPOL829.vol
+   VOLV  829    1 ISPOL829.vol
+   VOLA  830 1
+   VOL   830 ISPOL830.vol
+   VOLV  830    1 ISPOL830.vol
+   VOLA  831 1
+   VOL   831 ISPOL831.vol
+   VOLV  831    1 ISPOL831.vol
+   VOLA  832 1
+   VOL   832 ISPOL832.vol
+   VOLV  832    1 ISPOL832.vol
+   VOLA  833 1
+   VOL   833 ISPOL833.vol
+   VOLV  833    1 ISPOL833.vol
+   VOLA  834 1
+   VOL   834 ISPOL834.vol
+   VOLV  834    1 ISPOL834.vol
+   VOLA  835 1
+   VOL   835 ISPOL835.vol
+   VOLV  835    1 ISPOL835.vol
+   VOLA  836 1
+   VOL   836 ISPOL836.vol
+   VOLV  836    1 ISPOL836.vol
+   VOLA  837 1
+   VOL   837 ISPOL837.vol
+   VOLV  837    1 ISPOL837.vol
+   VOLA  838 1
+   VOL   838 ISPOL838.vol
+   VOLV  838    1 ISPOL838.vol
+#-------------------------------------------------------------------------------
+#    PER  eje Archivo
+#------- ---- ----------------
+   PERA    1 1
+   PER     1 tn5-200_1.per
+   PERV    1    1 tn5-200_1.per
+   PERA    2 1
+   PERA    3 1
+   PERA    4 1
+   PERA    5 1
+   PERA    6 1
+   PERA    7 1
+   PERA    8 1
+   PERA    9 1
+   PERA   10 1
+   PER    10 tn2-100_10.per
+   PERV   10    1 tn2-100_10.per
+   PERA   11 1
+   PER    11 tn2-100_11.per
+   PERV   11    1 tn2-100_11.per
+   PERA   12 1
+   PER    12 tn2-100_12.per
+   PERV   12    1 tn2-100_12.per
+   PERA   13 1
+   PER    13 tn2-100_13.per
+   PERV   13    1 tn2-100_13.per
+   PERA   14 1
+   PER    14 tn2-100_14.per
+   PERV   14    1 tn2-100_14.per
+   PERA   15 1
+   PER    15 tn2-100_15.per
+   PERV   15    1 tn2-100_15.per
+   PERA   16 1
+   PERA   17 1
+   PERA   18 1
+   PERA   19 1
+   PERA   20 1
+   PERA   21 1
+   PERA   22 1
+   PERA   23 1
+   PERA   24 1
+   PERA   25 1
+   PERA   26 1
+   PERA   27 1
+   PERA   28 1
+   PERA   29 1
+   PERA   30 1
+   PER    30 tn2-100_30.per
+   PERV   30    1 tn2-100_30.per
+   PERA   31 1
+   PER    31 tn2-100_31.per
+   PERV   31    1 tn2-100_31.per
+   PERA   32 1
+   PER    32 tn2-100_32.per
+   PERV   32    1 tn2-100_32.per
+   PERA   33 1
+   PER    33 tn2-100_33.per
+   PERV   33    1 tn2-100_33.per
+   PERA   34 1
+   PER    34 tn2-100_34.per
+   PERV   34    1 tn2-100_34.per
+   PERA   35 1
+   PER    35 tn2-100_35.per
+   PERV   35    1 tn2-100_35.per
+   PERA   36 1
+   PER    36 tn2-100_36.per
+   PERV   36    1 tn2-100_36.per
+   PERA   37 1
+   PER    37 tn2-100_37.per
+   PERV   37    1 tn2-100_37.per
+   PERA   38 1
+   PER    38 tn2-100_38.per
+   PERV   38    1 tn2-100_38.per
+   PERA   39 1
+   PER    39 tn2-100_39.per
+   PERV   39    1 tn2-100_39.per
+   PERA   40 1
+   PER    40 tn2-100_40.per
+   PERV   40    1 tn2-100_40.per
+   PERA   41 1
+   PER    41 tn2-100_41.per
+   PERV   41    1 tn2-100_41.per
+   PERA   42 1
+   PERA   43 1
+   PERA   44 1
+   PERA   45 1
+   PERA   46 1
+   PERA   47 1
+   PERA   48 1
+   PERA   49 1
+   PERA   50 1
+   PER    50 tn2-100_50.per
+   PERV   50    1 tn2-100_50.per
+   PERA   51 1
+   PER    51 tn2-100_51.per
+   PERV   51    1 tn2-100_51.per
+   PERA   52 1
+   PER    52 tn5-200_52.per
+   PERV   52    1 tn5-200_52.per
+   PERA   53 1
+   PER    53 tn2-100_53.per
+   PERV   53    1 tn2-100_53.per
+   PERA   54 1
+   PERA   55 1
+   PERA   56 1
+   PERA   57 1
+   PERA   58 1
+   PERA   59 1
+   PERA   60 1
+   PERA   61 1
+   PERA   62 1
+   PERA   63 1
+   PERA   64 1
+   PERA   65 1
+   PERA   66 1
+   PERA   67 1
+   PERA   68 1
+   PERA   69 1
+   PERA   70 1
+   PER    70 tn2-100_70.per
+   PERV   70    1 tn2-100_70.per
+   PERA   71 1
+   PER    71 tn2-100_71.per
+   PERV   71    1 tn2-100_71.per
+   PERA   72 1
+   PERA   73 1
+   PERA   74 1
+   PERA   75 1
+   PERA   76 1
+   PERA   77 1
+   PERA   78 1
+   PERA   79 1
+   PERA   80 1
+   PERA   81 1
+   PERA   82 1
+   PERA   83 1
+   PERA   84 1
+   PERA   85 1
+   PERA   86 1
+   PERA   87 1
+   PERA   88 1
+   PERA   89 1
+   PERA   90 1
+   PERA   91 1
+   PERA   92 1
+   PERA   93 1
+   PERA   94 1
+   PERA   95 1
+   PERA   96 1
+   PERA   97 1
+   PERA   98 1
+   PERA   99 1
+   PERA  100 1
+   PER   100 tn2-100_100.per
+   PERV  100    1 tn2-100_100.per
+   PERA  101 1
+   PER   101 tn2-100_101.per
+   PERV  101    1 tn2-100_101.per
+   PERA  102 1
+   PERA  103 1
+   PERA  104 1
+   PERA  105 1
+   PERA  106 1
+   PERA  107 1
+   PERA  108 1
+   PERA  109 1
+   PERA  110 1
+   PERA  111 1
+   PERA  112 1
+   PERA  113 1
+   PERA  114 1
+   PERA  115 1
+   PERA  116 1
+   PERA  117 1
+   PERA  118 1
+   PERA  119 1
+   PERA  120 1
+   PER   120 tn_120.per
+   PERV  120    1 tn_120.per
+   PERA  121 1
+   PER   121 tn2-100_121.per
+   PERV  121    1 tn2-100_121.per
+   PERA  122 1
+   PERA  123 1
+   PERA  124 1
+   PERA  125 1
+   PERA  126 1
+   PERA  127 1
+   PERA  128 1
+   PERA  129 1
+   PERA  130 1
+   PER   130 tn2-100_130.per
+   PERV  130    1 tn2-100_130.per
+   PERA  131 1
+   PER   131 tn2-100_131.per
+   PERV  131    1 tn2-100_131.per
+   PERA  132 1
+   PER   132 tn2-100_132.per
+   PERV  132    1 tn2-100_132.per
+   PERA  133 1
+   PER   133 tn2-100_133.per
+   PERV  133    1 tn2-100_133.per
+   PERA  134 1
+   PERA  135 1
+   PERA  136 1
+   PERA  137 1
+   PERA  138 1
+   PERA  139 1
+   PERA  140 1
+   PERA  141 1
+   PER   141 tn2-100_141.per
+   PERV  141    1 tn2-100_141.per
+   PERA  142 1
+   PERA  143 1
+   PER   143 tn2-100_143.per
+   PERV  143    1 tn2-100_143.per
+   PERA  144 1
+   PERA  145 1
+   PERA  146 1
+   PERA  147 1
+   PERA  148 1
+   PERA  149 1
+   PERA  150 1
+   PERA  151 1
+   PERA  152 1
+   PERA  153 1
+   PERA  154 1
+   PERA  155 1
+   PERA  156 1
+   PERA  157 1
+   PERA  158 1
+   PERA  159 1
+   PERA  160 1
+   PER   160 tn2-100_160.per
+   PERV  160    1 tn2-100_160.per
+   PERA  161 1
+   PER   161 tn2-100_161.per
+   PERV  161    1 tn2-100_161.per
+   PERA  162 1
+   PER   162 tn2-100_162.per
+   PERV  162    1 tn2-100_162.per
+   PERA  163 1
+   PER   163 tn5-200_163.per
+   PERV  163    1 tn5-200_163.per
+   PERA  164 1
+   PER   164 tn2-100_164.per
+   PERV  164    1 tn2-100_164.per
+   PERA  165 1
+   PER   165 tn5-200_165.per
+   PERV  165    1 tn5-200_165.per
+   PERA  166 1
+   PER   166 tn5-200_166.per
+   PERV  166    1 tn5-200_166.per
+   PERA  167 1
+   PER   167 tn2-100_167.per
+   PERV  167    1 tn2-100_167.per
+   PERA  168 1
+   PER   168 tn5-200_168.per
+   PERV  168    1 tn5-200_168.per
+   PERA  169 1
+   PER   169 tn2-100_169.per
+   PERV  169    1 tn2-100_169.per
+   PERA  170 1
+   PER   170 tn2-100_170.per
+   PERV  170    1 tn2-100_170.per
+   PERA  171 1
+   PER   171 tn2-100_171.per
+   PERV  171    1 tn2-100_171.per
+   PERA  172 1
+   PER   172 tn5-200_172.per
+   PERV  172    1 tn5-200_172.per
+   PERA  173 1
+   PER   173 tn5-200_173.per
+   PERV  173    1 tn5-200_173.per
+   PERA  174 1
+   PER   174 tn2-100_174.per
+   PERV  174    1 tn2-100_174.per
+   PERA  175 1
+   PER   175 tn2-100_175.per
+   PERV  175    1 tn2-100_175.per
+   PERA  176 1
+   PERA  177 1
+   PERA  178 1
+   PERA  179 1
+   PERA  180 1
+   PERA  181 1
+   PERA  182 1
+   PERA  183 1
+   PERA  184 1
+   PERA  185 1
+   PERA  186 1
+   PERA  187 1
+   PERA  188 1
+   PER   188 tn2-100_188.per
+   PERV  188    1 tn2-100_188.per
+   PERA  189 1
+   PER   189 tn5-200_189.per
+   PERV  189    1 tn5-200_189.per
+   PERA  190 1
+   PER   190 tn5-200_190.per
+   PERV  190    1 tn5-200_190.per
+   PERA  191 1
+   PERA  192 1
+   PERA  193 1
+   PER   193 tn2-100_193.per
+   PERV  193    1 tn2-100_193.per
+   PERA  194 1
+   PERA  195 1
+   PERA  196 1
+   PERA  197 1
+   PERA  198 1
+   PERA  199 1
+   PERA  200 1
+   PER   200 tn2-100_200.per
+   PERV  200    1 tn2-100_200.per
+   PERA  201 1
+   PERA  202 1
+   PERA  203 1
+   PERA  204 1
+   PERA  205 1
+   PERA  206 1
+   PERA  207 1
+   PERA  208 1
+   PERA  209 1
+   PERA  210 1
+   PERA  211 1
+   PERA  212 1
+   PERA  213 1
+   PERA  214 1
+   PERA  215 1
+   PERA  216 1
+   PERA  217 1
+   PERA  218 1
+   PERA  219 1
+   PERA  220 1
+   PERA  221 1
+   PERA  222 1
+   PERA  223 1
+   PERA  224 1
+   PERA  225 1
+   PERA  226 1
+   PERA  227 1
+   PERA  228 1
+   PERA  229 1
+   PERA  230 1
+   PERA  231 1
+   PERA  232 1
+   PERA  233 1
+   PERA  234 1
+   PERA  235 1
+   PERA  236 1
+   PERA  237 1
+   PERA  238 1
+   PERA  239 1
+   PERA  240 1
+   PERA  241 1
+   PERA  242 1
+   PERA  243 1
+   PERA  244 1
+   PERA  245 1
+   PERA  246 1
+   PERA  247 1
+   PERA  248 1
+   PERA  249 1
+   PERA  250 1
+   PERA  251 1
+   PERA  252 1
+   PERA  253 1
+   PERA  254 1
+   PERA  255 1
+   PERA  256 1
+   PERA  257 1
+   PERA  258 1
+   PERA  259 1
+   PERA  260 1
+   PERA  261 1
+   PERA  262 1
+   PERA  263 1
+   PERA  264 1
+   PERA  265 1
+   PERA  266 1
+   PERA  267 1
+   PERA  268 1
+   PERA  269 1
+   PERA  270 1
+   PERA  271 1
+   PERA  272 1
+   PERA  273 1
+   PERA  274 1
+   PERA  275 1
+   PERA  276 1
+   PERA  277 1
+   PERA  278 1
+   PERA  279 1
+   PERA  280 1
+   PERA  281 1
+   PERA  282 1
+   PERA  283 1
+   PERA  284 1
+   PERA  285 1
+   PERA  286 1
+   PERA  287 1
+   PERA  288 1
+   PERA  289 1
+   PERA  290 1
+   PERA  291 1
+   PERA  292 1
+   PERA  293 1
+   PERA  294 1
+   PERA  295 1
+   PERA  296 1
+   PERA  297 1
+   PERA  298 1
+   PERA  299 1
+   PERA  300 1
+   PERA  301 1
+   PERA  302 1
+   PERA  303 1
+   PERA  304 1
+   PERA  305 1
+   PERA  306 1
+   PERA  307 1
+   PERA  308 1
+   PERA  309 1
+   PERA  310 1
+   PERA  311 1
+   PERA  312 1
+   PERA  313 1
+   PERA  314 1
+   PERA  315 1
+   PERA  316 1
+   PERA  317 1
+   PERA  318 1
+   PERA  319 1
+   PERA  320 1
+   PERA  321 1
+   PERA  322 1
+   PERA  323 1
+   PERA  324 1
+   PERA  325 1
+   PERA  326 1
+   PERA  327 1
+   PERA  328 1
+   PERA  329 1
+   PERA  330 1
+   PERA  331 1
+   PERA  332 1
+   PERA  333 1
+   PERA  334 1
+   PERA  335 1
+   PERA  336 1
+   PERA  337 1
+   PERA  338 1
+   PERA  339 1
+   PERA  340 1
+   PERA  341 1
+   PERA  342 1
+   PERA  343 1
+   PERA  344 1
+   PERA  345 1
+   PERA  346 1
+   PERA  347 1
+   PERA  348 1
+   PERA  349 1
+   PERA  350 1
+   PERA  351 1
+   PERA  352 1
+   PERA  353 1
+   PERA  354 1
+   PERA  355 1
+   PERA  356 1
+   PERA  357 1
+   PERA  358 1
+   PERA  359 1
+   PERA  360 1
+   PERA  361 1
+   PERA  362 1
+   PERA  363 1
+   PERA  364 1
+   PERA  365 1
+   PERA  366 1
+   PERA  367 1
+   PERA  368 1
+   PERA  369 1
+   PERA  370 1
+   PERA  371 1
+   PERA  372 1
+   PERA  373 1
+   PERA  374 1
+   PERA  375 1
+   PERA  376 1
+   PERA  377 1
+   PERA  378 1
+   PERA  379 1
+   PERA  380 1
+   PERA  381 1
+   PERA  382 1
+   PERA  383 1
+   PERA  384 1
+   PERA  385 1
+   PERA  386 1
+   PERA  387 1
+   PER   387 PERF387.per
+   PERV  387    1 PERF387.per
+   PERA  388 1
+   PER   388 PERF388.per
+   PERV  388    1 PERF388.per
+   PERA  389 1
+   PERA  390 1
+   PERA  391 1
+   PERA  392 1
+   PERA  393 1
+   PERA  394 1
+   PERA  395 1
+   PERA  396 1
+   PERA  397 1
+   PERA  398 1
+   PERA  399 1
+   PERA  400 1
+   PERA  401 1
+   PERA  402 1
+   PERA  403 1
+   PERA  404 1
+   PERA  405 1
+   PERA  406 1
+   PERA  407 1
+   PERA  408 1
+   PERA  409 1
+   PERA  410 1
+   PERA  411 1
+   PERA  412 1
+   PERA  413 1
+   PERA  414 1
+   PERA  415 1
+   PERA  416 1
+   PERA  417 1
+   PERA  418 1
+   PERA  419 1
+   PERA  420 1
+   PERA  421 1
+   PERA  422 1
+   PERA  423 1
+   PERA  424 1
+   PERA  425 1
+   PERA  426 1
+   PERA  427 1
+   PERA  428 1
+   PERA  429 1
+   PERA  430 1
+   PERA  431 1
+   PERA  432 1
+   PERA  433 1
+   PERA  434 1
+   PERA  435 1
+   PERA  436 1
+   PERA  437 1
+   PERA  438 1
+   PERA  439 1
+   PERA  440 1
+   PERA  441 1
+   PERA  442 1
+   PERA  443 1
+   PERA  444 1
+   PERA  445 1
+   PERA  446 1
+   PERA  447 1
+   PERA  448 1
+   PERA  449 1
+   PERA  450 1
+   PERA  451 1
+   PERA  452 1
+   PERA  453 1
+   PERA  454 1
+   PERA  455 1
+   PERA  456 1
+   PERA  457 1
+   PERA  458 1
+   PERA  459 1
+   PERA  460 1
+   PERA  461 1
+   PERA  462 1
+   PERA  463 1
+   PERA  464 1
+   PERA  465 1
+   PERA  466 1
+   PERA  467 1
+   PERA  468 1
+   PERA  469 1
+   PERA  470 1
+   PERA  471 1
+   PERA  472 1
+   PERA  473 1
+   PERA  474 1
+   PERA  475 1
+   PERA  476 1
+   PERA  477 1
+   PERA  478 1
+   PERA  479 1
+   PERA  480 1
+   PERA  481 1
+   PERA  482 1
+   PERA  483 1
+   PERA  484 1
+   PERA  485 1
+   PERA  486 1
+   PERA  487 1
+   PERA  488 1
+   PERA  489 1
+   PERA  490 1
+   PERA  491 1
+   PERA  492 1
+   PERA  493 1
+   PERA  494 1
+   PERA  495 1
+   PERA  496 1
+   PERA  497 1
+   PERA  498 1
+   PERA  499 1
+   PERA  500 1
+   PERA  501 1
+   PERA  502 1
+   PERA  503 1
+   PERA  504 1
+   PERA  505 1
+   PERA  506 1
+   PERA  507 1
+   PERA  508 1
+   PERA  509 1
+   PERA  510 1
+   PERA  511 1
+   PERA  512 1
+   PERA  513 1
+   PERA  514 1
+   PERA  515 1
+   PERA  516 1
+   PERA  517 1
+   PERA  518 1
+   PERA  519 1
+   PERA  520 1
+   PERA  521 1
+   PERA  522 1
+   PERA  523 1
+   PERA  524 1
+   PERA  525 1
+   PERA  526 1
+   PERA  527 1
+   PERA  528 1
+   PERA  529 1
+   PERA  530 1
+   PERA  531 1
+   PERA  532 1
+   PERA  533 1
+   PERA  534 1
+   PERA  535 1
+   PERA  536 1
+   PERA  537 1
+   PERA  538 1
+   PERA  539 1
+   PERA  540 1
+   PERA  541 1
+   PERA  542 1
+   PERA  543 1
+   PERA  544 1
+   PERA  545 1
+   PERA  546 1
+   PERA  547 1
+   PERA  548 1
+   PERA  549 1
+   PERA  550 1
+   PERA  551 1
+   PERA  552 1
+   PERA  553 1
+   PERA  554 1
+   PERA  555 1
+   PERA  556 1
+   PERA  557 1
+   PERA  558 1
+   PERA  559 1
+   PERA  560 1
+   PERA  561 1
+   PERA  562 1
+   PERA  563 1
+   PERA  564 1
+   PERA  565 1
+   PERA  566 1
+   PERA  567 1
+   PERA  568 1
+   PERA  569 1
+   PERA  570 1
+   PERA  571 1
+   PERA  572 1
+   PERA  573 1
+   PERA  574 1
+   PERA  575 1
+   PERA  576 1
+   PERA  577 1
+   PERA  578 1
+   PERA  579 1
+   PERA  580 1
+   PERA  581 1
+   PERA  582 1
+   PERA  583 1
+   PERA  584 1
+   PERA  585 1
+   PERA  586 1
+   PERA  587 1
+   PERA  588 1
+   PERA  589 1
+   PERA  590 1
+   PERA  591 1
+   PERA  592 1
+   PERA  593 1
+   PERA  594 1
+   PERA  595 1
+   PERA  596 1
+   PERA  597 1
+   PERA  598 1
+   PERA  599 1
+   PERA  600 1
+   PERA  601 1
+   PERA  602 1
+   PERA  603 1
+   PERA  604 1
+   PERA  605 1
+   PERA  606 1
+   PERA  607 1
+   PERA  608 1
+   PERA  609 1
+   PERA  610 1
+   PERA  611 1
+   PERA  612 1
+   PERA  613 1
+   PERA  614 1
+   PERA  615 1
+   PERA  616 1
+   PERA  617 1
+   PERA  618 1
+   PERA  619 1
+   PERA  620 1
+   PERA  621 1
+   PERA  622 1
+   PERA  623 1
+   PERA  624 1
+   PERA  625 1
+   PERA  626 1
+   PERA  627 1
+   PERA  628 1
+   PERA  629 1
+   PERA  630 1
+   PERA  631 1
+   PERA  632 1
+   PERA  633 1
+   PERA  634 1
+   PERA  635 1
+   PERA  636 1
+   PERA  637 1
+   PERA  638 1
+   PERA  639 1
+   PERA  640 1
+   PERA  641 1
+   PERA  642 1
+   PERA  643 1
+   PERA  644 1
+   PERA  645 1
+   PERA  646 1
+   PERA  647 1
+   PERA  648 1
+   PERA  649 1
+   PERA  650 1
+   PERA  651 1
+   PERA  652 1
+   PERA  653 1
+   PERA  654 1
+   PERA  655 1
+   PERA  656 1
+   PERA  657 1
+   PERA  658 1
+   PERA  659 1
+   PERA  660 1
+   PERA  661 1
+   PERA  662 1
+   PERA  663 1
+   PERA  664 1
+   PERA  665 1
+   PERA  666 1
+   PERA  667 1
+   PERA  668 1
+   PERA  669 1
+   PERA  670 1
+   PERA  671 1
+   PERA  672 1
+   PERA  673 1
+   PERA  674 1
+   PERA  675 1
+   PERA  676 1
+   PERA  677 1
+   PERA  678 1
+   PERA  679 1
+   PERA  680 1
+   PERA  681 1
+   PERA  682 1
+   PERA  683 1
+   PERA  684 1
+   PERA  685 1
+   PERA  686 1
+   PERA  687 1
+   PERA  688 1
+   PERA  689 1
+   PERA  690 1
+   PERA  691 1
+   PERA  692 1
+   PERA  693 1
+   PERA  694 1
+   PERA  695 1
+   PERA  696 1
+   PERA  697 1
+   PERA  698 1
+   PERA  699 1
+   PERA  700 1
+   PERA  701 1
+   PERA  702 1
+   PERA  703 1
+   PERA  704 1
+   PERA  705 1
+   PERA  706 1
+   PERA  707 1
+   PERA  708 1
+   PERA  709 1
+   PERA  710 1
+   PERA  711 1
+   PERA  712 1
+   PERA  713 1
+   PERA  714 1
+   PERA  715 1
+   PERA  716 1
+   PERA  717 1
+   PERA  718 1
+   PERA  719 1
+   PERA  720 1
+   PERA  721 1
+   PERA  722 1
+   PERA  723 1
+   PERA  724 1
+   PERA  725 1
+   PERA  726 1
+   PERA  727 1
+   PERA  728 1
+   PERA  729 1
+   PERA  730 1
+   PERA  731 1
+   PERA  732 1
+   PERA  733 1
+   PERA  734 1
+   PERA  735 1
+   PERA  736 1
+   PERA  737 1
+   PERA  738 1
+   PERA  739 1
+   PERA  740 1
+   PERA  741 1
+   PERA  742 1
+   PERA  743 1
+   PERA  744 1
+   PERA  745 1
+   PERA  746 1
+   PERA  747 1
+   PERA  748 1
+   PERA  749 1
+   PERA  750 1
+   PERA  751 1
+   PERA  752 1
+   PERA  753 1
+   PERA  754 1
+   PERA  755 1
+   PERA  756 1
+   PERA  757 1
+   PERA  758 1
+   PERA  759 1
+   PERA  760 1
+   PERA  761 1
+   PERA  762 1
+   PERA  763 1
+   PERA  764 1
+   PERA  765 1
+   PERA  766 1
+   PERA  767 1
+   PERA  768 1
+   PERA  769 1
+   PERA  770 1
+   PERA  771 1
+   PERA  772 1
+   PERA  773 1
+   PERA  774 1
+   PERA  775 1
+   PERA  776 1
+   PERA  777 1
+   PERA  778 1
+   PERA  779 1
+   PERA  780 1
+   PERA  781 1
+   PERA  782 1
+   PERA  783 1
+   PERA  784 1
+   PERA  785 1
+   PERA  786 1
+   PERA  787 1
+   PERA  788 1
+   PERA  789 1
+   PERA  790 1
+   PERA  791 1
+   PERA  792 1
+   PERA  793 1
+   PERA  794 1
+   PERA  795 1
+   PERA  796 1
+   PERA  797 1
+   PERA  798 1
+   PERA  799 1
+   PERA  800 1
+   PERA  801 1
+   PER   801 PERF801.per
+   PERV  801    1 PERF801.per
+   PERA  802 1
+   PER   802 PERF802.per
+   PERV  802    1 PERF802.per
+   PERA  803 1
+   PER   803 PERF803.per
+   PERV  803    1 PERF803.per
+   PERA  804 1
+   PER   804 PERF804.per
+   PERV  804    1 PERF804.per
+   PERA  805 1
+   PER   805 PERF805.per
+   PERV  805    1 PERF805.per
+   PERA  806 1
+   PER   806 PERF806.per
+   PERV  806    1 PERF806.per
+   PERA  807 1
+   PER   807 PERF807.per
+   PERV  807    1 PERF807.per
+   PERA  808 1
+   PER   808 PERF808.per
+   PERV  808    1 PERF808.per
+   PERA  809 1
+   PER   809 PERF809.per
+   PERV  809    1 PERF809.per
+   PERA  810 1
+   PER   810 PERF810.per
+   PERV  810    1 PERF810.per
+   PERA  811 1
+   PER   811 PERF811.per
+   PERV  811    1 PERF811.per
+   PERA  812 1
+   PER   812 PERF812.per
+   PERV  812    1 PERF812.per
+   PERA  813 1
+   PER   813 PERF813.per
+   PERV  813    1 PERF813.per
+   PERA  814 1
+   PER   814 PERF814.per
+   PERV  814    1 PERF814.per
+   PERA  815 1
+   PER   815 PERF815.per
+   PERV  815    1 PERF815.per
+   PERA  816 1
+   PER   816 PERF816.per
+   PERV  816    1 PERF816.per
+   PERA  817 1
+   PER   817 PERF817.per
+   PERV  817    1 PERF817.per
+   PERA  818 1
+   PER   818 PERF818.per
+   PERV  818    1 PERF818.per
+   PERA  819 1
+   PER   819 PERF819.per
+   PERV  819    1 PERF819.per
+   PERA  820 1
+   PER   820 PERF820.per
+   PERV  820    1 PERF820.per
+   PERA  821 1
+   PER   821 PERF821.per
+   PERV  821    1 PERF821.per
+   PERA  822 1
+   PER   822 PERF822.per
+   PERV  822    1 PERF822.per
+   PERA  823 1
+   PER   823 PERF823.per
+   PERV  823    1 PERF823.per
+   PERA  824 1
+   PER   824 PERF824.per
+   PERV  824    1 PERF824.per
+   PERA  825 1
+   PER   825 PERF825.per
+   PERV  825    1 PERF825.per
+   PERA  826 1
+   PER   826 PERF826.per
+   PERV  826    1 PERF826.per
+   PERA  827 1
+   PER   827 PERF827.per
+   PERV  827    1 PERF827.per
+   PERA  828 1
+   PER   828 PERF828.per
+   PERV  828    1 PERF828.per
+   PERA  829 1
+   PER   829 PERF829.per
+   PERV  829    1 PERF829.per
+   PERA  830 1
+   PER   830 PERF830.per
+   PERV  830    1 PERF830.per
+   PERA  831 1
+   PER   831 PERF831.per
+   PERV  831    1 PERF831.per
+   PERA  832 1
+   PER   832 PERF832.per
+   PERV  832    1 PERF832.per
+   PERA  833 1
+   PER   833 PERF833.per
+   PERV  833    1 PERF833.per
+   PERA  834 1
+   PER   834 PERF834.per
+   PERV  834    1 PERF834.per
+   PERA  835 1
+   PER   835 PERF835.per
+   PERV  835    1 PERF835.per
+   PERA  836 1
+   PER   836 PERF836.per
+   PERV  836    1 PERF836.per
+   PERA  837 1
+   PER   837 PERF837.per
+   PERV  837    1 PERF837.per
+   PERA  838 1
+   PER   838 PERF838.per
+   PERV  838    1 PERF838.per
+#-------------------------------------------------------------------------------
+#    SOL  eje Archivo  (Archivo de perfiles de seguimiento de O.L.)
+#------- ---- ------------------------------------------------------------------
+#-------------------------------------------------------------------------------
+#    STUN  eje Archivo  (Archivo de perfiles de seguimiento de Tuneles)
+#------- ---- ------------------------------------------------------------------
+#-------------------------------------------------------------------------------
+#    MEJORA+RECUBICACION               EJE
+#----------------------------------  ---------------   -------------------------
+#-------------------------------------------------------------------------------
+#    ENLACES Y TRUNCAMIENTOS
+#---------------------------------------------------   -------------------------
+     EN T9A_250528.lfr
+     EE                                    1
+     EE                                    10
+     EE                                    11
+     EE                                    12
+     EE                                    13
+     EE                                    14
+     EE                                    15
+     EE                                    30
+     EE                                    31
+     EE                                    32
+     EE                                    33
+     EE                                    34
+     EE                                    35
+     EE                                    36
+     EE                                    37
+     EE                                    38
+     EE                                    39
+     EE                                    40
+     EE                                    41
+     EE                                    50
+     EE                                    51
+     EE                                    52
+     EE                                    53
+     EE                                    70
+     EE                                    71
+     EE                                    100
+     EE                                    101
+     EE                                    130
+     EE                                    131
+     EE                                    132
+     EE                                    133
+     EE                                    143
+     EE                                    188
+     EE                                    200
+#-------------------------------------------------------------------------------
+#    OBRAS DE FABRICA
+#---------------------------------------------------   -------------------------
+     OFD      0
+#-------------------------------------------------------------------------------
+#    MODO PARA EXTRAER TRASVERSALES DEL TERRENO
+#---------------------------------------------------   -------------------------
+     BT ISPOL.dtv
+#-------------------------------------------------------------------------------
+#    MODO PARA ROTULACION DE EJES                                               
+#---------------------------------------------------   -------------------------
+#-------------------------------------------------------------------------------
+#    CARTOGRAFIA (.edm,.edb)
+#---------------------------------------------------   -------------------------
+     EDM T9_Carto_250527.edb
+#-------------------------------------------------------------------------------
+#    TOPOGRAGRAFIA (.top,.toc,.ttp)
+#---------------------------------------------------   -------------------------
+#-------------------------------------------------------------------------------
+#    TABLA DE BORDILLOS (.tbo)
+#---------------------------------------------------   -------------------------
+     TBO T9A_AP1.tbo
+#-------------------------------------------------------------------------------
+#    TABLA DE elementos de las estructuras (.ede)
+#---------------------------------------------------   -------------------------
+     TEDE NCC_231016.ede
+#-------------------------------------------------------------------------------
+#    RECUBICACION                      EJE
+#----------------------------------  ---------------   -------------------------
+     RC                                    1
+     RC                                    10
+     RC                                    11
+     RC                                    12
+     RC                                    13
+     RC                                    14
+     RC                                    15
+     RC                                    30
+     RC                                    31
+     RC                                    32
+     RC                                    33
+     RC                                    34
+     RC                                    35
+     RC                                    36
+     RC                                    37
+     RC                                    38
+     RC                                    39
+     RC                                    40
+     RC                                    41
+     RC                                    50
+     RC                                    51
+     RC                                    52
+     RC                                    53
+     RC                                    70
+     RC                                    71
+     RC                                    100
+     RC                                    101
+#-------------------------------------------------------------------------------
+#    RECALCULO DEL PAQUETE DE FIRME    EJE
+#----------------------------------  ---------------   -------------------------
+     RF                                      1
+     RF                                     10
+     RF                                     11
+     RF                                     12
+     RF                                     13
+     RF                                     14
+     RF                                     15
+     RF                                     30
+     RF                                     31
+     RF                                     32
+     RF                                     33
+     RF                                     34
+     RF                                     35
+     RF                                     36
+     RF                                     37
+     RF                                     38
+     RF                                     39
+     RF                                     40
+     RF                                     41
+     RF                                     50
+     RF                                     51
+     RF                                     52
+     RF                                     53
+     RF                                     70
+     RF                                     71
+     RF                                    100
+     RF                                    101
+#-------------------------------------------------------------------------------
+#    GENERAR BIM                      EJE
+#----------------------------------  ---------------   -------------------------
+ BEG  BIM_ESTADOS.beg
+#-------------------------------------------------------------------------------
+#    DIBUJOS        .lil               EJE
+#-------------- -------------------  ---------------   -------------------------
+     DIB            NCC_1K_250528.lil              1
+     DIB            NCC_1K_250325.lil              10
+     DIB            NCC_1K_250325.lil              11
+     DIB            NCC_1K_250325.lil              12
+     DIB            NCC_1K_250325.lil              13
+     DIB            NCC_1K_250325.lil              14
+     DIB            NCC_1K_250325.lil              15
+     DIB            NCC_1K_250325.lil              30
+     DIB            NCC_1K_250325.lil              31
+     DIB            NCC_1K_250325.lil              32
+     DIB            NCC_1K_250325.lil              33
+     DIB            NCC_1K_250325.lil              34
+     DIB            NCC_1K_250325.lil              35
+     DIB            NCC_1K_250325.lil              36
+     DIB            NCC_1K_250325.lil              37
+     DIB            NCC_1K_250325.lil              38
+     DIB            NCC_1K_250325.lil              39
+     DIB            NCC_1K_250325.lil              40
+     DIB            NCC_1K_250325.lil              41
+     DIB            NCC_1K_250325.lil              50
+     DIB            NCC_1K_250325.lil              51
+     DIB            NCC_1K_250325.lil              52
+     DIB            NCC_1K_250325.lil              53
+     DIB            NCC_1K_250325.lil              70
+     DIB            NCC_1K_250325.lil              71
+     DIB            NCC_1K_250528.lil              100
+     DIB            NCC_1K_250528.lil              101
+     DIB            DERRAME4.LIL              143
+     DIB            NCC_1K_250325.lil              188
+     DIB            NCC_1K_HID_250217.lil              189
+     DIB            NCC_1K_HID_250217.lil              190
+     DIB            NCC_1K_250325.lil              200
+     DIB            CUNETA.lil              801
+     DIB            CUNETA.lil              802
+     DIB            CUNETA.lil              803
+     DIB            CUNETA.lil              804
+     DIB            CUNETA.lil              805
+     DIB            CUNETA.lil              806
+     DIB            CUNETA.lil              807
+     DIB            CUNETA.lil              808
+     DIB            CUNETA.lil              809
+     DIB            CUNETA.lil              810
+     DIB            CUNETA.lil              811
+     DIB            CUNETA.lil              812
+     DIB            CUNETA.lil              813
+     DIB            CUNETA.lil              814
+     DIB            CUNETA.lil              815
+     DIB            CUNETA.lil              816
+     DIB            CUNETA.lil              817
+     DIB            CUNETA.lil              818
+     DIB            CUNETA.lil              819
+     DIB            CUNETA.lil              820
+     DIB            CUNETA.lil              821
+     DIB            CUNETA.lil              822
+     DIB            CUNETA.lil              823
+     DIB            CUNETA.lil              824
+     DIB            CUNETA.lil              825
+     DIB            CUNETA.lil              826
+     DIB            CUNETA.lil              827
+     DIB            CUNETA.lil              828
+     DIB            CUNETA.lil              829
+     DIB            CUNETA.lil              830
+     DIB            CUNETA.lil              831
+     DIB            CUNETA.lil              832
+     DIB            CUNETA.lil              833
+#-------------------------------------------------------------------------------
+# GRUPO     Activo Color  Nombre
+#--------- ------- ------ ------
+   GR   1      1    212 TRONCO
+   GR   2      1    195 INTERCAMBIO
+   GR   3      1    198 REUBICACIONES
+   GR   4      1    170 INSTALACIONES
+   GR   5      1    188 LECHOS DE FRENADO
+   GR   6      0    180 RETORNO
+   GR   7      1    239 ACCESOS OBRA
+   GR   8      0    217 OTROS TRAMOS
+   GR   9      1    214 VIAL EXISTENTE
+   GR  10      0    190 AUXILIAR
+   GR  11      0    172 ALTERNATIVAS
+   GR  12      1    205 ÁREAS AUXILIARES
+   GR  13      0    234 DME
+   GR  14      0      7 OTROS PROYECTOS
+   GR  15      0    171 PORTAL
+   GR  16      0    179 DRENAJE
+   GR  17      0    177 SIMULACIÓN
+   GR  18      1      7 INTERSECCIONES
+#-------------------------------------------------------------------------------
+    GRE   1 1
+    GRE   2 10
+    GRE   3 30
+    GRE   4 50
+    GRE   5 70
+    GRE   6 90
+    GRE   7 110
+    GRE   8 130
+    GRE   9 150
+    GRE  10 200
+    GRE  11 250
+    GRE  12 300
+    GRE  13 310
+#-------------------------------------------------------------------------------
+# Proyectar volumenes EJE Generar pkcvXX.res
+#-------------------- --- -------------------
+     V                  1           1
+# Generar cv0.res
+#-------------------- ---
+   CV0                  1
+#-------------------------------------------------------------------------------
+# Generar los CRUCES   NO extraer perfiles si existen
+#--------------- ---   ---
+     ZP             1     0
+# Conos de Derrame  INCLUIR  MEDICION      Perfiles
+#----------------- --------- ------------- -------
+     CD                 1
+     CM                       154
+     CS                        99
+     CG                       192
+     CP                                       1
+#-------------------------------------------------------------------------------
+# DAR USA  Tabla .dar GLOBAL
+#---- ---  -----------------
+ DAR    1  T9A_250430.dar
+ DAM    2
+ DLA    2
+#-------------------------------------------------------------------------------
+# MARCAS VIALES
+#---- ---------
+ MVS    0
+# V3D
+#---- ---------
+ V3D    0
+# No Interpolar Trasversales
+#---- ----------------------
+ NIT    0
+# AÑADIR RAMAL
+#---- ---------
+ AR    1
+#-------------------------------------------------------------------------------
+#    RETOQUES
+#---------------------------------------------------   -------------------------
+     QSD      0
+#-------------------------------------------------------------------------------
+#    OBJETOS LINEALES
+#---------------------------------------------------   -------------------------
+     YLD      0
+#-------------------------------------------------------------------------------
+#    GESTIÓN PLANOS
+#---------------------------------------------------
+#-------------------------------------------------------------------------------
+#    OBJETOS PUNTUALES
+#---------------------------------------------------   -------------------------
+     adop      0
+#-------------------------------------------------------------------------------
+#    DIBUJAR BAJANTES
+#---------------------------------------------------   -------------------------
+     baj      0
+#-------------------------------------------------------------------------------
+#    INTERSECCION DE TUNELES
+#--------------- --- 
+     IDT           0
+#-----------------------------------------
+#    NO MEDIR NADA EN ESTRUCTURAS
+#--------------- --- 
+     NME           0
+#-----------------------------------------
+     FIN                                              terminar
+#-------------------------------------------------------------------------------
