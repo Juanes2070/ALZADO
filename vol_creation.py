@@ -1,9 +1,11 @@
 import pandas as pd
 import vol_tools
 import os
+import xml_to_cej
 
-def create_vol_files(df, output_dir):
+def create_vol_files(df, output_dir, xml_path):
     xsect_file = "XSECT.xlsx"
+    cej_dataframe = xml_to_cej.get_cej_dataframe(xml_path)
 
     # Assuming the second column is at index 1
     group_col = df.columns[1]
@@ -118,22 +120,25 @@ def create_vol_files(df, output_dir):
         vol_lines.insert(tramos_calc_index + 8, "".join(zones_texts))
 
         # Read the corresponding coords file from "cej_inputs" folder
-        cej_inputs_dir = "cej_inputs"
-        coords_filename = os.path.join(cej_inputs_dir, f"{leg_name}.cej")
-        if os.path.exists(coords_filename):
-            with open(coords_filename, "r", encoding="utf-8") as coords_file:
-                coords_text = coords_file.readlines()
-                hash_indices = [i for i, line in enumerate(coords_text) if line.strip().startswith("#")]
-            coords_rows = vol_tools.extract_coords_from_textfile(coords_text)
-        else:
-            print(f"Warning: Coords file '{coords_filename}' not found. Skipping coords insertion.")
-            coords_rows = ""
+        #cej_inputs_dir = "cej_inputs"
+        #coords_filename = os.path.join(cej_inputs_dir, f"{leg_name}.cej")
+        #if os.path.exists(coords_filename):
+            #with open(coords_filename, "r", encoding="utf-8") as coords_file:
+                #coords_text = coords_file.readlines()
+                #hash_indices = [i for i, line in enumerate(coords_text) if line.strip().startswith("#")]
+        coords_text = cej_dataframe[cej_dataframe['name'] == leg_name]['istram_text'].values[0].split("\n")
+        coords_rows = vol_tools.extract_coords_from_textfile(coords_text)
+        #else:
+            #print(f"Warning: Coords file '{coords_filename}' not found. Skipping coords insertion.")
+            #coords_rows = ""
 
         pk_row_index = vol_tools.find_line_index("# ALINEACIONES EN PLNTA", vol_lines)
-        start_pk = coords_text[hash_indices[-5]+1].split()[2]
+        #start_pk = coords_text[hash_indices[-5]+1].split()[2]
         end_pk = group_df.iloc[-1, 4]
-        number_of_segments = (hash_indices[-1]-hash_indices[-2]-1)/2
-        last_pk_row = f"  VER 1019 {number_of_segments:.0f} {start_pk} {end_pk:.6f} 32718\n"
+        #number_of_segments = (hash_indices[-1]-hash_indices[-2]-1)/2
+        start_pk = cej_dataframe[cej_dataframe['name'] == leg_name]['staStart'].values[0]
+        number_of_segments = len(cej_dataframe[cej_dataframe['name'] == leg_name]['segments'].values[0])
+        last_pk_row = f"  VER 1019 {number_of_segments:.0f} {start_pk:.6f} {end_pk:.6f} 32718\n"
         vol_lines.insert(pk_row_index + 4, last_pk_row)
 
         #coords_rows = vol_tools.get_coords_rows(group_df)

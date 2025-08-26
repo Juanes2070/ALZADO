@@ -1,14 +1,12 @@
 import xml.etree.ElementTree as ET
 import pandas as pd
 
-# Path to your XML file
-xml_path = r'XML\PP_CORONACION_T9A_TRONCO.xml'
-tree = ET.parse(xml_path)
-root = tree.getroot()
-# Namespace handling
-ns = {'lx': 'http://www.landxml.org/schema/LandXML-1.2'}
+def get_cej_dataframe(xml_path):
+    tree = ET.parse(xml_path)
+    root = tree.getroot()
+    # Namespace handling
+    ns = {'lx': 'http://www.landxml.org/schema/LandXML-1.2'}
 
-def get_cej_dataframe():
     alignments = []
     for alignment in root.findall('.//lx:Alignment', ns):
         name = alignment.get('name')

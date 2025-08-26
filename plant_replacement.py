@@ -4,7 +4,7 @@ from xml_to_cej import get_cej_dataframe
 
 
 
-def replace_axis(df, main_cej_file, output_filename):
+def replace_axis(df, main_cej_file, output_filename, xml_path):
 
     grouped = df.groupby(df.columns[0])
     with open(main_cej_file, "r") as main_file:
@@ -28,7 +28,7 @@ def replace_axis(df, main_cej_file, output_filename):
         if len(hash_indices_main) >= 2:
             del main_lines[hash_indices_main[5]+1:hash_indices_main[6]]
 
-        cej_dataframe = get_cej_dataframe()
+        cej_dataframe = get_cej_dataframe(xml_path)
         coordinates = cej_dataframe[cej_dataframe['name'] == group_name]['istram_text'].values[0]
         main_lines.insert(hash_indices_main[5]+1, coordinates)
 
