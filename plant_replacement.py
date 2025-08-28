@@ -1,11 +1,13 @@
 import pandas as pd
+import os
 import vol_tools
 from xml_to_cej import get_cej_dataframe
 
 
 
-def replace_axis(df, main_cej_file, output_filename, xml_path):
+def replace_axis(civil_xls, main_cej_file, output_folder, xml_path):
 
+    df = pd.read_excel(civil_xls)
     grouped = df.groupby(df.columns[0])
     with open(main_cej_file, "r") as main_file:
         main_lines = main_file.readlines()
@@ -32,6 +34,8 @@ def replace_axis(df, main_cej_file, output_filename, xml_path):
         coordinates = cej_dataframe[cej_dataframe['name'] == group_name]['istram_text'].values[0]
         main_lines.insert(hash_indices_main[5]+1, coordinates)
 
+    input_filename = os.path.basename(main_cej_file)
+    output_filename = os.path.join(output_folder, f"{os.path.splitext(input_filename)[0]}_U.cej")
     with open(output_filename, "w") as outfile: 
         outfile.writelines(main_lines)
 

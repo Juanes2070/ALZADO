@@ -2,7 +2,7 @@ import os
 import re
 
 
-def replace_pol_file(pol_path, output_pol, vol_outputs_dir):
+def replace_pol_file(pol_path, output_folder, vol_outputs_dir):
     # Read .pol file
     with open(pol_path, encoding="latin1") as f:
         pol_lines = f.readlines()
@@ -94,5 +94,7 @@ def replace_pol_file(pol_path, output_pol, vol_outputs_dir):
     pol_lines = pol_lines[:vol_start] + new_vol_section + pol_lines[vol_end:]
 
     # Write back
+    input_pol = os.path.basename(pol_path)
+    output_pol = os.path.join(output_folder, f"{os.path.splitext(input_pol)[0]}_U.pol")
     with open(output_pol, "w", encoding="latin1") as f:
         f.writelines(pol_lines)

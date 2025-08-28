@@ -1,8 +1,10 @@
-import tkinter as tk
-from tkinter import filedialog, messagebox
+from tkinter import messagebox
 import ttkbootstrap as ttk
 from ttkbootstrap.constants import *
 import os
+
+from gui_helpers import *
+import gui_default
 
 import plant_replacement
 import vol_creation
@@ -10,95 +12,7 @@ import replace_pol
 import pandas as pd
 import os
 
-
-# === Configuración base ===
-carpeta_base = os.getcwd()
-
-# Rutas por defecto (en la misma carpeta de ejecución)
-ruta_civil_defecto = os.path.join(carpeta_base, "xls_inputs/CC-T9A-TRONCO.xlsx")
-ruta_xml_defecto   = os.path.join(carpeta_base, "XML/PP_CORONACION_T9A_TRONCO.xml")
-ruta_cej_defecto   = os.path.join(carpeta_base, "istram_templates/NCC_T9A_250528.cej")
-ruta_pol_defecto   = os.path.join(carpeta_base, "istram_templates/T9A_V2_250528.pol")
-ruta_xsect_defecto = os.path.join(carpeta_base, "istram_templates/XSECT.xlsx")
-ruta_resultados_defecto = os.path.join(carpeta_base, "RESULTADOS")
-# Definición de entradas: etiqueta, valor por defecto, extensiones permitidas y filtros del diálogo
-CAMPOS = [
-    {
-        "label": "Alineamientos CIVIL 3D",
-        "default": ruta_civil_defecto,
-        "exts": {".xlsx"},
-        "filetypes": [("Archivos EXCEL", "*.xlsx"), ("Todos los archivos", "*.*")],
-        "carpeta": False,
-    },
-    {
-        "label": "Ruta XML",
-        "default": ruta_xml_defecto,
-        "exts": {".xml"},
-        "filetypes": [("Archivos XML", "*.xml"), ("Todos los archivos", "*.*")],
-        "carpeta": False,
-    },
-    {
-        "label": "Ruta CEJ",
-        "default": ruta_cej_defecto,
-        "exts": {".cej"},
-        "filetypes": [("Archivos CEJ", "*.cej"), ("Todos los archivos", "*.*")],
-        "carpeta": False,
-    },
-    {
-        "label": "Ruta POL",
-        "default": ruta_pol_defecto,
-        "exts": {".pol"},
-        "filetypes": [("Archivos POL", "*.pol"), ("Todos los archivos", "*.*")],
-        "carpeta": False,
-    },
-    {
-        "label": "Ruta XSECT",
-        "default": ruta_xsect_defecto,
-        "exts": {".xlsx"},
-        "filetypes": [("Archivos EXCEL", "*.xlsx"), ("Todos los archivos", "*.*")],
-        "carpeta": False,
-    },
-    {
-        "label": "Ruta de resultados",
-        "default": ruta_resultados_defecto,
-        "exts": set(),  # No aplica
-        "filetypes": [],  # No aplica para carpetas
-        "carpeta": True,
-    },
-]
-
-# === Helpers ===
-def seleccionar_archivo(entry, filetypes, titulo):
-    # Intenta abrir en la carpeta actual del campo si existe
-    valor = entry.get().strip()
-    initialdir = carpeta_base
-    if valor:
-        posible_dir = valor if os.path.isdir(valor) else os.path.dirname(valor)
-        if os.path.isdir(posible_dir):
-            initialdir = posible_dir
-
-    ruta = filedialog.askopenfilename(
-        title=titulo,
-        filetypes=filetypes,
-        initialdir=initialdir
-    )
-    if ruta:
-        entry.delete(0, tk.END)
-        entry.insert(0, ruta)
-
-def seleccionar_carpeta(entry, titulo):
-    valor = entry.get().strip()
-    initialdir = valor if os.path.isdir(valor) else carpeta_base
-    ruta = filedialog.askdirectory(title=titulo, initialdir=initialdir)
-    if ruta:
-        entry.delete(0, tk.END)
-        entry.insert(0, ruta)
-
-def extension_valida(path, allowed_exts):
-    if not allowed_exts:
-        return True
-    _, ext = os.path.splitext(path)
-    return ext.lower() in allowed_exts
+CAMPOS = gui_default.get_campos()
 
 def ejecutar():
     errores = []
@@ -142,8 +56,11 @@ def ejecutar():
         print(f"- {k}: {v}")
     #messagebox.showinfo("Ejecución", "Validación correcta. Iniciando proceso...")
 
-    vol_creation.create_vol_files(resultados['Alineamientos CIVIL 3D'], resultados['Ruta de resultados'], resultados['Ruta XML'])
+    vol_folder = os.path.join(resultados['Ruta de resultados'], "VOL_FILES")
 
+    vol_creation.create_vol_files(resultados['Alineamientos CIVIL 3D'], vol_folder, resultados['Ruta XML'])
+    plant_replacement.replace_axis(resultados['Alineamientos CIVIL 3D'], resultados['Ruta CEJ'], resultados['Ruta de resultados'], resultados['Ruta XML'])
+    replace_pol.replace_pol_file(resultados['Ruta POL'], resultados['Ruta de resultados'], vol_folder)
 
 def mostrar_ayuda():
     mensaje = (
@@ -160,7 +77,7 @@ def mostrar_ayuda():
 
 # === Ventana principal ===
 app = ttk.Window(themename="darkly")
-app.title("Procesador de Archivos")
+app.title("C3D to ISTRAM Tool")
 app.geometry("450x320")
 app.resizable(False, False)
 
