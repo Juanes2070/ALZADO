@@ -16,24 +16,48 @@ def get_xsect_rows(group_df):
 
         xsect_lines = vol_tools.replace_value_in_row(xsect_lines, 0, str(999), f"{group_value}")
         xsect_lines = vol_tools.replace_value_in_row(xsect_lines, 0, "X", f"{xsect_counter}")
-        xsect_lines = vol_tools.replace_value_in_row(xsect_lines, 7, "XSECT_NAME", f"{xsect_name}")
+        xsect_lines = vol_tools.replace_value_in_row(xsect_lines, 7, "XSECT_NAME", f"{xsect_name[0:-1]}")
 
         xsect_right_platform_index = vol_tools.find_line_index("#    Vector plataforma (Vector Zona de Proteccion en TUBERIAS) ", xsect_lines)
         xsect_left_platform_index = vol_tools.find_line_index("#    Vector plataforma (Vector Zona de Proteccion en TUBERIAS) ", xsect_lines, 1)
 
-        xsect_df = pd.read_excel(xsect_file, sheet_name=str(xsect_name))
-        xsect_rows = vol_tools.get_xsect_rows(xsect_df)
+        if xsect_name == "CB-1_L":
+            xsect_df_left = pd.read_excel(xsect_file, sheet_name=str("CB-1_L"))
+            xsect_df_right = pd.read_excel(xsect_file, sheet_name=str("CB-1_R"))
+            xsect_rows_left = vol_tools.get_xsect_rows(xsect_df_left)
+            xsect_rows_right = vol_tools.get_xsect_rows(xsect_df_right)
+        elif xsect_name == "CB-1_R":
+            xsect_df_left = pd.read_excel(xsect_file, sheet_name=str("CB-1_R"))
+            xsect_df_right = pd.read_excel(xsect_file, sheet_name=str("CB-1_L"))
+            xsect_rows_left = vol_tools.get_xsect_rows(xsect_df_left)
+            xsect_rows_right = vol_tools.get_xsect_rows(xsect_df_right)
+        else:
+            xsect_df = pd.read_excel(xsect_file, sheet_name=str(xsect_name))
+            xsect_rows_right = vol_tools.get_xsect_rows(xsect_df)
+            xsect_rows_left = vol_tools.get_xsect_rows(xsect_df)
 
-        xsect_lines.insert(xsect_right_platform_index + 4, xsect_rows)
-        xsect_lines.insert(xsect_left_platform_index + 5, xsect_rows)
+        xsect_lines.insert(xsect_right_platform_index + 4, xsect_rows_right)
+        xsect_lines.insert(xsect_left_platform_index + 5, xsect_rows_left)
 
+        xsect_right_subras_index = vol_tools.find_line_index("#    Vector subrasante   ", xsect_lines)
+        xsect_left_subras_index = vol_tools.find_line_index("#    Vector subrasante   ", xsect_lines, 1)
+        
         if xsect_name == "CT-1" or xsect_name == "CC-1" or xsect_name == "CT-5" or xsect_name == "CP-1":
-            xsect_right_subras_index = vol_tools.find_line_index("#    Vector subrasante   ", xsect_lines)
-            xsect_left_subras_index = vol_tools.find_line_index("#    Vector subrasante   ", xsect_lines, 1)
-
             xsect_subras_rows = vol_tools.get_xsect_subras_rows(pd.read_excel(xsect_file, sheet_name=f"{xsect_name}_SUBRAS"))
             xsect_lines.insert(xsect_right_subras_index + 4, xsect_subras_rows)
             xsect_lines.insert(xsect_left_subras_index + 5, xsect_subras_rows)
+
+        elif xsect_name == "CB-1_L":
+            xsect_subras_rows_right = vol_tools.get_xsect_subras_rows(pd.read_excel(xsect_file, sheet_name=f"CB-1_R_SUBRAS"))
+            xsect_subras_rows_left = vol_tools.get_xsect_subras_rows(pd.read_excel(xsect_file, sheet_name=f"CB-1_L_SUBRAS"))
+            xsect_lines.insert(xsect_right_subras_index + 4, xsect_subras_rows_right)
+            xsect_lines.insert(xsect_left_subras_index + 5, xsect_subras_rows_left)
+        elif xsect_name == "CB-1_R":
+            xsect_subras_rows_right = vol_tools.get_xsect_subras_rows(pd.read_excel(xsect_file, sheet_name=f"CB-1_L_SUBRAS"))
+            xsect_subras_rows_left = vol_tools.get_xsect_subras_rows(pd.read_excel(xsect_file, sheet_name=f"CB-1_R_SUBRAS"))
+            xsect_lines.insert(xsect_right_subras_index + 4, xsect_subras_rows_right)
+            xsect_lines.insert(xsect_left_subras_index + 5, xsect_subras_rows_left)
+
 
         xsect_text = "".join(xsect_lines) + "\n"
         xsect_texts_dict[str(xsect_counter)] = xsect_text  # Use "1", "2", ... as key
@@ -41,8 +65,6 @@ def get_xsect_rows(group_df):
 
     # Combine all xsect_texts and insert once into vol_lines
     combined_xsect_text = "".join(xsect_texts_dict.values())
-    
-    
     
     #Calculate homogeneus sections
     # Get homogeneous sections: consecutive rows with the same xsect type

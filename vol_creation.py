@@ -4,7 +4,12 @@ import os
 import xml_to_cej
 import xsect_creation
 
-def create_vol_files(df, output_dir, xml_path):
+def create_vol_files(civ_xls, general_dir, xml_path):
+
+    output_dir = os.path.join(general_dir, "vol_outputs")
+    os.makedirs(output_dir, exist_ok=True)
+
+    df = pd.read_excel(civ_xls)
     cej_dataframe = xml_to_cej.get_cej_dataframe(xml_path)
 
     # Assuming the second column is at index 1
